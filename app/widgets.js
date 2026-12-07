@@ -17,6 +17,9 @@ import * as cpp3 from "./widgets-cpp3.js";
 import * as os from "./widgets-os.js";
 import * as os2 from "./widgets-os2.js";
 import * as os3 from "./widgets-os3.js";
+import * as os4 from "./widgets-os4.js";
+import * as os5 from "./widgets-os5.js";
+import * as os6 from "./widgets-os6.js";
 import * as net6 from "./widgets-net6.js";
 import * as cpp4 from "./widgets-cpp4.js";
 import * as web from "./widgets-web.js";
@@ -27,7 +30,7 @@ import * as q9b from "./widgets-q9b.js";
 import * as q10a from "./widgets-q10a.js";
 import * as q10b from "./widgets-q10b.js";
 
-const REGISTRY = { ...cpp.WIDGETS, ...stats.WIDGETS, ...net.WIDGETS, ...viz.WIDGETS, ...cpp2.WIDGETS, ...algo.WIDGETS, ...net2.WIDGETS, ...oop.WIDGETS, ...prob.WIDGETS, ...net3.WIDGETS, ...net4.WIDGETS, ...net5.WIDGETS, ...prob2.WIDGETS, ...stl.WIDGETS, ...cont.WIDGETS, ...cpp3.WIDGETS, ...os.WIDGETS, ...os2.WIDGETS, ...os3.WIDGETS, ...net6.WIDGETS, ...cpp4.WIDGETS, ...web.WIDGETS, ...web2.WIDGETS, ...viz2.WIDGETS, ...q9a.WIDGETS, ...q9b.WIDGETS, ...q10a.WIDGETS, ...q10b.WIDGETS };
+const REGISTRY = { ...cpp.WIDGETS, ...stats.WIDGETS, ...net.WIDGETS, ...viz.WIDGETS, ...cpp2.WIDGETS, ...algo.WIDGETS, ...net2.WIDGETS, ...oop.WIDGETS, ...prob.WIDGETS, ...net3.WIDGETS, ...net4.WIDGETS, ...net5.WIDGETS, ...prob2.WIDGETS, ...stl.WIDGETS, ...cont.WIDGETS, ...cpp3.WIDGETS, ...os.WIDGETS, ...os2.WIDGETS, ...os3.WIDGETS, ...os4.WIDGETS, ...os5.WIDGETS, ...os6.WIDGETS, ...net6.WIDGETS, ...cpp4.WIDGETS, ...web.WIDGETS, ...web2.WIDGETS, ...viz2.WIDGETS, ...q9a.WIDGETS, ...q9b.WIDGETS, ...q10a.WIDGETS, ...q10b.WIDGETS };
 
 export function widgetNames() {
   return Object.keys(REGISTRY);

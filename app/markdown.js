@@ -91,6 +91,9 @@ const isQuote = (l) => /^>\s?/.test(l);
 const isHr = (l) => /^---+$/.test(l.trim());
 const isComment = (l) => /^<!--.*-->\s*$/.test(l);
 const isCallout = (l) => /^:::\s*(\w+)/.test(l);
+// A line that is only `![caption](src)` is a figure; src is relative to the site root (e.g. courses/<id>/figures/x.png).
+const FIGURE_RE = /^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/;
+const isFigure = (l) => FIGURE_RE.test(l);
 
 function renderTextBlock(md) {
   const lines = md.split("\n");
@@ -112,6 +115,14 @@ function renderTextBlock(md) {
       i++;
       const stateAttr = kind === "before" || kind === "after" ? ` data-state="${kind}"` : "";
       html.push(`<div class="callout ${kind}"${stateAttr}>${title ? `<div class="callout-title">${inline(title)}</div>` : ""}${renderTextBlock(buf.join("\n"))}</div>`);
+      continue;
+    }
+
+    const fig = line.match(FIGURE_RE);
+    if (fig) {
+      const cap = fig[1] ? `<figcaption class="diagram-caption">${inline(fig[1])}</figcaption>` : "";
+      html.push(`<figure class="diagram slide-fig"><img src="${escapeHtml(fig[2])}" alt="${escapeHtml(fig[1]).replace(/"/g, "&quot;")}" loading="lazy">${cap}</figure>`);
+      i++;
       continue;
     }
 
@@ -154,7 +165,7 @@ function renderTextBlock(md) {
 
     const buf = [line];
     i++;
-    while (i < lines.length && lines[i].trim() && !isHeading(lines[i]) && !isUl(lines[i]) && !isOl(lines[i]) && !isTable(lines[i]) && !isQuote(lines[i]) && !isHr(lines[i]) && !isCallout(lines[i]) && !isComment(lines[i])) {
+    while (i < lines.length && lines[i].trim() && !isHeading(lines[i]) && !isUl(lines[i]) && !isOl(lines[i]) && !isTable(lines[i]) && !isQuote(lines[i]) && !isHr(lines[i]) && !isCallout(lines[i]) && !isComment(lines[i]) && !isFigure(lines[i])) {
       buf.push(lines[i++]);
     }
     html.push(`<p>${inline(buf.join(" "))}</p>`);

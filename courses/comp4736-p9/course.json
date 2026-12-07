@@ -1,0 +1,61 @@
+{
+  "lang": "cpp",
+  "title": "COMP 4736 · Part 9",
+  "subtitle": "Deadlocks: resources, the four conditions, resource-allocation graphs, detection with one and many resources of each type, recovery, resource trajectories, safe and unsafe states, the banker's algorithm, prevention, livelock and starvation",
+  "description": "Part 9 of Rahim Oraji's lectures (Tanenbaum Ch. 6), the third of the four decks on the final: preemptable and nonpreemptable resources; request, use, release with a semaphore per resource and why lock order matters; the four conditions; the four strategies and the ostrich algorithm; resource-allocation graphs and the Fig. 6-4 orderings; the cycle-finding algorithm traced on the seven-process graph; the E, A, C, R matrices and the detection algorithm; recovery by preemption, rollback or killing; resource trajectories with the unsafe box; safe and unsafe states and the banker's algorithm for one and several resources; attacking each condition; livelock with polite processes and starvation with shortest seek first. Every graph, matrix trace and trajectory on the slides is stepped on the playback bar with predict mode. Ends with a mock final section and the closed-book recall drill.",
+  "intro": ":::quiz What the final asks here\nPart 1 asks one fact per item: which condition a sentence describes, what an arc in a resource-allocation graph means, which statement about safe and unsafe states is false, what starvation is, the banker's algorithm's drawbacks. Part 2 has asked for a resource-allocation graph turned into E, C and R with a deadlock check and a safe order, and whether a trajectory may enter a box. Work the matrices by hand: the steppers ask you to decide each row.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "mock-part-9", "note": "take it cold (about 30 min)" },
+      { "lesson": "four-conditions", "note": "the four conditions word for word; match each to its sentence" },
+      { "lesson": "resource-allocation-graphs", "note": "resource → process is held, process → resource is waiting" },
+      { "lesson": "detection-multiple-resources", "note": "A = E − column sums of C; find a row of R ≤ A, add its C row, repeat" },
+      { "lesson": "safe-and-unsafe-states", "note": "unsafe is not deadlocked; needs = max − has" },
+      { "lesson": "resource-trajectories", "note": "the forbidden regions and the unsafe box" },
+      { "lesson": "mock-part-9", "note": "retake; aim for 90 % or better" },
+      { "lesson": "recall-drill-9", "note": "the conditions, strategies, prevention table and definitions from memory" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Resources and deadlock",
+      "lessons": [
+        { "id": "deadlocks-and-resources", "title": "Deadlock, and the resources it involves", "file": "chapters/01-deadlocks-and-resources.md" },
+        { "id": "lock-order", "title": "Acquiring resources: why lock order matters", "file": "chapters/02-lock-order.md" },
+        { "id": "four-conditions", "title": "The four conditions and the four strategies", "file": "chapters/03-four-conditions.md" },
+        { "id": "resource-allocation-graphs", "title": "Resource-allocation graphs", "file": "chapters/04-resource-allocation-graphs.md" }
+      ]
+    },
+    {
+      "title": "2. Detection and recovery",
+      "lessons": [
+        { "id": "detection-one-resource", "title": "Detection with one resource of each type", "file": "chapters/05-detection-one-resource.md" },
+        { "id": "detection-multiple-resources", "title": "Detection with several resources of each type", "file": "chapters/06-detection-multiple-resources.md" },
+        { "id": "recovery", "title": "Recovery: preemption, rollback, killing", "file": "chapters/07-recovery.md" }
+      ]
+    },
+    {
+      "title": "3. Avoidance",
+      "lessons": [
+        { "id": "resource-trajectories", "title": "Resource trajectories", "file": "chapters/08-resource-trajectories.md" },
+        { "id": "safe-and-unsafe-states", "title": "Safe and unsafe states", "file": "chapters/09-safe-and-unsafe-states.md" },
+        { "id": "bankers-algorithm", "title": "The banker's algorithm", "file": "chapters/10-bankers-algorithm.md" }
+      ]
+    },
+    {
+      "title": "4. Prevention and other issues",
+      "lessons": [
+        { "id": "deadlock-prevention", "title": "Prevention: attacking each condition", "file": "chapters/11-deadlock-prevention.md" },
+        { "id": "livelock-and-starvation", "title": "Livelock and starvation", "file": "chapters/12-livelock-and-starvation.md" }
+      ]
+    },
+    {
+      "title": "5. Final prep",
+      "lessons": [
+        { "id": "mock-part-9", "title": "Mock final: Part 9", "file": "chapters/13-mock-part-9.md" },
+        { "id": "recall-drill-9", "title": "Recall drill: Part 9 (closed book)", "file": "chapters/14-recall-drill-9.md" }
+      ]
+    }
+  ]
+}

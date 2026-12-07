@@ -1363,6 +1363,8 @@ button.net6-pkt:hover { border-color: var(--rule-strong); }
 /* ---- diagram block (app/diagram.js) ---- */
 .diagram { margin: 18px 0; max-width: 880px; }
 .diagram svg { display: block; width: 100%; height: auto; margin: 0 auto; }
+/* Figure cropped from a lecture slide (`![caption](src)` line); white background, so it sits on a white card in dark mode too. */
+.slide-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; background: #fff; border-radius: var(--radius); }
 .diagram-title { font-size: 13px; font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
 .diagram-caption { font-size: 13px; color: var(--ink-dim); margin-top: 6px; text-align: center; line-height: 1.45; }
 .diagram text { fill: var(--ink); font-family: var(--body); font-size: 13px; }

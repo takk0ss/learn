@@ -13,3 +13,9 @@ spec/
 
 # design specs and plans (local only; the repo is public)
 docs/
+
+# COMP 4736 instructor material, read locally only (the repo is public)
+/COMP4736FinalPrep/
+
+# COMP 4736 slide renders (instructor/textbook figures; the repo is public)
+courses/comp4736-*/slides/

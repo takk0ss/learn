@@ -1,0 +1,65 @@
+{
+  "lang": "cpp",
+  "title": "COMP 4736 · Part 10",
+  "subtitle": "Memory management: no abstraction, base and limit registers, swapping, bitmaps and lists, first, next, best, worst and quick fit, the buddy system, virtual memory, paging and address translation, page size, page faults, page table entries, TLBs, inverted and multilevel page tables",
+  "description": "Part 10 of Rahim Oraji's lectures (Tanenbaum Ch. 3), the fourth deck on the final and the one it asks most about: physical addressing and the relocation problem; address spaces with base and limit registers; swapping and the holes it leaves; bitmaps and linked lists; first, next, best, worst and quick fit; the buddy system; overlays, virtual memory and the MMU; pages, frames and the translation formula; the optimal page size; page faults; the MMU's bits and the page table entry; TLBs with soft and hard misses; inverted and two-level page tables. Hole fitting, buddy splits, address translation and TLB lookups are stepped on the playback bar with predict mode. Ends with a mock final section and the closed-book recall drill.",
+  "intro": ":::quiz What the final asks here\nPart 1 asks one fact per item: which fit algorithm searches the whole list, what the page number indexes, which way the MMU maps, soft against hard TLB misses, what an inverted table has one entry per, when a page fault occurs. Part 2 has asked every time for a list of holes placed by first, next, best and worst fit, a page table translation in KB, a translation in bits from a hex address, a two-level table lookup, and in the practice final page counts, the optimal page size and a buddy-system tree. The steppers ask you to make each decision before they show it.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "mock-part-10", "note": "take it cold (about 35 min)" },
+      { "lesson": "allocation-algorithms", "note": "first, next, best and worst fit on a hole list: a Part 2 question every time" },
+      { "lesson": "paging-translation", "note": "page = address ÷ page size, offset = the rest, physical = frame × page size + offset" },
+      { "lesson": "mmu-and-page-table-entries", "note": "hex to binary, page bits index the table, frame bits replace them" },
+      { "lesson": "multilevel-page-tables", "note": "split the bits PT1 | PT2 | offset; check the offset width" },
+      { "lesson": "buddy-system", "note": "round up to a power of two, split, merge only with a free buddy" },
+      { "lesson": "tlb", "note": "hit, soft miss (in memory), hard miss (disk)" },
+      { "lesson": "inverted-page-tables", "note": "one entry per page frame, searched by (process, page)" },
+      { "lesson": "mock-part-10", "note": "retake; aim for 90 % or better" },
+      { "lesson": "recall-drill-10", "note": "definitions, the formulas and the page table entry from memory" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Without and with a memory abstraction",
+      "lessons": [
+        { "id": "no-abstraction", "title": "No memory abstraction: programs see physical memory", "file": "chapters/01-no-abstraction.md" },
+        { "id": "base-and-limit", "title": "Address spaces: base and limit registers", "file": "chapters/02-base-and-limit.md" }
+      ]
+    },
+    {
+      "title": "2. Swapping and free memory",
+      "lessons": [
+        { "id": "swapping", "title": "Memory overloading and swapping", "file": "chapters/03-swapping.md" },
+        { "id": "bitmaps-and-lists", "title": "Tracking free memory: bitmaps and linked lists", "file": "chapters/04-bitmaps-and-lists.md" },
+        { "id": "allocation-algorithms", "title": "First, next, best, worst and quick fit", "file": "chapters/05-allocation-algorithms.md" },
+        { "id": "buddy-system", "title": "The buddy system", "file": "chapters/06-buddy-system.md" }
+      ]
+    },
+    {
+      "title": "3. Virtual memory and paging",
+      "lessons": [
+        { "id": "virtual-memory", "title": "Overlays, virtual memory and the MMU", "file": "chapters/07-virtual-memory.md" },
+        { "id": "paging-translation", "title": "Pages, frames and address translation", "file": "chapters/08-paging-translation.md" },
+        { "id": "page-size", "title": "Choosing the page size", "file": "chapters/09-page-size.md" },
+        { "id": "page-faults", "title": "Page faults and page replacement", "file": "chapters/10-page-faults.md" }
+      ]
+    },
+    {
+      "title": "4. Page tables",
+      "lessons": [
+        { "id": "mmu-and-page-table-entries", "title": "Inside the MMU: bits and the page table entry", "file": "chapters/11-mmu-and-page-table-entries.md" },
+        { "id": "tlb", "title": "Translation lookaside buffers", "file": "chapters/12-tlb.md" },
+        { "id": "inverted-page-tables", "title": "Large address spaces: inverted page tables", "file": "chapters/13-inverted-page-tables.md" },
+        { "id": "multilevel-page-tables", "title": "Multilevel page tables", "file": "chapters/14-multilevel-page-tables.md" }
+      ]
+    },
+    {
+      "title": "5. Final prep",
+      "lessons": [
+        { "id": "mock-part-10", "title": "Mock final: Part 10", "file": "chapters/15-mock-part-10.md" },
+        { "id": "recall-drill-10", "title": "Recall drill: Part 10 (closed book)", "file": "chapters/16-recall-drill-10.md" }
+      ]
+    }
+  ]
+}

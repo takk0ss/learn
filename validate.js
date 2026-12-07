@@ -11,6 +11,7 @@ const { parseDirectives, outputsMatch, normalizeOutput } = require("./app/jsform
 const { diagramProblems } = require("./app/diagram.js");
 
 const WIDGETS = new Set([
+  "sync-trace-play", "rag-play", "safety-play", "trajectory-play", "ssf-play", "fit-play", "buddy-play", "translate-play", "tlb-play",
   "compile-pipeline", "type-sizes", "init-forms", "expr-stepper", "int-division", "cin-sim", "manipulators", "bitwise", "namespaces",
   "stat-calc", "stat-bars", "normal-curve", "chebyshev", "boxplot", "scatter-corr", "grouped-mean", "skewness", "proportion", "drag-data",
   "topology", "sine-wave", "freq-period", "composite", "encapsulation", "signal-levels",
@@ -211,6 +212,13 @@ async function main() {
   for (const file of files) {
     const md = fs.readFileSync(file, "utf8");
     if (!/^---\ntitle:/.test(md)) errors.push(`${file}: missing front matter (--- title: ... ---)${/\r\n/.test(md) ? "; the file has CRLF line endings, save it with LF" : ""}`);
+    // Figure lines (`![caption](courses/<id>/figures/x.png)`) must point at a file that exists. Lines inside fences are skipped.
+    let inFence = false;
+    md.split("\n").forEach((l, n) => {
+      if (l.startsWith("```")) inFence = !inFence;
+      const fig = !inFence && l.match(/^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/);
+      if (fig && !/^https?:/.test(fig[2]) && !fs.existsSync(path.join(__dirname, fig[2]))) errors.push(`${file}:${n + 1} figure file not found: ${fig[2]} (paths are relative to the site root)`);
+    });
     const list = fences(md);
     for (const [idx, f] of list.entries()) {
       blocks++;

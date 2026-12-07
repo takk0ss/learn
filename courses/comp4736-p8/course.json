@@ -1,0 +1,62 @@
+{
+  "lang": "cpp",
+  "title": "COMP 4736 · Part 8",
+  "subtitle": "IPC 2, IPC on Linux: System V vs POSIX and ipcs, pipes and named pipes, mmap, shared memory, message queues, named and unnamed semaphores, signals, sockets and socketpair",
+  "description": "Part 8 of Rahim Oraji's lectures, the second of the four decks on the final: the Linux calls behind Part 6's ideas. System V and POSIX names and ipcs; pipe() with its two descriptors and a pipe from parent to child; FIFOs made with mkfifo and mknod; pointer arithmetic and mmap on a file and anonymously; System V shared memory (ftok, shmget, shmat, shmdt, shmctl); message queues that outlive their sender; named semaphores in /dev/shm and unnamed ones for threads; signals with a handler, SIG_IGN and SIG_DFL; the TCP and UDP call sequences and socketpair. Every program on the page runs. Ends with a mock final section and the closed-book recall drill.",
+  "intro": ":::quiz What the final asks here\nPart 1 has asked for the signal definition word for word, what a signal is not, the default action for SIGINT or SIGTERM, what mknod FIFO creates, whether a pipe is unidirectional, and which kind of semaphore synchronizes threads within one process. Part 2 has asked for the three ways a raised signal can be handled, with one explained. Know the slide sentences; the call names come up as distractors.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "mock-part-8", "note": "take it cold (about 20 min)" },
+      { "lesson": "signals", "note": "the definition, the three dispositions, Ctrl+C = SIGINT 2, SIGKILL 9 cannot be ignored" },
+      { "lesson": "pipes", "note": "unidirectional, related processes, fd[0] reads and fd[1] writes" },
+      { "lesson": "named-pipes", "note": "bidirectional, unrelated processes, mkfifo NAME and mknod NAME p" },
+      { "lesson": "posix-semaphores", "note": "named for processes, unnamed for threads in one process" },
+      { "lesson": "mock-part-8", "note": "retake; aim for 90 % or better" },
+      { "lesson": "recall-drill-8", "note": "the definitions and call lists from memory" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Two families of calls",
+      "lessons": [
+        { "id": "system-v-vs-posix", "title": "System V vs POSIX, and ipcs", "file": "chapters/01-system-v-vs-posix.md" }
+      ]
+    },
+    {
+      "title": "2. Pipes",
+      "lessons": [
+        { "id": "pipes", "title": "Pipes: pipe(), fork() and one direction", "file": "chapters/02-pipes.md" },
+        { "id": "named-pipes", "title": "Named pipes: mkfifo and mknod", "file": "chapters/03-named-pipes.md" }
+      ]
+    },
+    {
+      "title": "3. Sharing memory",
+      "lessons": [
+        { "id": "mmap", "title": "Pointer arithmetic and mmap", "file": "chapters/04-mmap.md" },
+        { "id": "shared-memory", "title": "Shared memory: shmget, shmat, shmdt, shmctl", "file": "chapters/05-shared-memory.md" }
+      ]
+    },
+    {
+      "title": "4. Queues and semaphores",
+      "lessons": [
+        { "id": "message-queues", "title": "Message queues", "file": "chapters/06-message-queues.md" },
+        { "id": "posix-semaphores", "title": "Named and unnamed semaphores", "file": "chapters/07-posix-semaphores.md" }
+      ]
+    },
+    {
+      "title": "5. Signals and sockets",
+      "lessons": [
+        { "id": "signals", "title": "Signals: handler, SIG_IGN, SIG_DFL", "file": "chapters/08-signals.md" },
+        { "id": "sockets", "title": "Sockets and socketpair", "file": "chapters/09-sockets.md" }
+      ]
+    },
+    {
+      "title": "6. Final prep",
+      "lessons": [
+        { "id": "mock-part-8", "title": "Mock final: Part 8", "file": "chapters/10-mock-part-8.md" },
+        { "id": "recall-drill-8", "title": "Recall drill: Part 8 (closed book)", "file": "chapters/11-recall-drill-8.md" }
+      ]
+    }
+  ]
+}

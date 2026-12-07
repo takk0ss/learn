@@ -1,0 +1,68 @@
+{
+  "lang": "cpp",
+  "title": "COMP 4736 · Parts 6 and 7",
+  "subtitle": "IPC 1: race conditions, critical regions, busy waiting (interrupts, lock variables, strict alternation, Peterson, TSL), sleep and wakeup, semaphores, mutexes and condition variables, monitors, message passing and MPI, barriers, readers and writers, dining philosophers",
+  "description": "Parts 6 and 7 of Rahim Oraji's lectures (Tanenbaum Ch. 2 §2.3 and §2.5), the first of the four decks on the final: the print-spooler race; mutual exclusion, critical regions and the four conditions; the five busy-waiting proposals with the case each one fails or passes; the lost wakeup in the sleep/wakeup producer-consumer; semaphores with P and V, binary and counting; mutexes, mutex_lock with thread_yield, and Pthreads condition variables that have no memory; Java synchronized methods and monitors; message passing with N messages and MPI; barriers; the readers and writers; the dining philosophers' nonsolution and solution. Every interleaving on the slides is stepped on the playback bar with predict mode. Ends with a mock final section and the closed-book recall drill.",
+  "intro": ":::quiz What the final asks here\nPart 1 asks one fact per item: which mechanism busy waits, what TSL guarantees, what a monitor allows, what a condition variable is for. Part 2 has asked for traces of Peterson's enter_region and the TSL loop, what happens to a signal sent to a condition variable nobody waits on, and the two semaphore operations. Trace the code by hand: the steppers ask you to predict each step.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "mock-part-6", "note": "take it cold (about 25 min)" },
+      { "lesson": "peterson", "note": "trace enter_region for both orders; the one that sets turn last waits" },
+      { "lesson": "tsl-and-xchg", "note": "what TSL copies, what it stores, when JNE jumps" },
+      { "lesson": "semaphores", "note": "P and V in words, and the three semaphores of the producer-consumer" },
+      { "lesson": "mutexes-and-condition-variables", "note": "a signal nobody waits for is lost" },
+      { "lesson": "monitors", "note": "one process active in the monitor at a time" },
+      { "lesson": "mock-part-6", "note": "retake; aim for 90 % or better" },
+      { "lesson": "recall-drill-6", "note": "the lists and definitions from memory" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The problem",
+      "lessons": [
+        { "id": "race-conditions", "title": "Race conditions: the print spooler", "file": "chapters/01-race-conditions.md" },
+        { "id": "critical-regions", "title": "Critical regions and the four conditions", "file": "chapters/02-critical-regions.md" }
+      ]
+    },
+    {
+      "title": "2. Mutual exclusion with busy waiting",
+      "lessons": [
+        { "id": "lock-variables", "title": "Disabling interrupts and lock variables", "file": "chapters/03-lock-variables.md" },
+        { "id": "strict-alternation", "title": "Strict alternation", "file": "chapters/04-strict-alternation.md" },
+        { "id": "peterson", "title": "Peterson's solution", "file": "chapters/05-peterson.md" },
+        { "id": "tsl-and-xchg", "title": "The TSL and XCHG instructions", "file": "chapters/06-tsl-and-xchg.md" }
+      ]
+    },
+    {
+      "title": "3. Blocking instead of spinning",
+      "lessons": [
+        { "id": "sleep-and-wakeup", "title": "Sleep and wakeup: the lost wakeup", "file": "chapters/07-sleep-and-wakeup.md" },
+        { "id": "semaphores", "title": "Semaphores: P and V", "file": "chapters/08-semaphores.md" },
+        { "id": "mutexes-and-condition-variables", "title": "Mutexes and condition variables in Pthreads", "file": "chapters/09-mutexes-and-condition-variables.md" },
+        { "id": "monitors", "title": "Monitors and Java synchronized", "file": "chapters/10-monitors.md" }
+      ]
+    },
+    {
+      "title": "4. Beyond shared memory",
+      "lessons": [
+        { "id": "message-passing", "title": "Message passing and MPI", "file": "chapters/11-message-passing.md" },
+        { "id": "barriers", "title": "Barriers", "file": "chapters/12-barriers.md" }
+      ]
+    },
+    {
+      "title": "5. Classical problems",
+      "lessons": [
+        { "id": "readers-and-writers", "title": "The readers and writers problem", "file": "chapters/13-readers-and-writers.md" },
+        { "id": "dining-philosophers", "title": "The dining philosophers", "file": "chapters/14-dining-philosophers.md" }
+      ]
+    },
+    {
+      "title": "6. Final prep",
+      "lessons": [
+        { "id": "mock-part-6", "title": "Mock final: Parts 6 and 7", "file": "chapters/15-mock-part-6.md" },
+        { "id": "recall-drill-6", "title": "Recall drill: Parts 6 and 7 (closed book)", "file": "chapters/16-recall-drill-6.md" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "lang": "cpp",
+  "title": "COMP 4736 · Final",
+  "subtitle": "Mon Dec 7, 3:30–5:30 pm, in the gym: closed book, LockDown Browser; Part 1 T/F and MCQ, Part 2 written; lecture Parts 6 to 10",
+  "description": "The previous final's 39 surviving Part 1 questions word for word, grouped by topic, with the slide fact behind each answer; its eight written questions with every number worked and the matching animation set to the exam's own data; the instructor's practice final with the posted solutions; and a last-hour page of every list, table and formula across IPC 1, IPC 2, Deadlocks and Memory.",
+  "intro": ":::quiz Final facts\n**Monday Dec 7 2026, 3:30–5:30 pm, in the gym.** No power outlets: charge the laptop fully. Two parts, both in **Respondus LockDown Browser** on your own laptop: **Part 1** T/F and MCQ (the previous final had 40), **Part 2** written (the previous final had 8). **Closed book: no cell phone, no cheat sheet, no lecture notes, no book.** Bring a calculator, blank paper and your student ID. No makeup exam. Close every other app and keep one browser tab. Topics: Part_6_7_IPC_1, Part_8_IPC_2, Part_9_Deadlock, Part_10_Memory.\n:::",
+  "plan": {
+    "title": "If you only have today",
+    "steps": [
+      { "lesson": "past-part-2", "note": "the eight written questions on paper first; they carry the marks" },
+      { "lesson": "practice-final", "note": "the instructor's own solutions; same question types" },
+      { "lesson": "past-part-1-memory", "note": "16 memory questions" },
+      { "lesson": "past-part-1-deadlock-ipc", "note": "23 deadlock, synchronization and IPC questions" },
+      { "lesson": "last-hour", "note": "read it on the way to the gym" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The exam",
+      "lessons": [
+        { "id": "final-format", "title": "What the final looks like and where its marks come from", "file": "chapters/01-final-format.md" }
+      ]
+    },
+    {
+      "title": "2. The previous final, word for word",
+      "lessons": [
+        { "id": "past-part-1-memory", "title": "Past Part 1: the 16 memory questions", "file": "chapters/02-past-part-1-memory.md" },
+        { "id": "past-part-1-deadlock-ipc", "title": "Past Part 1: deadlock, synchronization and IPC (23 questions)", "file": "chapters/03-past-part-1-deadlock-ipc.md" },
+        { "id": "past-part-2", "title": "Past Part 2: the eight written questions, worked", "file": "chapters/04-past-part-2.md" }
+      ]
+    },
+    {
+      "title": "3. The practice final",
+      "lessons": [
+        { "id": "practice-final", "title": "The practice final and its posted solutions", "file": "chapters/05-practice-final.md" }
+      ]
+    },
+    {
+      "title": "4. The last hour",
+      "lessons": [
+        { "id": "last-hour", "title": "Every list, table and formula across Parts 6 to 10", "file": "chapters/06-last-hour.md" }
+      ]
+    }
+  ]
+}

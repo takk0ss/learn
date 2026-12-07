@@ -1,204 +1,10 @@
 {
   "courses": [
     {
-      "id": "comp3522",
-      "code": "COMP 3522",
-      "title": "Object Oriented Programming in C++",
-      "description": "Jeff Yim's lectures and sample code, one module per week, plus a Midterm module. Runnable C++ in every lesson.",
-      "modules": [
-        {
-          "id": "comp3522",
-          "title": "Week 1",
-          "subtitle": "program structure, types, operators, casting, constants, console IO",
-          "description": "Built from the Week 1 slides and sample code (HelloWorld, AddIntegers, assortedOps, bits, const_vs_constexpr, precisionAndWidth, readName). Ends with a mock quiz and a cheat sheet."
-        },
-        {
-          "id": "comp3522-w2",
-          "title": "Week 2",
-          "subtitle": "file IO, arrays, random numbers, pointers, references, strings, vectors, new/delete",
-          "description": "Built from the Week 2 slides, the lecture videos and the Pointers and References practice sheet. A step-by-step memory diagram for pointers and references, a file-cursor simulator, and runnable versions of every slide program. Ends with the practice sheet worked, a mock quiz and a cheat sheet."
-        },
-        {
-          "id": "comp3522-w3",
-          "title": "Week 3",
-          "subtitle": "classes, constructors, copying, destructors, inheritance, virtual functions, testing, UML",
-          "description": "Built from both Week 3 decks, the nine sample projects, the Testing review deck and the UML review. A constructor picker, an object-lifetime stepper, shallow-versus-deep copy and virtual-dispatch visualizers, every slide program runnable with its real output, Lab 3's stack with Catch-style tests you can run. Ends with a mock quiz and a cheat sheet."
-        },
-        {
-          "id": "comp3522-w4",
-          "title": "Week 4",
-          "subtitle": "abstract classes, interfaces, multiple inheritance, the diamond, friends, operator overloading, copy-and-swap",
-          "description": "Built from both Week 4 decks and the twelve sample projects. An abstract-class checker, a diamond builder that shows one or two grandparents and which constructor ran, a friendship checker, an operator-call rewriter and a copy-and-swap stepper; every program runnable with its real output. Ends with the midterm practice questions worked, a mock quiz and a cheat sheet."
-        },
-        {
-          "id": "comp3522-w5",
-          "title": "Week 5",
-          "subtitle": "exceptions, assertions, noexcept, coupling and cohesion, SOLID, the Law of Demeter",
-          "description": "Built from the Week 5 deck and the five exception programs. A catch-clause matcher, a stack-unwinding stepper, the std::exception family tree, a coupling picture you can rearrange, a SOLID violation spotter and a Demeter train-wreck checker; every program runnable with its real output. Ends with the practice-midterm Fraction constructor, a mock quiz and a cheat sheet."
-        },
-        {
-          "id": "comp3522-w6",
-          "title": "Week 6",
-          "subtitle": "auto, ranged for, the STL: containers, pair and map, set and strict weak ordering, typedefs, the five iterator kinds, algorithms and partition",
-          "description": "Built from the Week 6 deck and the twelve Week6 programs. A container picker, a begin/end walker, an iterator-operations table that shows what compiles, a strict-weak-ordering checker, a map insert visualizer and a partition stepper; every program runnable with its real output and the three activities worked (cities, the Date operator<, two structures and two algorithms). Ends with a mock quiz and a cheat sheet."
-        },
-        {
-          "id": "comp3522-w7",
-          "title": "Week 7",
-          "subtitle": "static members, copy elision and return value optimization, the right-left rule, and the midterm review: references, operators, virtual, functions, the copy constructor",
-          "description": "Built from the Week 7 deck and the Week7 sample programs (static, static_functions, Calculator, StaticCalculator, basic, copy_elision, Inheritance, Inheritance2, oop_multi3, operators, operatorsBasic). Static members, copy elision and RVO with the real outputs, the right-left rule as a stepper, and the instructor's review block condensed with links back to Weeks 2 to 4. Ends with a mock quiz and a one-page sheet."
-        },
-        {
-          "id": "comp3522-midterm",
-          "title": "Midterm",
-          "subtitle": "Oct 29, 3:30 pm, SW03-1710: the practice midterm worked, the theory questions drilled, a double-sided cheat sheet",
-          "description": "Starts with the Midterm Review chapter: seven lessons for five hours from zero, and a printed Arial-10 cheat sheet. Built from the Midterm Info slides and the COMP 3522 Practice Midterm. Every Part A theory question with a model answer and the lesson that teaches it, every Part B program traced with its verified output, the Fraction questions built up as challenges into one program, a mock midterm in the real format, and the double-sided cheat sheet for Weeks 1 to 7."
-        }
-      ]
-    },
-    {
-      "id": "math3042",
-      "code": "MATH 3042",
-      "title": "Applied Probability and Statistics",
-      "description": "Carl Gladish's lecture units and labs, one module per unit. Live statistics calculators and pencil problems with instant checking.",
-      "modules": [
-        {
-          "id": "math3042",
-          "title": "Unit 1",
-          "subtitle": "descriptive statistics",
-          "description": "Proportions, centre, variation, Z-scores, empirical rule, Chebyshev, quartiles, boxplots, outliers, skewness, correlation. Built from the Unit 1 notes and Lab 1; ends with the pencil problems, a mock quiz and a formula sheet."
-        },
-        {
-          "id": "math3042-u2",
-          "title": "Unit 2",
-          "subtitle": "visualizing data, and Lab 2 grouped statistics",
-          "description": "Frequency tables, pie and bar charts, stem-and-leaf, the histogram class recipe, cumulative relative frequencies and ogives, scatter plots; Lab 2 favstats, model formulas, percentiles, percent ranks and Z-scores on the quine data. Built from the Unit 2 notes (filled) and the Lab 2 solutions; ends with the pencil problems, a mock quiz and a formula sheet."
-        },
-        {
-          "id": "math3042-u3",
-          "title": "Unit 3",
-          "subtitle": "probability and counting, Lab 3 charts in R, Lab 4 simulations",
-          "description": "Sample spaces, classical and relative-frequency probability, the law of large numbers, the counting rule, permutations and combinations, the complement, addition and multiplication rules, conditional probability and independence on a two-way table, Bayes' rule on a tree; Lab 3's charts of the survey data and Lab 4's sample()/replicate() simulations. Built from the Unit 3 notes, the demo notebook and both lab solutions; every lecture example worked in full, with clickable sample spaces, a counting calculator, a Bayes tree and a simulation lab. Ends with a mock quiz and a formula sheet."
-        },
-        {
-          "id": "math3042-u4",
-          "title": "Unit 4",
-          "subtitle": "discrete probability distributions, and Lab 5 conditional probability in R",
-          "description": "Discrete random variables and their mean and standard deviation, the binomial, hypergeometric, geometric and Poisson distributions with every lecture example worked and checked in R, when to use which, and Lab 5's conditional probabilities on the SFU weather data. Built from the Unit 4 notes, the demo notebook and the Lab 5 notebook; ends with the examples worked, a mock quiz and a formula sheet."
-        },
-        {
-          "id": "math3042-u5",
-          "title": "Unit 5",
-          "subtitle": "continuous probability distributions: uniform, normal, exponential",
-          "description": "Continuous random variables and densities, the uniform bus wait, the normal distribution with the Z table and R, standardizing, percentiles, the Gaussian bit-error example, and the exponential waiting time with its memoryless property. Built from the (unfilled) Unit 5 notes with every example computed and checked in R; a draggable area widget, an interactive Z table, a mock quiz and a formula sheet."
-        },
-        {
-          "id": "math3042-midterm",
-          "title": "Midterm",
-          "subtitle": "Wed Oct 28, 3:00 pm, SW5-1840, 90 min, paper and calculator: Units 1 to 4, R commands on paper",
-          "description": "The study order through the four unit modules, the practice midterm worked question by question in the instructor's rounding, R on paper (the d/p/q/r families, inequalities to p-functions, simulation functions) from Labs 6 and 7, the gaps the unit modules skip (expected dollars, the variance shortcut, Poisson across intervals), the sixteen Unit 4 practice problems, two mock midterms in the real format, and the sheet of what the formula sheet gives you versus what you must know cold."
-        },
-        {
-          "id": "math3042-q7",
-          "title": "Quiz 7",
-          "subtitle": "this week's lab quiz: binomial and Poisson on paper, working with data in RStudio",
-          "description": "A 90-minute drill shaped like the quiz: the announcement and the format, one short lesson per idea (binomial on paper, at least and at most, Poisson with a rescaled λ, the six data moves in RStudio, probabilities from a data frame with a printed conclusion, the d, p and r functions with a simulated check), two mock quizzes in the real two-part format, and a one-page know-cold sheet."
-        },
-        {
-          "id": "math3042-q8",
-          "title": "Quiz 8",
-          "subtitle": "the next lab quiz: all of Unit 5, continuous distributions on paper and in RStudio",
-          "description": "A three-hour drill shaped like the quiz, written to be read with no earlier knowledge of Unit 5: how the past quizzes are written, one short lesson per idea (area as probability, uniform, the normal curve, the Z table forwards and backwards, two-step questions, exponential waits, percentiles and the memoryless fact, the p, q and r functions in RStudio), two mock quizzes in the real two-part format, and a one-page know-cold sheet."
-        },
-        {
-          "id": "math3042-q9",
-          "title": "Quiz 9",
-          "subtitle": "the next lab quiz as one picture: the pile of sample results, confidence intervals for p, QQ plots",
-          "description": "Quiz 9 built like an animated explainer: one picture, the pile of sample results, drawn from nothing and reused for everything. Four film-style animations, one short lesson per idea in the instructor's numbers (sampling distributions of p-hat and X-bar, the margin of error, the six lines of a confidence interval, the Central Limit Theorem, the QQ plot), the R for the posted Part 2 template, two mock quizzes and a know-cold sheet."
-        },
-        {
-          "id": "math3042-q10",
-          "title": "Quiz 10",
-          "subtitle": "the next lab quiz as one picture: confidence intervals for a mean, the t table, t.test in RStudio",
-          "description": "Quiz 10 continues Quiz 9's picture: your one sample mean, an arm reaching out each side, and the t table that says how long the arm must be when the pile's width is a guess. Three film-style animations and an interactive t table, one short lesson per idea in the instructor's numbers (the six lines of an interval for μ, reading the t table, z or t, raw data, the confidence level and n, sample size), the Lab 10 moves in RStudio for any data set, two mock quizzes and a know-cold sheet."
-        }
-      ]
-    },
-    {
-      "id": "comp3721",
-      "code": "COMP 3721",
-      "title": "Introduction to Data Communications",
-      "description": "Marco Ho's lectures and exercise sheets, one module per week. Weekly lab quizzes from Week 2 on the previous weeks; each module ends with a mock quiz and a draft of the one-page study note.",
-      "modules": [
-        {
-          "id": "comp3721-w1",
-          "title": "Week 1",
-          "subtitle": "data communications, networks, layering, math review",
-          "description": "Lectures 01a, 01b, 01c and the Math Review lab, with E01 and the sample quiz worked. Quiz 1 scope (01a) plus the layering half of Quiz 2."
-        },
-        {
-          "id": "comp3721-w2",
-          "title": "Week 2",
-          "subtitle": "physical layer, data and signals",
-          "description": "Lecture 02: analog and digital signals, sine waves, phase, wavelength, composite signals and bandwidth, bit rate and levels, with E02 worked. The calculation half of Quiz 2."
-        },
-        {
-          "id": "comp3721-w3",
-          "title": "Week 3",
-          "subtitle": "transmission, impairment, data rate limits",
-          "description": "Lecture 03: baseband and broadband transmission, attenuation and the decibel, distortion, noise and SNR, Nyquist and Shannon, bandwidth and the bandwidth-delay product, parallel and serial transmission, with E03 worked. Expected scope of Quiz 3."
-        },
-        {
-          "id": "comp3721-w4",
-          "title": "Week 4",
-          "subtitle": "digital-to-digital conversion, line coding",
-          "description": "Lecture 04 and the 04a note: data and signal elements, data rate and signal rate, bandwidth of a digital signal, baseline wandering, self-synchronization, DC components, and unipolar NRZ, NRZ-L, NRZ-I, Manchester, differential Manchester and AMI, waveforms to draw and check, with E04 worked. Expected scope of Quiz 4."
-        },
-        {
-          "id": "comp3721-w5",
-          "title": "Week 5",
-          "subtitle": "analog-to-digital (PCM) and digital-to-analog / analog-to-analog conversion",
-          "description": "Lectures 05a and 05b: sampling and the Nyquist rate, quantization with the slide's nine-sample table, encoding and bit rate, quantization error, PCM bandwidth; ASK, FSK, PSK, QAM with their bandwidth boxes, constellation diagrams drawn and read, AM, FM and PM with the radio allocations, with E05 worked. Expected scope of Quiz 5."
-        },
-        {
-          "id": "comp3721-w6",
-          "title": "Week 6",
-          "subtitle": "bandwidth utilization: FDM, WDM, TDM; the data-link layer, MAC addresses and ARP",
-          "description": "Lectures 06a and 06b: multiplexing a link into channels, FDM with guard bands and the three-voice-channel example, WDM, synchronous TDM frames, slots and rates with both slide examples, multilevel multiplexing, multiple-slot allocation and pulse stuffing, framing bits; the data-link layer's services and sublayers, link-layer addresses that change at every hop, ARP request and reply, and the Alice-to-Bob walk through two routers, with E06 worked. Expected scope of Quiz 6."
-        },
-        {
-          "id": "comp3721-w7",
-          "title": "Week 7",
-          "subtitle": "error detection and correction; framing, flow and error control",
-          "description": "Lectures 07a, 07b and the modulo-2 note: block coding, Hamming distance, parity, CRC division and syndromes, the one's-complement checksum in binary and hex, FEC, byte and bit stuffing, flow and error control, Simple and Stop-and-Wait. Item 12 of the midterm review list."
-        },
-        {
-          "id": "comp3721-midterm",
-          "title": "Midterm",
-          "subtitle": "Oct 29, 11:00, 120 minutes: the review list worked, the differences, a formula drill, a mock midterm, four cheat-sheet sides",
-          "description": "Built from the Suggested Midterm Review Topics, the Sample Quiz Questions, E01 to E06 and the weekly modules. Every review item with the lesson that teaches it and a compute-first check, the flagged differences as written responses, every calculation type mixed, a 120-minute mock in the sample-quiz shapes, and the two double-sided cheat sheets for Weeks 1 to 7."
-        }
-      ]
-    },
-    {
-      "id": "comp3760",
-      "code": "COMP 3760",
-      "title": "Design and Analysis of Algorithms",
-      "description": "Tom Magliery's lectures, one module per lecture. Pseudocode analysis with live basic-operation counters, and quizzes in the real multiple-choice format; each module ends with a mock quiz and a study sheet.",
-      "modules": [
-        {
-          "id": "comp3760-l1",
-          "title": "Lecture 1",
-          "subtitle": "algorithm analysis: basic operations, counting, order of growth, big-O",
-          "description": "Textbook 1.1, 1.2, 1.3, 2.1. What an algorithm is, find and fib, counting statements and basic operations with the tie-breakers, setting up sums, best/worst case, orders of growth and Big-O / Ω / Θ. Every slide algorithm and every quiz-style fragment runs in a per-line execution counter. Ends with the practice problems worked, Mock Quiz 1 and a study sheet."
-        }
-      ]
-    },
-    {
       "id": "comp4736",
       "code": "COMP 4736",
       "title": "Introduction to Operating Systems",
-      "description": "Rahim Oraji's lecture Parts 1 to 5 (Tanenbaum), one module per Part, plus a Midterm module. Playback animations for every process that unfolds in time (pipelines, cache traces, clock ticks, state transitions, context switches, fork, the eleven steps of a system call) and quizzes in the midterm's T/F + MCQ and written-calculation formats.",
+      "description": "Rahim Oraji's lecture Parts 1 to 5 (Tanenbaum), one module per Part, plus a Midterm module, then the final's decks: Parts 6 and 7 (IPC 1), Part 8 (IPC 2, IPC on Linux), Part 9 (Deadlocks) and Part 10 (Memory Management), plus a Final module with the previous final word for word. Playback animations for every process that unfolds in time (pipelines, cache traces, clock ticks, state transitions, context switches, fork, the eleven steps of a system call, resource-allocation graphs, the detection and banker's algorithms, hole allocation, the buddy system, address translation, TLB lookups) and quizzes in the midterm's T/F + MCQ and written-calculation formats.",
       "modules": [
         {
           "id": "comp4736-p1",
@@ -235,106 +41,36 @@
           "title": "Midterm",
           "subtitle": "Oct 26–30 exam week, closed book, LockDown Browser: Parts 1 to 5",
           "description": "The instructor's practice midterm, worked: all 74 Part 1 questions grouped by lecture Part with explanations that teach the slide fact behind each one, the five written questions (pipeline rate and delay, CPU utilization from a job timeline with and without multiprogramming, 1 − pⁿ with a RAM budget, two parallel jobs with 50 % I/O wait, a direct-mapped cache trace) asked for your number first and then worked step by step, a mock Part 1 and a mock Part 2 in the real format with new questions, and the closed-book recall drill across all five Parts."
-        }
-      ]
-    },
-    {
-      "id": "comp4537",
-      "code": "COMP 4537",
-      "title": "Internet Software Architecture",
-      "description": "Amir Amintabar's lectures 1 to 7, one module per lecture, plus a Midterm module: JavaScript that runs in the page (scope, hoisting, the event loop, promises), HTML previews, XHR and CORS against live endpoints, Node servers, Node to MySQL, diagrams for every figure, and drills in the midterm's what-prints, short-answer and coding formats with a printable cheat sheet.",
-      "modules": [
-        {
-          "id": "comp4537-l1",
-          "title": "Lecture 1",
-          "subtitle": "Review: why the web is hard, OOP in JavaScript, the course coding style, DevTools and hosting, HTML, CSS, JavaScript values, scope and hoisting, functions, objects and the DOM, timers, loops and arrays",
-          "description": "Lecture 1 of Amir Amintabar's COMP 4537 Internet Software Architecture: the web-vs-desktop challenges table and the device-and-network scenarios; classes, extends and super (Vehicle and Car), composition (Car has an Engine) and the Tesla and Ferrari exercise; the course coding style (const first, then let, never var; no hard-coded user-facing strings; one task per function); the seven DevTools regions; shared, VPS, dedicated and cloud hosting, SSL and index.html; the HTML review (DOCTYPE, the DOM tree, elements and attributes, id and class, the four-part URL); the three ways to style, selectors, combinators and specificity; the box model, display, visibility, position and units; JavaScript's four output methods, six primitives, == vs === and the falsy list; var, let and const scope, hoisting and window; functions, parameters and arguments, arrow functions; objects, constructors, Date and typeof; createElement, appendChild, getElementsByTagName, events and prompt; setTimeout and the 1 3 2 event queue; and loop tracing over arrays beyond the slide for the loop quiz. Every program runs in the browser; the box model, scope, DOM and event-queue figures play step by step. Ends with a 30-item mock quiz in the shape of the Learning Hub quizzes."
         },
         {
-          "id": "comp4537-l2",
-          "title": "Lecture 2",
-          "subtitle": "Architectural patterns, JSON and Web Storage: monolithic, layered and microservices, the course's API-centric architecture, JSON.stringify and JSON.parse, localStorage and sessionStorage",
-          "description": "Lecture 2 of Amir Amintabar's Internet Software Architecture: architecture as the interaction/relation among components and the decisions made before code; the qualities patterns help evaluate (efficiency, maintenance, development and extension, robustness, security, modularity, deployment cost); monolithic, layered n-tier (presentation, business, application, data access) and microservices with their pros and cons; reliability vs robustness vs resilience; the course's simplified API-centric microservice architecture with an API gateway, services on different machines and JSON responses; the course outcomes; JSON as the serialized payload with JSON.stringify and JSON.parse; HTML Web Storage: localStorage vs sessionStorage, per-origin scope, the four localStorage calls, strings only, objects through JSON, the writer.html / reader.html pair, the DevTools Application tab and where data should and should not live. Diagrams of every pattern, a live storage simulator and editable writer and reader pages. Ends with a 20-item mock quiz."
+          "id": "comp4736-p6",
+          "title": "Parts 6 and 7",
+          "subtitle": "IPC 1: race conditions, critical regions, busy waiting, semaphores, mutexes and condition variables, monitors, message passing, barriers, classical problems",
+          "description": "Parts 6 and 7 of Rahim Oraji's lectures (Tanenbaum Ch. 2), the first deck on the final: the print-spooler race, mutual exclusion and the four conditions, disabling interrupts, lock variables, strict alternation, Peterson's solution and TSL/XCHG, the lost wakeup in sleep/wakeup, semaphores with P and V, mutexes and Pthreads condition variables, Java synchronized and monitors, message passing and MPI, barriers, the readers and writers, and the dining philosophers. Every interleaving on the slides is stepped on the playback bar with predict mode, and runnable C++ programs show the race and each fix. Ends with a mock final section and the closed-book recall drill."
         },
         {
-          "id": "comp4537-l3",
-          "title": "Lecture 3",
-          "subtitle": "Why API servers exist, the four parts of a web API, GET vs POST, Postman, and REST's constraints with the microservice gateway",
-          "description": "Lecture 3 of Amir Amintabar's COMP 4537: the review programs (var, let and const scope, the A/B/C hoisting scenarios, the 1 3 2 event-queue script) as predicts; why a monolithic web server that returns rendered HTML pages is a problem for other programs, told through the online movie store, IMDb scraping and the OMDb API server that returns JSON; the API as a documented contract; the anatomy of a web API (headers, data, endpoint, HTTP methods GET, POST, PUT, DELETE) shown on live requests to the app's echo endpoint; the full GET vs POST comparison table (cache, history, bookmark, the 2048-character URL, ASCII only, neither is secure); testing an API with Postman and httpbin; REST as an architectural style, microservices behind an API gateway, and the five RESTful constraints with their principle, benefit and example, plus Code-on-Demand. Ends with a 20-item mock quiz."
+          "id": "comp4736-p8",
+          "title": "Part 8",
+          "subtitle": "IPC 2, IPC on Linux: pipes, named pipes, mmap, shared memory, message queues, POSIX semaphores, signals, sockets",
+          "description": "Part 8 of Rahim Oraji's lectures, the second deck on the final: the Linux calls behind Part 6's ideas. System V vs POSIX and ipcs; pipe() and a pipe from parent to child; FIFOs with mkfifo and mknod; mmap on a file and anonymously; System V shared memory; message queues that outlive their sender; named and unnamed semaphores; signals with a handler, SIG_IGN and SIG_DFL; TCP and UDP call sequences and socketpair. Every program runs, and the pipe, the message queue and the three signal dispositions are stepped on the playback bar with predict mode. Ends with a mock final section and the closed-book recall drill."
         },
         {
-          "id": "comp4537-l4",
-          "title": "Lecture 4",
-          "subtitle": "Servers and Node.js: what a server is, PHP's four steps against Node's three, the restaurant analogy, modules with require and exports, the http, url and fs built-in modules",
-          "description": "Lecture 4 of Amir Amintabar's COMP 4537: a server as a computer running 24/7 reachable over the internet, the client / web server / DB server / file server / mail server figure, what a server-side script can do, Node.js as an open-source cross-platform JavaScript runtime on Chrome V8, how PHP or ASP handles a file request in four steps and Node.js in three, the restaurant analogy (one non-blocking waiter, one blocking waiter, one waiter per table) and the 100-requests-100-threads figure; then VS Code debugging, the area examples and their wrong formulas, a math.js module loaded with require('./modules/math'), the http server with createServer, writeHead(200, ...), write, end and listen(8888), Access-Control-Allow-Origin, url.parse(adr, true) with host, pathname, search and query, the ?name=John server, and the fs file server with its 404 branch. A playback of the three restaurants and of a request passing through createServer's callback; every Node listing pinned with the output the slide shows. Ends with a 20-item mock quiz in the shape of Quiz 7."
+          "id": "comp4736-p9",
+          "title": "Part 9",
+          "subtitle": "Deadlocks: resources, the four conditions, resource-allocation graphs, detection with one and many resources of each type, recovery, resource trajectories, safe and unsafe states, the banker's algorithm, prevention, livelock and starvation",
+          "description": "Part 9 of Rahim Oraji's lectures (Tanenbaum Ch. 6), the third of the four decks on the final: preemptable and nonpreemptable resources; request, use, release with a semaphore per resource and why lock order matters; the four conditions; the four strategies and the ostrich algorithm; resource-allocation graphs and the Fig. 6-4 orderings; the cycle-finding algorithm traced on the seven-process graph; the E, A, C, R matrices and the detection algorithm; recovery by preemption, rollback or killing; resource trajectories with the unsafe box; safe and unsafe states and the banker's algorithm for one and several resources; attacking each condition; livelock with polite processes and starvation with shortest seek first. Every graph, matrix trace and trajectory on the slides is stepped on the playback bar with predict mode. Ends with a mock final section and the closed-book recall drill."
         },
         {
-          "id": "comp4537-l5",
-          "title": "Lecture 5",
-          "subtitle": "AJAX with XMLHttpRequest, the GET demos, CORS and the Same-Origin Policy, POST bodies read in chunks, and connecting Node to MySQL",
-          "description": "Lecture 5 of Amir Amintabar's deck: sending requests from inside a page with XMLHttpRequest in four steps (create the object, set onreadystatechange, open(method, url, async), send()), readyState 0 to 4 (UNSENT, OPENED, HEADERS_RECEIVED, LOADING, DONE) with the Lecture 6 correction of the w3schools table, the status groups 2xx 3xx 4xx 5xx, Demo 1 and Demo 2 against a Node server on port 8888 run live against the app's echo endpoint, the CORS error and the Same-Origin Policy (origin = protocol + domain + port), Access-Control-Allow-Origin, Allow-Methods and Allow-Headers, the OPTIONS preflight and which content types trigger it, POST with application/x-www-form-urlencoded and a server that collects data chunks and answers on end, then CRUD, XAMPP and phpMyAdmin, npm install mysql, createConnection, connect, query and the INSERT of elon musk with 2900. Playback animations for the XHR lifecycle and the browser's CORS check; every request demo runs for real, including the one CORS blocks. Ends with a 20-item mock quiz in the shape of Quiz 10."
+          "id": "comp4736-p10",
+          "title": "Part 10",
+          "subtitle": "Memory management: no abstraction, base and limit registers, swapping, bitmaps and lists, first, next, best, worst and quick fit, the buddy system, virtual memory, paging and address translation, page size, page faults, page table entries, TLBs, inverted and multilevel page tables",
+          "description": "Part 10 of Rahim Oraji's lectures (Tanenbaum Ch. 3), the fourth deck on the final and the one it asks most about: physical addressing and the relocation problem; address spaces with base and limit registers; swapping and the holes it leaves; bitmaps and linked lists; first, next, best, worst and quick fit; the buddy system; overlays, virtual memory and the MMU; pages, frames and the translation formula; the optimal page size; page faults; the MMU's bits and the page table entry; TLBs with soft and hard misses; inverted and two-level page tables. Hole fitting, buddy splits, address translation and TLB lookups are stepped on the playback bar with predict mode. Ends with a mock final section and the closed-book recall drill."
         },
         {
-          "id": "comp4537-l6",
-          "title": "Lecture 6",
-          "subtitle": "Promises: idempotent PUT vs POST vs PATCH, callbacks, the three states, the executor, the event-loop order of Examples 1 to 12, chaining with then, catch and finally, async and await",
-          "description": "Lecture 6 of Amir Amintabar's course: a review of HTTP verbs (PUT replaces, PATCH updates a property, PUT is idempotent and POST is not), first-class functions and callbacks, why a function doing asynchronous work needs both a value and an outcome, then the JavaScript Promise: the boss-and-raise analogy, pending, fulfilled and rejected (fulfilled and rejected are settled), the annotated constructor with its five notes, the executor running immediately, settle-once, Promise.resolve, and the deck's Examples 1 to 12 with their log orders (synchronous code, then microtasks, then timers). Then chaining (returning a value fulfils the next promise, throwing rejects it), .catch as .then(null, f), .finally, unhandled rejections, the DevTools views of a promise before and after 5 seconds, async and await, two successive AJAX calls and callback hell, GET vs POST response size and the corrected readyState table. Event-loop and promise-chain playbacks for every example; twelve new output-order programs; a 30-item mock quiz."
-        },
-        {
-          "id": "comp4537-l7",
-          "title": "Lecture 7",
-          "subtitle": "Databases for API development: tables and keys, CRUD from Node.js to MySQL, reading SQL",
-          "description": "Lecture 7 of Amir Amintabar's COMP 4537: what a database and a DBMS are and the eight DBMS properties, relational (SQL) against NoSQL, a clinic's patient spreadsheet redesigned as Patient and Visit tables joined by Patient_ID, primary and foreign keys, 1:M, 1:1 and M:M through an associative table with a composite primary key, schema against data, the popular MySQL data types, referential integrity, AUTO_INCREMENT and CHECK. Then the part the midterm examines: a Node.js API server that connects to MySQL with the mysql module, creates its table if it does not exist, INSERTs on POST and SELECTs on GET through the (err, result) callback, serves a page on another origin with CORS headers, and follows the principle of least privilege with a SELECT-only database user (a bookstore's books table, in the shape of Lab 5). Ends with a reading reference for the lecture's SQL (WHERE operators, LIKE, IN, BETWEEN, ORDER BY, aggregates, GROUP BY and HAVING, subqueries, the cross product) and a 15-item mock quiz in the shape of Quiz 11."
-        },
-        {
-          "id": "comp4537-midterm",
-          "title": "Midterm",
-          "subtitle": "Exam week Oct 26–30: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 6 in full and the Node-to-MySQL part of lecture 7",
-          "description": "The midterm in its own four question kinds. The rules and scope with a strategy for each kind; twenty new what-prints programs on timers, scope, hoisting, promises, chaining and async/await, each run in the browser after you commit to an answer; a short-answer bank (REST's constraints, GET vs POST, CORS and preflight, blocking vs non-blocking, localStorage vs sessionStorage, idempotency, readyState, monolith vs microservices, the four XHR steps, PHP's four steps vs Node's three) with key points to tick; coding questions (a Node server that returns the date in blue, an XHR GET, a callback rewritten as a promise chain, CORS headers, a query string); two forty-item mock midterms in the exam's mix; the cheat sheet as a lesson and a print-ready letter page; and a closed-book recall drill of every fixed list in the course."
-        }
-      ]
-    },
-    {
-      "id": "libs7102",
-      "code": "LIBS 7102",
-      "title": "Ethics for Computing Professionals",
-      "description": "Vasco Castela's lectures 1 to 5, one module per lecture, plus a Midterm module: moral reasoning drills, Kohlberg's stages, relativism and objectivism, act utilitarianism I and II, every listed practice question answered in writing against a marker's checklist, two mock midterms and a printable answer-skeleton sheet.",
-      "modules": [
-        {
-          "id": "libs7102-l1",
-          "title": "Lecture 1",
-          "subtitle": "Foundations of ethical debate: philosophy and the three branches of ethics, valid and sound arguments, empirical, value and conceptual claims, trick questions, and genuine moral action",
-          "description": "Lecture 1 of LIBS 7102 Ethics for Computing Professionals: what philosophy does that science cannot; meta-, normative and applied ethics; no ought without can, no ought from is, explanation is not justification; arguments, premises and conclusions, and why an argument is never true or false; deductive and inductive arguments; validity, soundness and the slide's practice arguments; empirical, value and conceptual claims and the value-argument shape; the trick questions the exam uses; Gyges' ring, psychological and normative egoism, Hume and Williams on why genuine moral action exists. Ends with a 20-item mock quiz."
-        },
-        {
-          "id": "libs7102-l2",
-          "title": "Lecture 2",
-          "subtitle": "Conventional morality: conflicts of interest, Piaget and Kohlberg's six stages with stage 4.5, why convention is not the final level, and Singer's \"All animals are equal\"",
-          "description": "Lecture 2 of LIBS 7102: the ten conflicts of interest and conventional morality at work; Piaget's two stages; Heinz and Kohlberg's six stages plus 4.5, each with the slide's wording and how it can go wrong; why stage 4 can be a problem and why stage 6 exists beyond democracy; Singer's \"All animals are equal\": equality as a moral ideal, equal consideration of interests, \"Can they suffer?\", speciesism and the reply to Frankena. Practice answers K1 to K4 and a 16-item mock quiz."
-        },
-        {
-          "id": "libs7102-l3",
-          "title": "Lecture 3",
-          "subtitle": "Rejecting ethical relativism: the relativist's claims, why we should judge, Rachels's six claims and the cultural differences argument, shared values, objectivism vs absolutism, and tolerance",
-          "description": "Lecture 3 of LIBS 7102: Microsoft and Strontium and the relativist's two claims; hypermoralism, relativism and getting tolerance just right; \"do not judge\" and the appeal to hypocrisy; Rachels's six claims, descriptive vs normative relativism, why the cultural differences argument is invalid and the three unacceptable consequences; less disagreement than it seems and the values all cultures share; Pojman's definitions of objectivism and absolutism, being an objectivist vs being objective, circumstantialism and the four-box diagram; why an objectivist can be tolerant. Practice answers R1 to R5 and an 18-item mock quiz."
-        },
-        {
-          "id": "libs7102-l4",
-          "title": "Lecture 4",
-          "subtitle": "Act utilitarianism I: from relativism to theories, the hats of hacking, Bentham, equal consideration of interests, the felicific calculus, Mill, the utilitarian procedure, and Jim, the trolley, the fat man, Strangelove and Andy",
-          "description": "Lecture 4 of LIBS 7102: why rejecting relativism needs a normative theory and why \"it depends\" is not relativism; white, black and grey hats and what utilitarianism looks at; Bentham's two sovereign masters, psychological and normative hedonism and the principle of utility; equal consideration of interests and the five-person row, not the majority; the seven dimensions of the felicific calculus and why no kind of action is wrong in itself; Mill's four changes, the Greatest Happiness Principle read correctly, the competent judges and the proof; how a utilitarian can know what to do; Williams's Jim, the trolley, the fat man, Strangelove's ICBM and Andy's lie, each put to you before the verdict. Practice answer U3 and a 20-item mock quiz."
-        },
-        {
-          "id": "libs7102-l5",
-          "title": "Lecture 5",
-          "subtitle": "Act utilitarianism II: dark patterns and Canadian law, how not to describe utilitarianism, Mill's three objections, Nozick and the proof, aggregation, negative responsibility, promises, punishment, justice, and Singer on impartiality and supererogation",
-          "description": "Lecture 5 of LIBS 7102: dark patterns, the FTC, the EU and Canada's PIPEDA, CASL and Bill C-27; consent and avuncular ethics; the essay revisions: not \"for the majority\", not cost-benefit, not \"right because it causes happiness\", the three-step procedure and why it is act utilitarianism; the doctrine of swine, too high for humanity and lack of time with Mill's replies and Sandel's doctors; psychological and normative hedonism, Nozick's experience machine and Mill's proof; aggregating utility, the strong doctrine of negative responsibility, trivial actions and the dying man's promise; rehabilitation, deterrence and vengeance, and Peter and Sarah's pay; Singer's Famine, Affluence and Morality, impartiality, the three kids and the threshold of supererogation; the fourteen objections. Practice answers U1, U2, U4 to U15 and a 22-item mock quiz."
-        },
-        {
-          "id": "libs7102-midterm",
-          "title": "Midterm",
-          "subtitle": "Wednesday Oct 28, in class: four or five two-paragraph answers from about six, closed book, two hours, on paper; lectures 1 to 5",
-          "description": "The LIBS 7102 midterm in its own format. The rules and how to spend 120 minutes; how to write a two-paragraph answer the marker rewards, with one question answered three ways; a moral-reasoning drill of trick and analysis tasks; all twenty-five listed practice questions answered in writing against a marker's checklist; two mock midterms of six questions with computing cases, answer four; and a one-page answer-skeleton sheet to memorize the night before."
+          "id": "comp4736-final",
+          "title": "Final",
+          "subtitle": "Mon Dec 7, 3:30–5:30 pm, in the gym: closed book, LockDown Browser; Part 1 T/F and MCQ, Part 2 written; lecture Parts 6 to 10",
+          "description": "The previous final's 39 surviving Part 1 questions word for word, grouped by topic, with the slide fact behind each answer; its eight written questions with every number worked and the matching animation set to the exam's own data; the instructor's practice final with the posted solutions; and a last-hour page of every list, table and formula across IPC 1, IPC 2, Deadlocks and Memory."
         }
       ]
     }
