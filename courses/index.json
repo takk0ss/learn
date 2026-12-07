@@ -73,6 +73,106 @@
           "description": "The previous final's 39 surviving Part 1 questions word for word, grouped by topic, with the slide fact behind each answer; its eight written questions with every number worked and the matching animation set to the exam's own data; the instructor's practice final with the posted solutions; and a last-hour page of every list, table and formula across IPC 1, IPC 2, Deadlocks and Memory."
         }
       ]
+    },
+    {
+      "id": "comp4537",
+      "code": "COMP 4537",
+      "title": "Internet Software Architecture",
+      "description": "Amir Amintabar's lectures 1 to 7, one module per lecture, plus a Midterm module: JavaScript that runs in the page (scope, hoisting, the event loop, promises), HTML previews, XHR and CORS against live endpoints, Node servers, Node to MySQL, diagrams for every figure, and drills in the midterm's what-prints, short-answer and coding formats with a printable cheat sheet.",
+      "modules": [
+        {
+          "id": "comp4537-l1",
+          "title": "Lecture 1",
+          "subtitle": "Review: why the web is hard, OOP in JavaScript, the course coding style, DevTools and hosting, HTML, CSS, JavaScript values, scope and hoisting, functions, objects and the DOM, timers, loops and arrays",
+          "description": "Lecture 1 of Amir Amintabar's COMP 4537 Internet Software Architecture: the web-vs-desktop challenges table and the device-and-network scenarios; classes, extends and super (Vehicle and Car), composition (Car has an Engine) and the Tesla and Ferrari exercise; the course coding style (const first, then let, never var; no hard-coded user-facing strings; one task per function); the seven DevTools regions; shared, VPS, dedicated and cloud hosting, SSL and index.html; the HTML review (DOCTYPE, the DOM tree, elements and attributes, id and class, the four-part URL); the three ways to style, selectors, combinators and specificity; the box model, display, visibility, position and units; JavaScript's four output methods, six primitives, == vs === and the falsy list; var, let and const scope, hoisting and window; functions, parameters and arguments, arrow functions; objects, constructors, Date and typeof; createElement, appendChild, getElementsByTagName, events and prompt; setTimeout and the 1 3 2 event queue; and loop tracing over arrays beyond the slide for the loop quiz. Every program runs in the browser; the box model, scope, DOM and event-queue figures play step by step. Ends with a 30-item mock quiz in the shape of the Learning Hub quizzes."
+        },
+        {
+          "id": "comp4537-l2",
+          "title": "Lecture 2",
+          "subtitle": "Architectural patterns, JSON and Web Storage: monolithic, layered and microservices, the course's API-centric architecture, JSON.stringify and JSON.parse, localStorage and sessionStorage",
+          "description": "Lecture 2 of Amir Amintabar's Internet Software Architecture: architecture as the interaction/relation among components and the decisions made before code; the qualities patterns help evaluate (efficiency, maintenance, development and extension, robustness, security, modularity, deployment cost); monolithic, layered n-tier (presentation, business, application, data access) and microservices with their pros and cons; reliability vs robustness vs resilience; the course's simplified API-centric microservice architecture with an API gateway, services on different machines and JSON responses; the course outcomes; JSON as the serialized payload with JSON.stringify and JSON.parse; HTML Web Storage: localStorage vs sessionStorage, per-origin scope, the four localStorage calls, strings only, objects through JSON, the writer.html / reader.html pair, the DevTools Application tab and where data should and should not live. Diagrams of every pattern, a live storage simulator and editable writer and reader pages. Ends with a 20-item mock quiz."
+        },
+        {
+          "id": "comp4537-l3",
+          "title": "Lecture 3",
+          "subtitle": "Why API servers exist, the four parts of a web API, GET vs POST, Postman, and REST's constraints with the microservice gateway",
+          "description": "Lecture 3 of Amir Amintabar's COMP 4537: the review programs (var, let and const scope, the A/B/C hoisting scenarios, the 1 3 2 event-queue script) as predicts; why a monolithic web server that returns rendered HTML pages is a problem for other programs, told through the online movie store, IMDb scraping and the OMDb API server that returns JSON; the API as a documented contract; the anatomy of a web API (headers, data, endpoint, HTTP methods GET, POST, PUT, DELETE) shown on live requests to the app's echo endpoint; the full GET vs POST comparison table (cache, history, bookmark, the 2048-character URL, ASCII only, neither is secure); testing an API with Postman and httpbin; REST as an architectural style, microservices behind an API gateway, and the five RESTful constraints with their principle, benefit and example, plus Code-on-Demand. Ends with a 20-item mock quiz."
+        },
+        {
+          "id": "comp4537-l4",
+          "title": "Lecture 4",
+          "subtitle": "Servers and Node.js: what a server is, PHP's four steps against Node's three, the restaurant analogy, modules with require and exports, the http, url and fs built-in modules",
+          "description": "Lecture 4 of Amir Amintabar's COMP 4537: a server as a computer running 24/7 reachable over the internet, the client / web server / DB server / file server / mail server figure, what a server-side script can do, Node.js as an open-source cross-platform JavaScript runtime on Chrome V8, how PHP or ASP handles a file request in four steps and Node.js in three, the restaurant analogy (one non-blocking waiter, one blocking waiter, one waiter per table) and the 100-requests-100-threads figure; then VS Code debugging, the area examples and their wrong formulas, a math.js module loaded with require('./modules/math'), the http server with createServer, writeHead(200, ...), write, end and listen(8888), Access-Control-Allow-Origin, url.parse(adr, true) with host, pathname, search and query, the ?name=John server, and the fs file server with its 404 branch. A playback of the three restaurants and of a request passing through createServer's callback; every Node listing pinned with the output the slide shows. Ends with a 20-item mock quiz in the shape of Quiz 7."
+        },
+        {
+          "id": "comp4537-l5",
+          "title": "Lecture 5",
+          "subtitle": "AJAX with XMLHttpRequest, the GET demos, CORS and the Same-Origin Policy, POST bodies read in chunks, and connecting Node to MySQL",
+          "description": "Lecture 5 of Amir Amintabar's deck: sending requests from inside a page with XMLHttpRequest in four steps (create the object, set onreadystatechange, open(method, url, async), send()), readyState 0 to 4 (UNSENT, OPENED, HEADERS_RECEIVED, LOADING, DONE) with the Lecture 6 correction of the w3schools table, the status groups 2xx 3xx 4xx 5xx, Demo 1 and Demo 2 against a Node server on port 8888 run live against the app's echo endpoint, the CORS error and the Same-Origin Policy (origin = protocol + domain + port), Access-Control-Allow-Origin, Allow-Methods and Allow-Headers, the OPTIONS preflight and which content types trigger it, POST with application/x-www-form-urlencoded and a server that collects data chunks and answers on end, then CRUD, XAMPP and phpMyAdmin, npm install mysql, createConnection, connect, query and the INSERT of elon musk with 2900. Playback animations for the XHR lifecycle and the browser's CORS check; every request demo runs for real, including the one CORS blocks. Ends with a 20-item mock quiz in the shape of Quiz 10."
+        },
+        {
+          "id": "comp4537-l6",
+          "title": "Lecture 6",
+          "subtitle": "Promises: idempotent PUT vs POST vs PATCH, callbacks, the three states, the executor, the event-loop order of Examples 1 to 12, chaining with then, catch and finally, async and await",
+          "description": "Lecture 6 of Amir Amintabar's course: a review of HTTP verbs (PUT replaces, PATCH updates a property, PUT is idempotent and POST is not), first-class functions and callbacks, why a function doing asynchronous work needs both a value and an outcome, then the JavaScript Promise: the boss-and-raise analogy, pending, fulfilled and rejected (fulfilled and rejected are settled), the annotated constructor with its five notes, the executor running immediately, settle-once, Promise.resolve, and the deck's Examples 1 to 12 with their log orders (synchronous code, then microtasks, then timers). Then chaining (returning a value fulfils the next promise, throwing rejects it), .catch as .then(null, f), .finally, unhandled rejections, the DevTools views of a promise before and after 5 seconds, async and await, two successive AJAX calls and callback hell, GET vs POST response size and the corrected readyState table. Event-loop and promise-chain playbacks for every example; twelve new output-order programs; a 30-item mock quiz."
+        },
+        {
+          "id": "comp4537-l7",
+          "title": "Lecture 7",
+          "subtitle": "Databases for API development: tables and keys, CRUD from Node.js to MySQL, reading SQL",
+          "description": "Lecture 7 of Amir Amintabar's COMP 4537: what a database and a DBMS are and the eight DBMS properties, relational (SQL) against NoSQL, a clinic's patient spreadsheet redesigned as Patient and Visit tables joined by Patient_ID, primary and foreign keys, 1:M, 1:1 and M:M through an associative table with a composite primary key, schema against data, the popular MySQL data types, referential integrity, AUTO_INCREMENT and CHECK. Then the part the midterm examines: a Node.js API server that connects to MySQL with the mysql module, creates its table if it does not exist, INSERTs on POST and SELECTs on GET through the (err, result) callback, serves a page on another origin with CORS headers, and follows the principle of least privilege with a SELECT-only database user (a bookstore's books table, in the shape of Lab 5). Ends with a reading reference for the lecture's SQL (WHERE operators, LIKE, IN, BETWEEN, ORDER BY, aggregates, GROUP BY and HAVING, subqueries, the cross product) and a 15-item mock quiz in the shape of Quiz 11."
+        },
+        {
+          "id": "comp4537-midterm",
+          "title": "Midterm",
+          "subtitle": "Exam week Oct 26–30: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 6 in full and the Node-to-MySQL part of lecture 7",
+          "description": "The midterm in its own four question kinds. The rules and scope with a strategy for each kind; twenty new what-prints programs on timers, scope, hoisting, promises, chaining and async/await, each run in the browser after you commit to an answer; a short-answer bank (REST's constraints, GET vs POST, CORS and preflight, blocking vs non-blocking, localStorage vs sessionStorage, idempotency, readyState, monolith vs microservices, the four XHR steps, PHP's four steps vs Node's three) with key points to tick; coding questions (a Node server that returns the date in blue, an XHR GET, a callback rewritten as a promise chain, CORS headers, a query string); two forty-item mock midterms in the exam's mix; the cheat sheet as a lesson and a print-ready letter page; and a closed-book recall drill of every fixed list in the course."
+        }
+      ]
+    },
+    {
+      "id": "libs7102",
+      "code": "LIBS 7102",
+      "title": "Ethics for Computing Professionals",
+      "description": "Vasco Castela's lectures 1 to 5, one module per lecture, plus a Midterm module: moral reasoning drills, Kohlberg's stages, relativism and objectivism, act utilitarianism I and II, every listed practice question answered in writing against a marker's checklist, two mock midterms and a printable answer-skeleton sheet.",
+      "modules": [
+        {
+          "id": "libs7102-l1",
+          "title": "Lecture 1",
+          "subtitle": "Foundations of ethical debate: philosophy and the three branches of ethics, valid and sound arguments, empirical, value and conceptual claims, trick questions, and genuine moral action",
+          "description": "Lecture 1 of LIBS 7102 Ethics for Computing Professionals: what philosophy does that science cannot; meta-, normative and applied ethics; no ought without can, no ought from is, explanation is not justification; arguments, premises and conclusions, and why an argument is never true or false; deductive and inductive arguments; validity, soundness and the slide's practice arguments; empirical, value and conceptual claims and the value-argument shape; the trick questions the exam uses; Gyges' ring, psychological and normative egoism, Hume and Williams on why genuine moral action exists. Ends with a 20-item mock quiz."
+        },
+        {
+          "id": "libs7102-l2",
+          "title": "Lecture 2",
+          "subtitle": "Conventional morality: conflicts of interest, Piaget and Kohlberg's six stages with stage 4.5, why convention is not the final level, and Singer's \"All animals are equal\"",
+          "description": "Lecture 2 of LIBS 7102: the ten conflicts of interest and conventional morality at work; Piaget's two stages; Heinz and Kohlberg's six stages plus 4.5, each with the slide's wording and how it can go wrong; why stage 4 can be a problem and why stage 6 exists beyond democracy; Singer's \"All animals are equal\": equality as a moral ideal, equal consideration of interests, \"Can they suffer?\", speciesism and the reply to Frankena. Practice answers K1 to K4 and a 16-item mock quiz."
+        },
+        {
+          "id": "libs7102-l3",
+          "title": "Lecture 3",
+          "subtitle": "Rejecting ethical relativism: the relativist's claims, why we should judge, Rachels's six claims and the cultural differences argument, shared values, objectivism vs absolutism, and tolerance",
+          "description": "Lecture 3 of LIBS 7102: Microsoft and Strontium and the relativist's two claims; hypermoralism, relativism and getting tolerance just right; \"do not judge\" and the appeal to hypocrisy; Rachels's six claims, descriptive vs normative relativism, why the cultural differences argument is invalid and the three unacceptable consequences; less disagreement than it seems and the values all cultures share; Pojman's definitions of objectivism and absolutism, being an objectivist vs being objective, circumstantialism and the four-box diagram; why an objectivist can be tolerant. Practice answers R1 to R5 and an 18-item mock quiz."
+        },
+        {
+          "id": "libs7102-l4",
+          "title": "Lecture 4",
+          "subtitle": "Act utilitarianism I: from relativism to theories, the hats of hacking, Bentham, equal consideration of interests, the felicific calculus, Mill, the utilitarian procedure, and Jim, the trolley, the fat man, Strangelove and Andy",
+          "description": "Lecture 4 of LIBS 7102: why rejecting relativism needs a normative theory and why \"it depends\" is not relativism; white, black and grey hats and what utilitarianism looks at; Bentham's two sovereign masters, psychological and normative hedonism and the principle of utility; equal consideration of interests and the five-person row, not the majority; the seven dimensions of the felicific calculus and why no kind of action is wrong in itself; Mill's four changes, the Greatest Happiness Principle read correctly, the competent judges and the proof; how a utilitarian can know what to do; Williams's Jim, the trolley, the fat man, Strangelove's ICBM and Andy's lie, each put to you before the verdict. Practice answer U3 and a 20-item mock quiz."
+        },
+        {
+          "id": "libs7102-l5",
+          "title": "Lecture 5",
+          "subtitle": "Act utilitarianism II: dark patterns and Canadian law, how not to describe utilitarianism, Mill's three objections, Nozick and the proof, aggregation, negative responsibility, promises, punishment, justice, and Singer on impartiality and supererogation",
+          "description": "Lecture 5 of LIBS 7102: dark patterns, the FTC, the EU and Canada's PIPEDA, CASL and Bill C-27; consent and avuncular ethics; the essay revisions: not \"for the majority\", not cost-benefit, not \"right because it causes happiness\", the three-step procedure and why it is act utilitarianism; the doctrine of swine, too high for humanity and lack of time with Mill's replies and Sandel's doctors; psychological and normative hedonism, Nozick's experience machine and Mill's proof; aggregating utility, the strong doctrine of negative responsibility, trivial actions and the dying man's promise; rehabilitation, deterrence and vengeance, and Peter and Sarah's pay; Singer's Famine, Affluence and Morality, impartiality, the three kids and the threshold of supererogation; the fourteen objections. Practice answers U1, U2, U4 to U15 and a 22-item mock quiz."
+        },
+        {
+          "id": "libs7102-midterm",
+          "title": "Midterm",
+          "subtitle": "Wednesday Oct 28, in class: four or five two-paragraph answers from about six, closed book, two hours, on paper; lectures 1 to 5",
+          "description": "The LIBS 7102 midterm in its own format. The rules and how to spend 120 minutes; how to write a two-paragraph answer the marker rewards, with one question answered three ways; a moral-reasoning drill of trick and analysis tasks; all twenty-five listed practice questions answered in writing against a marker's checklist; two mock midterms of six questions with computing cases, answer four; and a one-page answer-skeleton sheet to memorize the night before."
+        }
+      ]
     }
   ]
 }
