@@ -1,0 +1,49 @@
+{
+  "title": "LIBS 7102 · Lecture 6",
+  "subtitle": "Kant I: intellectual property and absolutism, rejecting hedonism and consequentialism, moral worth and duty, hypothetical and categorical imperatives, the universal law and humanity formulas, the four-step test and the four kinds of duty, Mill's misreading and supererogation",
+  "description": "Lecture 6 of LIBS 7102: copyright, patents and trade secrets as the product of labour, and why theft is always wrong for Kant (you cannot steal from duty); deontic vs aretaic, consequentialist vs deontological; Kant's three contrasts; pleasure and pain are not our sovereign masters; reason as the foundation of morality and how foreseeable consequences shape the motive; moral worth (the shopkeeper, the sick child); hypothetical vs categorical imperatives; the universal law and humanity formulas (the baker, Korsgaard); the SEP four-step test, contradiction in conception and in will, perfect and imperfect duties, permissible actions; Mill's charge of consequentialism, the Golden Rule, supererogation and the advantages of Kantian ethics; the leaked-algorithm and stolen-code cases. Practice answers K1 to K11 and an 18-item mock quiz.",
+  "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, on paper, 30 % of the course. Half the marks are short answers on all lectures (answer, for example, 3 or 4 of 6); half are an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required** and utilitarianism is not. This lecture feeds eleven of the fifteen listed Kant questions and the Kant half of the essay.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "mock-quiz-l6", "note": "take it cold (about 20 min) to see what you already know" },
+      { "lesson": "moral-worth-from-duty", "note": "K1 to K3: write each answer before revealing" },
+      { "lesson": "imperatives-and-two-formulas", "note": "K4, K5, K11" },
+      { "lesson": "testing-maxims", "note": "K7 to K10: the four steps are the core of any Kant essay paragraph" },
+      { "lesson": "ip-cases-with-kant", "note": "a full worked application, the model for the essay" },
+      { "lesson": "reason-not-pleasure", "note": "K6 and the foreseeable-consequences point" },
+      { "lesson": "mill-misreads-kant-and-supererogation", "note": "the consequentialism objection and Kant's advantages" },
+      { "lesson": "mock-quiz-l6", "note": "retake; aim for 90 % or better" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Property and the foundations",
+      "lessons": [
+        { "id": "ip-and-kants-absolutism", "title": "Stealing intellectual property is theft, and for Kant theft is wrong in every circumstance", "file": "chapters/01-ip-and-kants-absolutism.md" },
+        { "id": "reason-not-pleasure", "title": "Kant rejects hedonism and consequentialism: reason, not pleasure, is the foundation of morality", "file": "chapters/02-reason-not-pleasure.md" },
+        { "id": "moral-worth-from-duty", "title": "An action has moral worth only if it is right and done because it is right", "file": "chapters/03-moral-worth-from-duty.md" }
+      ]
+    },
+    {
+      "title": "2. The Categorical Imperative",
+      "lessons": [
+        { "id": "imperatives-and-two-formulas", "title": "A hypothetical imperative depends on a desire; the Categorical Imperative binds without exception", "file": "chapters/04-imperatives-and-two-formulas.md" },
+        { "id": "testing-maxims", "title": "A maxim is tested in four steps: failing the first gives a perfect duty, failing the second an imperfect one", "file": "chapters/05-testing-maxims.md" },
+        { "id": "mill-misreads-kant-and-supererogation", "title": "Kant is not a consequentialist, and his imperfect duties leave room for supererogation", "file": "chapters/06-mill-misreads-kant-and-supererogation.md" }
+      ]
+    },
+    {
+      "title": "3. Applying it",
+      "lessons": [
+        { "id": "ip-cases-with-kant", "title": "Kant's verdict on the leaked algorithm and the stolen code does not depend on the wider benefits", "file": "chapters/07-ip-cases-with-kant.md" }
+      ]
+    },
+    {
+      "title": "4. Mock quiz",
+      "lessons": [
+        { "id": "mock-quiz-l6", "title": "Mock quiz: Lecture 6", "file": "chapters/08-mock-quiz-l6.md" }
+      ]
+    }
+  ]
+}

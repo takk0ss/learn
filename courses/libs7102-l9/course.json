@@ -1,0 +1,106 @@
+{
+  "title": "LIBS 7102 · Lecture 9",
+  "subtitle": "Virtue ethics II: remote bullying and the online disinhibition effect, the instructor's common mistakes on the final, reason in Aristotle and Hume, moral education and responsibility, natural and artificial virtues, anti-codifiability and relativism, Hursthouse, and compatibility with Kant and utilitarianism",
+  "description": "Lecture 9 of LIBS 7102: bullying in the remote-work era, empathy and eye contact, Suler's six factors; the instructor's common mistakes on relativism, utilitarianism, objectivism and the essay; Mill, Kant, Hume and Aristotle on reason and emotion; whether Aristotle reasons about ends and phronesis; virtue as a skill learned by habit, the camping example, the that and the why, the gang hitman; responsibility for character, the drunk and Hume's compatibilism; natural virtues (benevolence, loyalty) and the artificial virtue of justice, the seditious bigot, the steady and general point of view; the anti-codifiability thesis, classical AI vs neural networks, detecting vs defining virtue; Hursthouse's criterion of right action, levels of moral knowledge and costly action; compatibility with other theories and the guidelines. Practice answers VE1 and VE2 and an 18-item mock quiz.",
+  "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, on paper, 30 % of the course. Half the marks are short answers on all lectures (answer, for example, 3 or 4 of 6); half are an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required** and utilitarianism is not. This lecture has the instructor's list of common mistakes on the final, two of the ten listed virtue-ethics questions, and the rules for combining theories in the essay.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "mock-quiz-l9",
+        "note": "take it cold (about 20 min) to see what you already know"
+      },
+      {
+        "lesson": "common-mistakes-on-the-final",
+        "note": "read every mistake: this is the marking guide"
+      },
+      {
+        "lesson": "anti-codifiability-and-relativism",
+        "note": "VE1"
+      },
+      {
+        "lesson": "moral-education-and-responsibility",
+        "note": "VE2 and the answer to Kant's objection"
+      },
+      {
+        "lesson": "deciding-with-virtue-ethics",
+        "note": "Hursthouse: how to apply VE in the essay"
+      },
+      {
+        "lesson": "compatibility-and-guidelines",
+        "note": "what you may and may not combine in the essay"
+      },
+      {
+        "lesson": "mock-quiz-l9",
+        "note": "retake; aim for 90 % or better"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Remote bullying and the final",
+      "lessons": [
+        {
+          "id": "remote-bullying-and-disinhibition",
+          "title": "Remote bullying is a problem of character and empathy, and the online disinhibition effect explains why it grows",
+          "file": "chapters/01-remote-bullying-and-disinhibition.md"
+        },
+        {
+          "id": "common-mistakes-on-the-final",
+          "title": "The instructor lists the mistakes that lose marks on the final: relativism, utilitarianism, objectivism and the essay",
+          "file": "chapters/02-common-mistakes-on-the-final.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Reason and learning to be moral",
+      "lessons": [
+        {
+          "id": "reason-in-aristotle",
+          "title": "Aristotle's practical reason fine-tunes and applies fixed virtues, so we do reason about ends in that sense",
+          "file": "chapters/03-reason-in-aristotle.md"
+        },
+        {
+          "id": "moral-education-and-responsibility",
+          "title": "Children learn the that of virtue by habit and the why by practical reason, and we are responsible for the character we acquire",
+          "file": "chapters/04-moral-education-and-responsibility.md"
+        },
+        {
+          "id": "natural-and-artificial-virtues",
+          "title": "Hume's natural virtues fade with distance, so we must learn the artificial virtue of justice",
+          "file": "chapters/05-natural-and-artificial-virtues.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Using virtue ethics",
+      "lessons": [
+        {
+          "id": "anti-codifiability-and-relativism",
+          "title": "Virtue ethics denies that any code could do the work of a virtuous person, and that makes it non-absolutist, not relativist",
+          "file": "chapters/06-anti-codifiability-and-relativism.md"
+        },
+        {
+          "id": "deciding-with-virtue-ethics",
+          "title": "Hursthouse: an action is right if it is what a virtuous agent would characteristically do in the circumstances",
+          "file": "chapters/07-deciding-with-virtue-ethics.md"
+        },
+        {
+          "id": "compatibility-and-guidelines",
+          "title": "The three theories are incompatible, but a virtuous person can consult Kant and utility on the way to a decision",
+          "file": "chapters/08-compatibility-and-guidelines.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Mock quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l9",
+          "title": "Mock quiz: Lecture 9",
+          "file": "chapters/09-mock-quiz-l9.md"
+        }
+      ]
+    }
+  ]
+}

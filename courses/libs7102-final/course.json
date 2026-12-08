@@ -1,0 +1,111 @@
+{
+  "title": "LIBS 7102 · Final",
+  "subtitle": "Wednesday Dec 9, 8:00 to 10:00 AM: short answers on all lectures (for example 3 or 4 of 6) and an essay on a moral dilemma with Kant and virtue ethics; closed book, on paper",
+  "description": "The LIBS 7102 final in its own format. The rules and how to split 120 minutes between the two halves; how the essay is marked and how to plan it in ten minutes; the 25-question final exam prep quiz word for word; all 39 listed questions for lectures 6 to 10 answered in writing against a marker's checklist; a fully worked Kant and virtue-ethics essay on a new computing dilemma; two mock finals; and a page of answer skeletons for the night before.",
+  "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, comprehensive, on paper, 30 % of the course. Two sections worth 50 % each: short answers on all lectures, where you may skip one or more (for example, answer 3 or 4 of 6); and an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required**, Rawls and Nozick possibly, and utilitarianism is not. Lectures 11 and 12 (Friedman, Solomon) were not taught and are left out.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "final-format-and-rules",
+        "note": "read the rules and the time split (5 min)"
+      },
+      {
+        "lesson": "writing-the-exam-essay",
+        "note": "learn the essay plan and the mistakes that cap the mark"
+      },
+      {
+        "lesson": "worked-essay",
+        "note": "plan the dilemma yourself in ten minutes, then compare with the model"
+      },
+      {
+        "lesson": "kant-listed-questions",
+        "note": "write each answer before revealing; skip the ones you aced in lectures 6 and 7"
+      },
+      {
+        "lesson": "virtue-and-justice-listed-questions",
+        "note": "the same for lectures 8 to 10"
+      },
+      {
+        "lesson": "mock-final-a",
+        "note": "a timed run: three short answers and the essay in 110 minutes"
+      },
+      {
+        "lesson": "answer-skeletons",
+        "note": "read the skeletons and recite the definitions"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The exam",
+      "lessons": [
+        {
+          "id": "final-format-and-rules",
+          "title": "The final: short answers on all lectures and an essay with Kant and virtue ethics, two hours, closed book",
+          "file": "chapters/01-final-format-and-rules.md"
+        },
+        {
+          "id": "writing-the-exam-essay",
+          "title": "The essay names the action and the one theory that justifies it, then shows why the other theory fails",
+          "file": "chapters/02-writing-the-exam-essay.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Drills",
+      "lessons": [
+        {
+          "id": "final-prep-quiz",
+          "title": "The final exam prep quiz: all 25 questions, word for word",
+          "file": "chapters/03-final-prep-quiz.md"
+        },
+        {
+          "id": "kant-listed-questions",
+          "title": "The 15 listed Kant questions, answered in writing",
+          "file": "chapters/04-kant-listed-questions.md"
+        },
+        {
+          "id": "virtue-and-justice-listed-questions",
+          "title": "The 24 listed virtue-ethics and Rawls-Nozick questions, answered in writing",
+          "file": "chapters/05-virtue-and-justice-listed-questions.md"
+        }
+      ]
+    },
+    {
+      "title": "3. The essay",
+      "lessons": [
+        {
+          "id": "worked-essay",
+          "title": "A worked essay: the engineer, the safety flaw and the NDA, argued from virtue ethics against Kant",
+          "file": "chapters/06-worked-essay.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Mock finals",
+      "lessons": [
+        {
+          "id": "mock-final-a",
+          "title": "Mock final A: six short answers, answer three or four, and an essay",
+          "file": "chapters/07-mock-final-a.md"
+        },
+        {
+          "id": "mock-final-b",
+          "title": "Mock final B: six short answers, answer three or four, and an essay",
+          "file": "chapters/08-mock-final-b.md"
+        }
+      ]
+    },
+    {
+      "title": "5. The night before",
+      "lessons": [
+        {
+          "id": "answer-skeletons",
+          "title": "Answer skeletons, the essay plan and the definitions to know by heart",
+          "file": "chapters/09-answer-skeletons.md"
+        }
+      ]
+    }
+  ]
+}

@@ -19,3 +19,9 @@ docs/
 
 # COMP 4736 slide renders (instructor/textbook figures; the repo is public)
 courses/comp4736-*/slides/
+
+# LIBS 7102 instructor material, read locally only (the repo is public)
+/LIBS7102FinalPrep/
+
+# LIBS 7102 slide renders (instructor slides; figures/ holds the committed crops)
+courses/libs7102-*/slides/

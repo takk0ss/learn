@@ -1,0 +1,101 @@
+{
+  "title": "LIBS 7102 · Lecture 7",
+  "subtitle": "Kant II: open source and freedom from rules, the autonomy formula, heteronomy, Kant on suicide and Edwards' critique, the problems of absolutism (conflicting duties, social utility, the murderer at the door, misleading truths), inclination and motivation, and freedom and determinism",
+  "description": "Lecture 7 of LIBS 7102: open source is free but not free from rules; part-time anarchy; OSS vs public domain and its drawbacks; respecting a licence as keeping a promise; the autonomy formula, the holy will, heteronomy (the wallet) and autonomy as the only real freedom; Kant on suicide, religion and the Euthyphro problem, and Paul Edwards' critique; conflicts between absolute duties, the rejection of social utility (1000 lives), the murderer at the door and misleading truths; are inclinations accidental, Charlie and the Porsche, Hume's belief + desire, the genius embezzler, the drug lord and the BCIT student; the uncaused cause, the sensible and intelligible worlds and the physical brain; the misused-code and exclusive-feature cases. Practice answers K12 to K15 and a 17-item mock quiz.",
+  "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, on paper, 30 % of the course. Half the marks are short answers on all lectures (answer, for example, 3 or 4 of 6); half are an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required** and utilitarianism is not. This lecture feeds four of the fifteen listed Kant questions and supplies the objections a Kant essay must answer.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "mock-quiz-l7",
+        "note": "take it cold (about 20 min) to see what you already know"
+      },
+      {
+        "lesson": "autonomy-and-heteronomy",
+        "note": "K13 to K15: write each answer before revealing"
+      },
+      {
+        "lesson": "suicide-and-edwards",
+        "note": "K12"
+      },
+      {
+        "lesson": "absolutism-and-its-costs",
+        "note": "the objections an essay's counter-argument paragraph uses"
+      },
+      {
+        "lesson": "inclination-and-motivation",
+        "note": "the bridge to virtue ethics: Charlie, Hume, the drug lord"
+      },
+      {
+        "lesson": "open-source-cases-with-kant",
+        "note": "a full worked application"
+      },
+      {
+        "lesson": "mock-quiz-l7",
+        "note": "retake; aim for 90 % or better"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Freedom and the moral law",
+      "lessons": [
+        {
+          "id": "open-source-and-rules",
+          "title": "Open source is free but not free from rules, and its licences are still property rights",
+          "file": "chapters/01-open-source-and-rules.md"
+        },
+        {
+          "id": "autonomy-and-heteronomy",
+          "title": "Autonomy is acting on a law you give yourself by reason; following inclination is heteronomy",
+          "file": "chapters/02-autonomy-and-heteronomy.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Problems with Kantian ethics",
+      "lessons": [
+        {
+          "id": "suicide-and-edwards",
+          "title": "Kant forbids suicide as using oneself as a mere means, and Edwards finds his arguments flawed by Kant's own principles",
+          "file": "chapters/03-suicide-and-edwards.md"
+        },
+        {
+          "id": "absolutism-and-its-costs",
+          "title": "Absolute duties cannot conflict, cannot yield to social utility and cannot bend for the murderer at the door",
+          "file": "chapters/04-absolutism-and-its-costs.md"
+        },
+        {
+          "id": "inclination-and-motivation",
+          "title": "Virtue ethics doubts that inclinations are accidental, that duty is demanding enough and that immorality is irrational",
+          "file": "chapters/05-inclination-and-motivation.md"
+        },
+        {
+          "id": "freedom-and-determinism",
+          "title": "Kant places moral freedom in the intelligible world, out of reach of the laws of cause and effect",
+          "file": "chapters/06-freedom-and-determinism.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Applying it",
+      "lessons": [
+        {
+          "id": "open-source-cases-with-kant",
+          "title": "Closing a copyleft library to fund charity is still breaking a promise, and Kant judges it by the maxim",
+          "file": "chapters/07-open-source-cases-with-kant.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Mock quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l7",
+          "title": "Mock quiz: Lecture 7",
+          "file": "chapters/08-mock-quiz-l7.md"
+        }
+      ]
+    }
+  ]
+}

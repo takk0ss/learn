@@ -1,0 +1,21 @@
+{
+  "deontic": "A theory that states what we ought to do, rather than what kind of person we should be (slide 5). Utilitarianism and Kant are both deontic. See [Stealing intellectual property is theft](#/libs7102-l6/ip-and-kants-absolutism).",
+  "aretaic": "A virtue theory: it asks what kind of person we should be. Arete means \"excellence\" (slide 5). See [Stealing intellectual property is theft](#/libs7102-l6/ip-and-kants-absolutism).",
+  "deontological": "A deontic theory that rejects consequentialism: actions are right or wrong regardless of their consequences. Kant's theory is deontological (slide 5). See [Stealing intellectual property is theft](#/libs7102-l6/ip-and-kants-absolutism).",
+  "inclination|inclinations": "A desire or emotion one happens to have (self-interest, fear, sympathy, love). For Kant inclinations are accidental and give an action no moral worth (slide 16). See [Moral worth](#/libs7102-l6/moral-worth-from-duty).",
+  "moral worth": "What an action has when it is right and done because it is right, from duty (slide 15). See [Moral worth](#/libs7102-l6/moral-worth-from-duty).",
+  "duty|from duty": "The necessity of acting out of reverence for the moral law (course notes). Acting from duty = acting from reason (slide 15). See [Moral worth](#/libs7102-l6/moral-worth-from-duty).",
+  "hypothetical imperative": "A command of reason that applies only conditionally, assuming the presence of a desire: \"if you want X, do Y\". Means-end reasoning (slide 18). See [Imperatives](#/libs7102-l6/imperatives-and-two-formulas).",
+  "Categorical Imperative|CI": "The supreme principle of morality: it admits of no exceptions and defines ends, not just means (slide 18). Three formulations: universal law, humanity, autonomy. See [Imperatives](#/libs7102-l6/imperatives-and-two-formulas).",
+  "humanity formula": "\"We should never act in such a way that we treat Humanity, whether in ourselves or in others, as a [mere] means, but always as an end in itself\" (slide 20). See [Imperatives](#/libs7102-l6/imperatives-and-two-formulas).",
+  "maxim": "The principle stating one's reason for acting in a circumstance: \"I will A in C in order to realize or produce E\" (SEP, course notes). See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "universalize|universalizing": "Recast a maxim as a universal law of nature governing all rational agents (step 2, slide 24). A test in one's own mind, not actual consent. See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "contradiction in conception": "A maxim that is not even conceivable in a world governed by it as a law (Test 1). Gives a perfect duty (slide 25). See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "contradiction in will": "A maxim that is conceivable as a universal law but cannot be rationally willed (Test 2). Gives an imperfect duty (slide 25). See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "perfect duty|perfect duties": "An absolute prohibition admitting no exceptions: no suicide, no lying (slides 25 to 27). See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "imperfect duty|imperfect duties": "A duty to pursue a policy that admits exceptions: improve oneself, help others, at least sometimes (slides 25 to 27). See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "permissible": "Passes both tests: not forbidden, but not a duty either (slide 32). See [Testing maxims](#/libs7102-l6/testing-maxims).",
+  "criterion of right": "A method or test for what is right, as opposed to the motive that makes an action right (slides 29 to 30). Mill confused the two. See [Kant is not a consequentialist](#/libs7102-l6/mill-misreads-kant-and-supererogation).",
+  "supererogation|supererogatory": "Going beyond what duty requires. Kant's imperfect duties set a threshold of supererogation that utilitarianism lacks (slide 33). See [Kant is not a consequentialist](#/libs7102-l6/mill-misreads-kant-and-supererogation).",
+  "trade secret|trade secrets": "Confidential information with commercial value, a form of intellectual property; for the most part intangible, but the product of someone's labour (slide 3). See [Stealing intellectual property is theft](#/libs7102-l6/ip-and-kants-absolutism)."
+}

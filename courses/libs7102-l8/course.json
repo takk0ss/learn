@@ -1,0 +1,101 @@
+{
+  "title": "LIBS 7102 · Lecture 8",
+  "subtitle": "Virtue ethics I: remote work (trust or surveillance), Aristotle and Hume, objectivism and secondary qualities, Hume's theory of motivation, what a virtue is, true interest, eudaimonia, and the continent, incontinent and perfectly virtuous",
+  "description": "Lecture 8 of LIBS 7102: remote work, self-policing vs digital surveillance and Gyges' ring; Aristotle, divine command theory, Aquinas and Hume's sentimentalism; virtue ethics between Kant and utilitarianism; Locke's secondary qualities, response-dependent moral value and objective human needs; Kant's two motives vs Hume's motive = desire + belief, reason as a slave of the passions, calm and lively passions, Hume's law; the golden mean, dispositions useful to oneself and others, monkish virtues, intrinsic and extrinsic value; self-interest, one's interests and true interest; eudaimonia as a flourishing life constituted by virtuous action; akrasia and enkrateia, the weak and impetuous incontinent, the continent and the perfectly virtuous, Socrates, the grenade and luck; slide 32's dilemmas. Practice answers VE3 to VE10 and an 18-item mock quiz.",
+  "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, on paper, 30 % of the course. Half the marks are short answers on all lectures (answer, for example, 3 or 4 of 6); half are an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required** and utilitarianism is not. This lecture feeds eight of the ten listed virtue-ethics questions and five of the twenty-five prep-quiz items.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "mock-quiz-l8",
+        "note": "take it cold (about 20 min) to see what you already know"
+      },
+      {
+        "lesson": "humes-theory-of-motivation",
+        "note": "VE7 to VE9: write each answer before revealing"
+      },
+      {
+        "lesson": "four-characters-and-costly-virtue",
+        "note": "VE5, VE6 (a trap question)"
+      },
+      {
+        "lesson": "true-interest-and-eudaimonia",
+        "note": "VE4, VE10"
+      },
+      {
+        "lesson": "what-is-a-virtue",
+        "note": "VE3"
+      },
+      {
+        "lesson": "dilemmas-with-virtue-ethics",
+        "note": "how to apply VE in the essay"
+      },
+      {
+        "lesson": "mock-quiz-l8",
+        "note": "retake; aim for 90 % or better"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Foundations",
+      "lessons": [
+        {
+          "id": "remote-work-and-virtue-ethics",
+          "title": "Virtue ethics asks what kind of person to be, and offers remote work trust instead of surveillance",
+          "file": "chapters/01-remote-work-and-virtue-ethics.md"
+        },
+        {
+          "id": "objectivism-in-virtue-ethics",
+          "title": "Moral value is real like colour: it depends on human responses, and human needs are objective",
+          "file": "chapters/02-objectivism-in-virtue-ethics.md"
+        },
+        {
+          "id": "humes-theory-of-motivation",
+          "title": "Hume: every motive is a desire plus a belief, so reason alone never moves us",
+          "file": "chapters/03-humes-theory-of-motivation.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Virtue and the good life",
+      "lessons": [
+        {
+          "id": "what-is-a-virtue",
+          "title": "A virtue is a golden mean for Aristotle and a disposition useful to oneself and others for Hume",
+          "file": "chapters/04-what-is-a-virtue.md"
+        },
+        {
+          "id": "true-interest-and-eudaimonia",
+          "title": "Virtue is in one's true interest, and virtuous action constitutes a flourishing life",
+          "file": "chapters/05-true-interest-and-eudaimonia.md"
+        },
+        {
+          "id": "four-characters-and-costly-virtue",
+          "title": "Virtuous action is unpleasant only for the continent, who wins an inner conflict the perfectly virtuous never has",
+          "file": "chapters/06-four-characters-and-costly-virtue.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Applying it",
+      "lessons": [
+        {
+          "id": "dilemmas-with-virtue-ethics",
+          "title": "Virtue ethics settles slide 32's dilemmas by weighing which virtues the situation calls for, not by a rule",
+          "file": "chapters/07-dilemmas-with-virtue-ethics.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Mock quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l8",
+          "title": "Mock quiz: Lecture 8",
+          "file": "chapters/08-mock-quiz-l8.md"
+        }
+      ]
+    }
+  ]
+}

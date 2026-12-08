@@ -1,0 +1,109 @@
+{
+  "title": "LIBS 7102 · Lecture 10",
+  "subtitle": "Rawls, Nozick, Locke: the moral force of contracts, social contracts and Hobbes, the veil of ignorance and Rawls's two principles, aristocracy, equality, the free market and the race metaphor, Nozick's minimal state and entitlement theory, Locke on property, Wilt Chamberlain, and Nagel's objection",
+  "description": "Lecture 10 of LIBS 7102: distributive justice; contracts need consent plus reciprocal benefit (the \\$50,000 toilet, minimum wage in a one-job town, the salary and the NDA); social contracts, Hobbes and Rawls's Kantian contract; the veil of ignorance and the original position; the negative and positive guiding ideas; equal basic liberties, the difference principle and open offices; feudal aristocracy, equal distribution, the free market, meritocracy with formal and full equality of opportunity, the ball and chain; Nozick's natural rights, coercion and the minimal state; time-slice vs historical justice, justice in acquisition and transfer, the hiker; Bill Gates, taxation as slavery, forced charity, Locke's self-ownership and labour theory of property, Wilt Chamberlain, the natural lottery; Nozick's replies, Nagel's objection and slide 50's role play. Practice answers RN1 to RN14 and an 18-item mock quiz.",
+  "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, on paper, 30 % of the course. Half the marks are short answers on all lectures (answer, for example, 3 or 4 of 6); half are an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required** and Rawls and Nozick may be useful. This lecture feeds all fourteen listed Rawls and Nozick questions.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "mock-quiz-l10",
+        "note": "take it cold (about 20 min) to see what you already know"
+      },
+      {
+        "lesson": "veil-and-two-principles",
+        "note": "RN1, RN4, RN5"
+      },
+      {
+        "lesson": "distribution-systems-and-the-race",
+        "note": "RN2, RN3, RN6, RN9: the race metaphor"
+      },
+      {
+        "lesson": "contracts-and-social-contracts",
+        "note": "RN7"
+      },
+      {
+        "lesson": "nozick-and-the-minimal-state",
+        "note": "RN10, RN12"
+      },
+      {
+        "lesson": "historical-entitlement",
+        "note": "RN11, RN13"
+      },
+      {
+        "lesson": "redistribution-locke-and-wilt",
+        "note": "RN8"
+      },
+      {
+        "lesson": "objections-and-contracts",
+        "note": "RN14"
+      },
+      {
+        "lesson": "mock-quiz-l10",
+        "note": "retake; aim for 90 % or better"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Rawls",
+      "lessons": [
+        {
+          "id": "contracts-and-social-contracts",
+          "title": "A contract has moral force from consent plus reciprocal benefit, and a social contract shows why benefit matters",
+          "file": "chapters/01-contracts-and-social-contracts.md"
+        },
+        {
+          "id": "veil-and-two-principles",
+          "title": "Behind the veil of ignorance we would choose equal basic liberties and the difference principle",
+          "file": "chapters/02-veil-and-two-principles.md"
+        },
+        {
+          "id": "distribution-systems-and-the-race",
+          "title": "Rawls rejects aristocracy, equal shares, the free market and even meritocracy, and lets the fast runner win on one condition",
+          "file": "chapters/03-distribution-systems-and-the-race.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Nozick and Locke",
+      "lessons": [
+        {
+          "id": "nozick-and-the-minimal-state",
+          "title": "Nozick: individuals are not available for society's use, so only a minimal state can be justified",
+          "file": "chapters/04-nozick-and-the-minimal-state.md"
+        },
+        {
+          "id": "historical-entitlement",
+          "title": "Nozick judges a distribution by how it came about: just acquisition and just transfer create entitlement",
+          "file": "chapters/05-historical-entitlement.md"
+        },
+        {
+          "id": "redistribution-locke-and-wilt",
+          "title": "Nozick calls taxation forced labour, grounds property in Locke's self-ownership, and uses Wilt Chamberlain against Rawls",
+          "file": "chapters/06-redistribution-locke-and-wilt.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Rawls against Nozick",
+      "lessons": [
+        {
+          "id": "objections-and-contracts",
+          "title": "Rawls and Nozick answer each other's objections, and their dispute decides whether a developer's contract is fair",
+          "file": "chapters/07-objections-and-contracts.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Mock quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l10",
+          "title": "Mock quiz: Lecture 10",
+          "file": "chapters/08-mock-quiz-l10.md"
+        }
+      ]
+    }
+  ]
+}

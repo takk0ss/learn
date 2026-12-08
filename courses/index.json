@@ -167,10 +167,46 @@
           "description": "Lecture 5 of LIBS 7102: dark patterns, the FTC, the EU and Canada's PIPEDA, CASL and Bill C-27; consent and avuncular ethics; the essay revisions: not \"for the majority\", not cost-benefit, not \"right because it causes happiness\", the three-step procedure and why it is act utilitarianism; the doctrine of swine, too high for humanity and lack of time with Mill's replies and Sandel's doctors; psychological and normative hedonism, Nozick's experience machine and Mill's proof; aggregating utility, the strong doctrine of negative responsibility, trivial actions and the dying man's promise; rehabilitation, deterrence and vengeance, and Peter and Sarah's pay; Singer's Famine, Affluence and Morality, impartiality, the three kids and the threshold of supererogation; the fourteen objections. Practice answers U1, U2, U4 to U15 and a 22-item mock quiz."
         },
         {
+          "id": "libs7102-l6",
+          "title": "Lecture 6",
+          "subtitle": "Kant I: intellectual property and absolutism, rejecting hedonism and consequentialism, moral worth and duty, hypothetical and categorical imperatives, the universal law and humanity formulas, the four-step test and the four kinds of duty, Mill's misreading and supererogation",
+          "description": "Lecture 6 of LIBS 7102: copyright, patents and trade secrets as the product of labour, and why theft is always wrong for Kant (you cannot steal from duty); deontic vs aretaic, consequentialist vs deontological; Kant's three contrasts; pleasure and pain are not our sovereign masters; reason as the foundation of morality and how foreseeable consequences shape the motive; moral worth (the shopkeeper, the sick child); hypothetical vs categorical imperatives; the universal law and humanity formulas (the baker, Korsgaard); the SEP four-step test, contradiction in conception and in will, perfect and imperfect duties, permissible actions; Mill's charge of consequentialism, the Golden Rule, supererogation and the advantages of Kantian ethics; the leaked-algorithm and stolen-code cases. Practice answers K1 to K11 and an 18-item mock quiz."
+        },
+        {
+          "id": "libs7102-l7",
+          "title": "Lecture 7",
+          "subtitle": "Kant II: open source and freedom from rules, the autonomy formula, heteronomy, Kant on suicide and Edwards' critique, the problems of absolutism (conflicting duties, social utility, the murderer at the door, misleading truths), inclination and motivation, and freedom and determinism",
+          "description": "Lecture 7 of LIBS 7102: open source is free but not free from rules; part-time anarchy; OSS vs public domain and its drawbacks; respecting a licence as keeping a promise; the autonomy formula, the holy will, heteronomy (the wallet) and autonomy as the only real freedom; Kant on suicide, religion and the Euthyphro problem, and Paul Edwards' critique; conflicts between absolute duties, the rejection of social utility (1000 lives), the murderer at the door and misleading truths; are inclinations accidental, Charlie and the Porsche, Hume's belief + desire, the genius embezzler, the drug lord and the BCIT student; the uncaused cause, the sensible and intelligible worlds and the physical brain; the misused-code and exclusive-feature cases. Practice answers K12 to K15 and a 17-item mock quiz."
+        },
+        {
+          "id": "libs7102-l8",
+          "title": "Lecture 8",
+          "subtitle": "Virtue ethics I: remote work (trust or surveillance), Aristotle and Hume, objectivism and secondary qualities, Hume's theory of motivation, what a virtue is, true interest, eudaimonia, and the continent, incontinent and perfectly virtuous",
+          "description": "Lecture 8 of LIBS 7102: remote work, self-policing vs digital surveillance and Gyges' ring; Aristotle, divine command theory, Aquinas and Hume's sentimentalism; virtue ethics between Kant and utilitarianism; Locke's secondary qualities, response-dependent moral value and objective human needs; Kant's two motives vs Hume's motive = desire + belief, reason as a slave of the passions, calm and lively passions, Hume's law; the golden mean, dispositions useful to oneself and others, monkish virtues, intrinsic and extrinsic value; self-interest, one's interests and true interest; eudaimonia as a flourishing life constituted by virtuous action; akrasia and enkrateia, the weak and impetuous incontinent, the continent and the perfectly virtuous, Socrates, the grenade and luck; slide 32's dilemmas. Practice answers VE3 to VE10 and an 18-item mock quiz."
+        },
+        {
+          "id": "libs7102-l9",
+          "title": "Lecture 9",
+          "subtitle": "Virtue ethics II: remote bullying and the online disinhibition effect, the instructor's common mistakes on the final, reason in Aristotle and Hume, moral education and responsibility, natural and artificial virtues, anti-codifiability and relativism, Hursthouse, and compatibility with Kant and utilitarianism",
+          "description": "Lecture 9 of LIBS 7102: bullying in the remote-work era, empathy and eye contact, Suler's six factors; the instructor's common mistakes on relativism, utilitarianism, objectivism and the essay; Mill, Kant, Hume and Aristotle on reason and emotion; whether Aristotle reasons about ends and phronesis; virtue as a skill learned by habit, the camping example, the that and the why, the gang hitman; responsibility for character, the drunk and Hume's compatibilism; natural virtues (benevolence, loyalty) and the artificial virtue of justice, the seditious bigot, the steady and general point of view; the anti-codifiability thesis, classical AI vs neural networks, detecting vs defining virtue; Hursthouse's criterion of right action, levels of moral knowledge and costly action; compatibility with other theories and the guidelines. Practice answers VE1 and VE2 and an 18-item mock quiz."
+        },
+        {
+          "id": "libs7102-l10",
+          "title": "Lecture 10",
+          "subtitle": "Rawls, Nozick, Locke: the moral force of contracts, social contracts and Hobbes, the veil of ignorance and Rawls's two principles, aristocracy, equality, the free market and the race metaphor, Nozick's minimal state and entitlement theory, Locke on property, Wilt Chamberlain, and Nagel's objection",
+          "description": "Lecture 10 of LIBS 7102: distributive justice; contracts need consent plus reciprocal benefit (the \\$50,000 toilet, minimum wage in a one-job town, the salary and the NDA); social contracts, Hobbes and Rawls's Kantian contract; the veil of ignorance and the original position; the negative and positive guiding ideas; equal basic liberties, the difference principle and open offices; feudal aristocracy, equal distribution, the free market, meritocracy with formal and full equality of opportunity, the ball and chain; Nozick's natural rights, coercion and the minimal state; time-slice vs historical justice, justice in acquisition and transfer, the hiker; Bill Gates, taxation as slavery, forced charity, Locke's self-ownership and labour theory of property, Wilt Chamberlain, the natural lottery; Nozick's replies, Nagel's objection and slide 50's role play. Practice answers RN1 to RN14 and an 18-item mock quiz."
+        },
+        {
           "id": "libs7102-midterm",
           "title": "Midterm",
           "subtitle": "Wednesday Oct 28, in class: four or five two-paragraph answers from about six, closed book, two hours, on paper; lectures 1 to 5",
           "description": "The LIBS 7102 midterm in its own format. The rules and how to spend 120 minutes; how to write a two-paragraph answer the marker rewards, with one question answered three ways; a moral-reasoning drill of trick and analysis tasks; all twenty-five listed practice questions answered in writing against a marker's checklist; two mock midterms of six questions with computing cases, answer four; and a one-page answer-skeleton sheet to memorize the night before."
+        },
+        {
+          "id": "libs7102-final",
+          "title": "Final",
+          "subtitle": "Wednesday Dec 9, 8:00 to 10:00 AM: short answers on all lectures (for example 3 or 4 of 6) and an essay on a moral dilemma with Kant and virtue ethics; closed book, on paper",
+          "description": "The LIBS 7102 final in its own format. The rules and how to split 120 minutes between the two halves; how the essay is marked and how to plan it in ten minutes; the 25-question final exam prep quiz word for word; all 39 listed questions for lectures 6 to 10 answered in writing against a marker's checklist; a fully worked Kant and virtue-ethics essay on a new computing dilemma; two mock finals; and a page of answer skeletons for the night before."
         }
       ]
     }
