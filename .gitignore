@@ -25,3 +25,9 @@ courses/comp4736-*/slides/
 
 # LIBS 7102 slide renders (instructor slides; figures/ holds the committed crops)
 courses/libs7102-*/slides/
+
+# COMP 4976 instructor material and assignment repos, read locally only (the repo is public)
+/COMP4976FinalPrep/
+
+# COMP 4976 slide renders (figures/ holds the committed crops)
+courses/comp4976-*/slides/
