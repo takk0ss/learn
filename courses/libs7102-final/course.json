@@ -1,7 +1,7 @@
 {
   "title": "LIBS 7102 · Final",
   "subtitle": "Wednesday Dec 9, 8:00 to 10:00 AM: short answers on all lectures (for example 3 or 4 of 6) and an essay on a moral dilemma with Kant and virtue ethics; closed book, on paper",
-  "description": "The LIBS 7102 final in its own format. The rules and how to split 120 minutes between the two halves; how the essay is marked and how to plan it in ten minutes; the 25-question final exam prep quiz word for word; all 39 listed questions for lectures 6 to 10 answered in writing against a marker's checklist; a fully worked Kant and virtue-ethics essay on a new computing dilemma; two mock finals; and a page of answer skeletons for the night before.",
+  "description": "The LIBS 7102 final in its own format. The rules and how to split 120 minutes between the two halves; how the essay is marked and how to plan it in ten minutes; the 25-question final exam prep quiz word for word; all 39 listed questions for lectures 6 to 10 answered in writing against a marker's checklist; the five applied readings summarized and tied to the theories; a fully worked Kant and virtue-ethics essay on a new computing dilemma; two mock finals; and a page of answer skeletons for the night before.",
   "intro": ":::exam Final exam facts\n**Final: Wednesday Dec 9, 8:00 to 10:00 AM.** Closed book, two hours, comprehensive, on paper, 30 % of the course. Two sections worth 50 % each: short answers on all lectures, where you may skip one or more (for example, answer 3 or 4 of 6); and an essay on a moral dilemma given with the exam, where **Kantian ethics and virtue ethics are definitely required**, Rawls and Nozick possibly, and utilitarianism is not. Lectures 11 and 12 (Friedman, Solomon) were not taught and are left out.\n:::",
   "plan": {
     "title": "If you only have tonight",
@@ -25,6 +25,14 @@
       {
         "lesson": "virtue-and-justice-listed-questions",
         "note": "the same for lectures 8 to 10"
+      },
+      {
+        "lesson": "readings-remote-work",
+        "note": "the monitoring and bullying readings: facts to cite and the theory each fits"
+      },
+      {
+        "lesson": "readings-open-source-and-ndas",
+        "note": "the ethical-licence and NDA readings, the same way"
       },
       {
         "lesson": "mock-final-a",
@@ -69,6 +77,16 @@
           "id": "virtue-and-justice-listed-questions",
           "title": "The 24 listed virtue-ethics and Rawls-Nozick questions, answered in writing",
           "file": "chapters/05-virtue-and-justice-listed-questions.md"
+        },
+        {
+          "id": "readings-remote-work",
+          "title": "The remote-work readings: monitoring software and remote bullying",
+          "file": "chapters/10-readings-remote-work.md"
+        },
+        {
+          "id": "readings-open-source-and-ndas",
+          "title": "The open-source and NDA readings: ethical licences and fair NDAs",
+          "file": "chapters/11-readings-open-source-and-ndas.md"
         }
       ]
     },
