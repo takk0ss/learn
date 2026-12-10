@@ -1,0 +1,70 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Lecture 8",
+  "subtitle": "HTTP methods and status codes, modern web architectures, and a patients API in Express",
+  "description": "Lecture 8 of Amir Amintabar's COMP 4537: the REST convention (a resource at a meaningful address, CRUD through HTTP methods), the six verbs GET, HEAD, POST, PUT, PATCH and DELETE, PUT vs PATCH, when POST is required, and the five classes of status codes with the ones the security lectures use (201, 204, 401 vs 403, 404, 429, 500). Then seven modern architectures (microservices, serverless, API-first, edge, headless, DDD, DOMA) and the pressures behind them. Then the clinic API built twice: an http-module server with CORS headers and the POST body stream, and an Express and MySQL server with CORS middleware, environment variables, Access-Control-Allow-Headers for the preflight, and GET, PUT routes on req.params, with the SQL-injection flaw lecture 12 fixes. Ends with a 15-item mock quiz.",
+  "intro": ":::exam Final exam weight\nLecture 8 is new since the midterm and fully in scope for the final (Thursday Dec 10, 3:30 to 5:30 PM). Expect multiple choice on the verbs, PUT vs PATCH, status codes and the architectures, and a coding question that asks for an Express or Node route. No quiz covered this lecture, so the mock quiz here is the only practice.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "verbs-and-status-codes",
+        "note": "the six verbs, PUT vs PATCH, 401 vs 403, 201 after POST"
+      },
+      {
+        "lesson": "express-client-and-server",
+        "note": "write the GET-one and GET-all routes from memory; spot the injection"
+      },
+      {
+        "lesson": "modern-architectures",
+        "note": "one line per architecture: match name to definition"
+      },
+      {
+        "lesson": "mock-quiz-l8",
+        "note": "take it cold, then reread the lesson behind each miss"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. REST in practice",
+      "lessons": [
+        {
+          "id": "verbs-and-status-codes",
+          "title": "RESTful verbs, status codes and endpoints",
+          "file": "chapters/01-verbs-and-status-codes.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Architecture",
+      "lessons": [
+        {
+          "id": "modern-architectures",
+          "title": "Modern web architectures and why they appeared",
+          "file": "chapters/02-modern-architectures.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Express",
+      "lessons": [
+        {
+          "id": "express-client-and-server",
+          "title": "Express: a patients API, client and server",
+          "file": "chapters/03-express-client-and-server.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l8",
+          "title": "Mock quiz: Lecture 8",
+          "file": "chapters/04-mock-quiz-l8.md"
+        }
+      ]
+    }
+  ]
+}

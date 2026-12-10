@@ -30,7 +30,7 @@ The final is the midterm's format again over twice the material: the same four k
 | [5 AJAX, CORS, Node to MySQL](#/comp4537-l5/xmlhttprequest-four-steps) | all but tooling | XAMPP, phpMyAdmin, hosting | 10 |
 | [6 Promises](#/comp4537-l6/idempotency-put-patch-post) | all | — | 8, 9 |
 | [7 Databases](#/comp4537-l7/crud-from-node) | slides 1–5 (a review) and the labs' Node database code | slide 6 to the end: DB design, keys, writing SQL | 11, Node items only |
-| 8 HTTP methods, status codes, modern architecture, Express | all | — | — |
+| [8 HTTP methods, status codes, modern architecture, Express](#/comp4537-l8/verbs-and-status-codes) | all | — | — |
 | 9 Securing APIs 1: HttpOnly cookies | all | — | 12 |
 | 10 Securing APIs 2: public and private keys, JWT | all | — | 12 |
 | 11 Securing APIs 3: SSL, OAuth, bearer tokens, documentation | all but Swagger setup | how to set up Swagger | — |
