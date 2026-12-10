@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMP 4537 Final Sheet</title>
+<style>
+  @page { size: letter; margin: 0.28in; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 6.6pt; line-height: 1.1; }
+  .side { page-break-after: always; break-after: page; }
+  .side:last-child { page-break-after: auto; break-after: auto; }
+  .head { display: flex; align-items: stretch; gap: 5pt; margin-bottom: 2pt; }
+  .name { border: 1.2pt solid #000; width: 2.3in; height: 0.3in; padding: 1pt 3pt; font-size: 7pt; font-weight: bold; }
+  .title { flex: 1; display: flex; flex-direction: column; justify-content: center; border-bottom: 1.2pt solid #000; }
+  .title b { font-size: 9.5pt; }
+  .title span { font-size: 6.6pt; }
+  .side2head { border-bottom: 1.2pt solid #000; margin-bottom: 2pt; font-size: 6.6pt; }
+  .side2head b { font-size: 9pt; }
+  .cols { columns: 3; column-gap: 0.1in; column-rule: 0.5pt solid #000; }
+  h2 { font-size: 7pt; margin: 2pt 0 1pt; padding: 0.3pt 2pt; background: #000; color: #fff; break-after: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h2:first-child { margin-top: 0; }
+  h3 { font-size: 6.6pt; margin: 1.5pt 0 0.5pt; border-bottom: 0.5pt solid #000; break-after: avoid; }
+  p { margin: 0 0 1pt; }
+  ul, ol { margin: 0 0 1pt; padding-left: 7pt; }
+  ul { list-style: none; }
+  ol { padding-left: 9pt; }
+  li { margin: 0; position: relative; }
+  ul > li::before { content: "•"; position: absolute; left: -6pt; }
+  code, pre { font-family: Consolas, "Courier New", monospace; }
+  code { font-size: 6.2pt; }
+  pre { font-size: 5.8pt; line-height: 1.05; margin: 0.5pt 0 1pt; padding: 0.5pt 2pt; border: 0.5pt solid #000; white-space: pre-wrap; break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: 0.5pt 0 1.5pt; break-inside: avoid; font-size: 6.1pt; line-height: 1.05; }
+  th, td { border: 0.5pt solid #000; padding: 0.3pt 1.5pt; vertical-align: top; text-align: left; }
+  th { background: #ddd; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  svg { display: block; width: 100%; height: auto; margin: 0.5pt 0 1pt; break-inside: avoid; }
+  svg text { font-family: Arial, Helvetica, sans-serif; }
+  .sm { font-size: 6.1pt; }
+  .vh { margin: 0 0 1pt; padding-left: 3pt; border-left: 1.5pt solid #000; }
+  .real { font-style: italic; }
+  @media screen {
+    body { max-width: 8.5in; margin: 0 auto; padding: 0.28in; }
+    .side { border-bottom: 2px dashed #888; padding-bottom: 0.3in; margin-bottom: 0.3in; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================= SIDE 1 ======================= -->
+<section class="side">
+<div class="head">
+  <div class="name">Name:</div>
+  <div class="title"><b>COMP 4537 Final Sheet · Side 1: lectures 1 to 8</b><span>JS · HTML/CSS · JSON, storage · architecture · REST · Node · XHR · CORS · promises · MySQL from Node · HTTP verbs, status codes, Express. Side 2: security (L9–L12) and the term project.</span></div>
+</div>
+<div class="cols">
+
+<h2>JS values and scope (L1)</h2>
+<ul>
+  <li><b>6 primitives</b>: Boolean, null, undefined, Number, String, Symbol; + Object (<code>typeof []</code> "object"). <code>==</code> converts types; <code>===</code> type then value: <code>'10'==10</code> true, <code>[]==0</code> true, <code>''==false</code> true, <code>'10'===10</code> false.</li>
+  <li><b>Falsy (6)</b>: <code>undefined null 0 false NaN ''</code>; <code>"0" [] {}</code> truthy. undefined = not set; null = cleared on purpose; undeclared → ReferenceError "x is not defined".</li>
+  <li>Every function returns at least <code>undefined</code>. Arrows <code>() =&gt; {}</code>, <code>v =&gt; "Hi " + v</code>, <code>(a, b) =&gt; a + b</code>. Parameter = name in definition, argument = value passed.</li>
+  <li><b>Hoisting</b>: <code>var</code> declaration moves to top of its <b>function</b> scope (reads <code>undefined</code>); <code>let/const</code> <b>block</b> scope, read early → error <span class="real">[real: TDZ ReferenceError]</span>. Global <code>var</code> adds <code>window.a</code>; let does not. <code>const</code> can't be reassigned (TypeError) but its object's properties can change. No keyword → global. Style: const, then let, never var.</li>
+</ul>
+<pre>{ var a = 10; } console.log(a);  // 10
+{ let b = 10; } console.log(b);  // ReferenceError
+console.log(v); var v = 1;       // undefined</pre>
+
+<h2>HTML, CSS, DOM, OOP, hosting (L1)</h2>
+<ul>
+  <li><b>Block</b> div h1–h6 p form section; <b>inline</b> span a img. <code>id</code> unique, <code>class</code> shared. Same <code>name</code> radios = one group. URL: protocol, domain, folder path, file (none → index.html).</li>
+  <li>CSS inline / internal <code>&lt;style&gt;</code> / external <code>&lt;link rel="stylesheet"&gt;</code>. <code>div p</code> descendant, <code>&gt;</code> child, <code>+</code> adjacent, <code>~</code> sibling; id &gt; class &gt; element. Box: content → padding → border → margin. <code>display:none</code> frees space, <code>visibility:hidden</code> keeps it. position static (default), relative, absolute, fixed, sticky. em = element font-size, % = parent.</li>
+  <li><code>btn.onclick = f;</code> (not <code>f()</code>). <code>createElement</code>, <code>appendChild</code>, <code>innerHTML</code>.</li>
+  <li><b>Inheritance</b> is-a (<code>class Car extends Vehicle { constructor(b){ super(b); } }</code>); <b>composition</b> has-a, more flexible. Style: one task per function, no needless globals, no hard-coded user-facing strings.</li>
+  <li>Hosting: shared (cheapest) · VPS · dedicated · cloud. Needs DB server, several Node apps, SSL.</li>
+</ul>
+
+<h2>Event queue (L1, L6)</h2>
+<p>Order: <b>1</b> all sync code (incl. promise executors) → <b>2</b> all microtasks (<code>.then .catch .finally</code>, after <code>await</code>) → <b>3</b> one timer (setTimeout, even 0 ms), then microtasks again.</p>
+<pre>console.log(1);
+setTimeout(() =&gt; console.log(2), 0);
+Promise.resolve().then(() =&gt; console.log(3));
+console.log(4);                       // 1 4 3 2</pre>
+
+<h2>JSON, Web Storage (L2)</h2>
+<ul>
+  <li><code>JSON.stringify(obj)</code> object → string (<b>serialize</b>, to send over the network); <code>JSON.parse(str)</code> → object (<b>deserialize</b>).</li>
+  <li><b>localStorage</b> no expiry; <b>sessionStorage</b> lost when the tab closes. Per <b>origin</b> (protocol + domain + port), ~5 MB, <b>strings only</b>: <code>setItem getItem(→null) removeItem clear</code>. Never a password (any script reads it: XSS).</li>
+</ul>
+
+<h2>Architecture (L2, L8)</h2>
+<ul>
+  <li>"Decisions you make before you write code." <b>Monolithic</b> (one unit; new feature: shut down, add, recompile; good for MVPs) → <b>Layered</b> (presentation, business, application, data access) → <b>Microservices</b> (loosely coupled, independently deployable; fix billing alone; cons: many API calls, orchestration).</li>
+  <li><b>Reliability</b> works normally · <b>Robustness</b> handles bad input (400) · <b>Resilience</b> recovers.</li>
+  <li>L8 modern: <b>Microservices</b> (single responsibility, CI/CD) · <b>Serverless</b> (provider runs infra: AWS Lambda, Azure Functions) · <b>API-first</b> · <b>Edge</b> (process near the source, low latency) · <b>Headless</b> (CMS backend serves content via APIs to many frontends) · <b>DDD</b> (bounded contexts) · <b>DOMA</b> (Uber, too many overlapping services).</li>
+  <li>Why: user expectations, mobile/IoT, modularity, API-first, containers, AI/ML, security, low latency, fault isolation, partial (continuous) deployment.</li>
+</ul>
+
+<h2>Web API, GET vs POST, REST (L3)</h2>
+<p>4 parts: <b>headers</b>, <b>data</b> (body), <b>endpoint</b> (URL), <b>method</b>. API server returns JSON/XML.</p>
+<table>
+  <tr><th></th><th>GET</th><th>POST</th></tr>
+  <tr><td>Data</td><td>query string in URL</td><td>request body</td></tr>
+  <tr><td>Bookmark, cache, history</td><td>yes</td><td>no</td></tr>
+  <tr><td>Length / type</td><td>2048 chars, ASCII</td><td>no limit, binary ok</td></tr>
+  <tr><td>Reload</td><td>harmless</td><td>re-submits</td></tr>
+</table>
+<p>Which is secure? "<b>none!</b>" (use HTTPS). <b>Idempotent</b>: same result if repeated: GET, PUT, DELETE yes; POST no.</p>
+<p><b>REST</b> = style/constraints: 1 <b>Client–Server</b> (separation of concerns) · 2 <b>Stateless</b> (request carries all info: scalability) · 3 <b>Cacheable</b> (Cache-Control, ETag) · 4 <b>Uniform Interface</b> (core: <code>/users/123</code>, nouns in URL, verbs = methods) · 5 <b>Layered System</b> (gateway/proxy invisible). Optional: code on demand.</p>
+
+<h2>Node.js (L4)</h2>
+<ul>
+  <li>JS runtime on V8 outside the browser; "single-threaded, non-blocking, asynchronous". <b>PHP 4 steps</b>: send task → <b>wait</b> → return → next. <b>Node 3</b>: send task → ready for next → return when read.</li>
+  <li>Restaurant: one waiter for all tables = non-blocking (Node); waiter waits at kitchen = blocking; waiter per table = multi-threaded.</li>
+  <li><code>exports.area = f;</code> → <code>require('./modules/math')</code>. Built-in <code>http url fs</code>; others <code>npm install</code>.</li>
+</ul>
+<pre>const http = require('http');
+const url = require('url');
+http.createServer(function (req, res) {
+  const q = url.parse(req.url, true); // q.query.name
+  res.writeHead(200, {"Content-Type": "text/html",
+    "Access-Control-Allow-Origin": "*"});
+  res.end("Hello " + q.query.name);
+}).listen(8888);</pre>
+<p class="sm"><code>fs.readFile(path, (err, data) =&gt; …)</code>: err → 404. Without <code>true</code>, <code>q.query</code> is a string.</p>
+
+<h2>AJAX / XHR (L5)</h2>
+<pre>const x = new XMLHttpRequest();          // 1 create
+x.onreadystatechange = function () {     // 2 handler
+  if (this.readyState == 4 &amp;&amp; this.status == 200)
+    document.getElementById("demo")
+      .innerHTML = this.responseText; };
+x.open("POST", root + "patients/", true); // 3 open
+x.setRequestHeader("Content-Type",
+                   "application/json");
+x.send(JSON.stringify(patient));  // 4 send
+// GET: send(); a body is ignored</pre>
+<p class="sm">readyState <b>0</b> UNSENT · <b>1</b> OPENED · <b>2</b> HEADERS_RECEIVED · <b>3</b> LOADING (repeats) · <b>4</b> DONE (also for 404/500: check status).</p>
+
+<h2>CORS (L5, L8, L9)</h2>
+<ul>
+  <li>"A security feature <b>implemented in browsers</b>, <b>configured by the contacted server</b> in the response header." Default same-origin policy. <b>Origin = protocol + domain + port</b>. A <code>file://</code> page has origin <code>null</code>.</li>
+  <li><b>Preflight</b> = browser sends <b>OPTIONS</b> first when the request is not simple (JSON Content-Type, credentials, PUT/DELETE). Server answers 204 with <code>Access-Control-Allow-Origin / -Methods / -Headers</code>. <b>Allow-Headers</b> answers the request's <code>Access-Control-Request-Headers</code> (needed for <code>Content-Type: application/json</code>). Postman ignores CORS.</li>
+</ul>
+
+<h2>Promises (L6, L9 s3–5)</h2>
+<ul>
+  <li>pending → fulfilled (resolve) or rejected (reject) = settled, once; later calls ignored. Executor runs <b>immediately</b>. Handlers never run synchronously.</li>
+  <li><code>.then</code> returns a new promise: return value → fulfils next; throw → rejects next (skips to <code>.catch</code>). <code>.catch(f)</code> = <code>.then(null, f)</code>. <code>.finally</code> no argument, passes value through.</li>
+  <li><b>async</b> function always returns a promise (<code>return "Hello"</code> = <code>Promise.resolve("Hello")</code>); <b>await</b> pauses only that function; try/catch = .catch. A function returning a promise must be called through <code>.then</code>/<code>await</code>.</li>
+</ul>
+<pre>let p = new Promise((res, rej) =&gt; {
+  res("4"); console.log("2"); rej("3"); });
+console.log("1");
+p.then(m =&gt; console.log(m), e =&gt; console.log(e));
+console.log("8");          // 2 1 8 4  ("3" never)</pre>
+<pre>findPatientP(7)               // chain, no nesting
+  .then(p =&gt; { console.log(p.name);
+               return findVisitsP(p); })
+  .then(v =&gt; console.log(v.length + " visits"))
+  .catch(e =&gt; console.log(e.message))
+  .finally(() =&gt; console.log("done"));
+async function show(id) {     // same, async/await
+  try { const p = await findPatientP(id);
+        console.log(p.name);
+  } catch (e) { console.log(e.message); }
+}
+show(7); console.log("after"); // "after" first</pre>
+
+<h2>MySQL from Node (L5, Lab 5, L7 s1–5)</h2>
+<pre>const mysql = require("mysql");
+const db = mysql.createConnection({        // 1
+  host: "localhost", user: "root",
+  password: "", database: "webdev" });
+db.connect(err =&gt; {                        // 2
+  if (err) throw err;
+  db.query("CREATE TABLE IF NOT EXISTS patient" +
+    " (patientid INT AUTO_INCREMENT PRIMARY KEY," +
+    " name VARCHAR(100))", (err) =&gt; {      // 3
+    if (err) throw err;
+    db.query("INSERT INTO patient (name) VALUES (?)",
+      ["Sara"], (err, result) =&gt; {
+        if (err) throw err; });
+  });
+});</pre>
+<p class="sm">CRUD ↔ HTTP: Create INSERT POST · Read SELECT GET · Update UPDATE PUT/PATCH · Delete DELETE DELETE. DB code only on the server (credentials). <b>Least privilege</b>: read endpoint uses a SELECT-only DB user. Writing SQL / DB design (L7 s6+) not examined.</p>
+
+<h2>SQL with promises, package.json, hashing (L11)</h2>
+<pre>db.promise = (sql) =&gt; {
+  return new Promise((resolve, reject) =&gt; {
+    db.query(sql, (err, result) =&gt; {   // executor
+      if (err) { reject(new Error()); }
+      else { resolve(result); }
+    });
+  });
+};
+// PUT /patients/{id}: check it exists, then update
+db.promise("SELECT * FROM patient WHERE patientid="
+           + id)
+  .then((result) =&gt; {
+    if (result.length &gt; 0) return db.promise(upd);
+    else throw '404 Not Found!'; })
+  .then((result) =&gt; console.log(result.message))
+  .catch((err) =&gt; console.log(err));</pre>
+<ul>
+  <li><b>package.json</b> (<code>npm init</code>): app <b>name</b> (lowercase), <b>main</b> = entry point (lets <code>require('my-module')</code> work), <b>dependencies</b> (express, mysql).</li>
+  <li><code>const hashed = await bcrypt.hash("123", 10);</code> async → returns a promise, await it. <b>10 = salt rounds</b> (cost: 2^10 iterations; salt makes equal passwords hash differently). Login: <code>await bcrypt.compare(plain, hashed)</code>.</li>
+</ul>
+
+<h2>HTTP verbs, status codes (L8)</h2>
+<p><b>GET</b> retrieve only · <b>HEAD</b> = GET without body · <b>POST</b> submit, creates a new instance · <b>PUT</b> replaces the whole resource · <b>PATCH</b> partial change (one property) · <b>DELETE</b>. POST when: large data (no size limit), creating a resource (patient, order, payment).</p>
+<table>
+  <tr><th>Code</th><th>Meaning</th></tr>
+  <tr><td>1xx / 2xx / 3xx / 4xx / 5xx</td><td>info / success / redirect / client error / server error</td></tr>
+  <tr><td>200 OK · 201 Created · 204 No Content</td><td>success; 201 after POST; 204 preflight reply</td></tr>
+  <tr><td>301 / 302</td><td>redirect (unversioned URI → latest version)</td></tr>
+  <tr><td>400 Bad Request · 401 Unauthorized</td><td>invalid input · not logged in / bad token</td></tr>
+  <tr><td>403 Forbidden · 404 Not Found</td><td>logged in but not allowed · no such resource</td></tr>
+  <tr><td>405 · 409 · 413 · 415 · 422</td><td>method not allowed · conflict (duplicate) · payload too large · wrong media type · unprocessable</td></tr>
+  <tr><td>429 Too Many Requests · 500</td><td>rate limit · server error</td></tr>
+</table>
+<table>
+  <tr><th>Method</th><th>Endpoint (plural nouns)</th><th>Action</th></tr>
+  <tr><td>GET</td><td>/API/v1/patients/</td><td>all patients</td></tr>
+  <tr><td>GET</td><td>/API/v1/patients/1</td><td>one patient</td></tr>
+  <tr><td>POST</td><td>/API/v1/patients/</td><td>create (data in body)</td></tr>
+  <tr><td>PUT / PATCH</td><td>/API/v1/patients/1</td><td>replace / update part</td></tr>
+  <tr><td>DELETE</td><td>/API/v1/patients/1</td><td>delete (only id needed)</td></tr>
+</table>
+
+<h2>Express (L8)</h2>
+<pre>const express = require("express");
+// npm init --yes; npm i express mysql
+const PORT = process.env.PORT || 8888; // env var
+const app = express();
+app.use(function (req, res, next) {  // middleware:
+  res.header('Access-Control-Allow-Origin', '*');
+  res.header('Access-Control-Allow-Methods',
+    'GET, PUT, POST, DELETE, OPTIONS');
+  res.header('Access-Control-Allow-Headers',
+    'Content-Type, Authorization, Content-Length,' +
+    ' X-Requested-With');
+  next();             // headers before the routes
+});
+app.get("/API/v1/patients/:id", (req, res) =&gt; {
+  connection.query(
+    "SELECT * FROM patient WHERE patientid = ?",
+    [req.params.id], (err, result) =&gt; {
+      if (err) return res.status(500).send("error");
+      res.send(JSON.stringify(result));
+    });
+});
+app.put("/API/v1/patients/:id", (req, res) =&gt; {
+  let body = "";
+  req.on('data', chunk =&gt; {
+    if (chunk != null) body += chunk; });
+  req.on('end', () =&gt; {
+    /* JSON.parse(body); UPDATE …; res.status(200) */
+  });
+});
+app.listen(PORT, (err) =&gt; { if (err) throw err; });</pre>
+<p class="sm"><code>req.on('data')</code> fires per chunk (data may come in several); <code>req.on('end')</code> once all has arrived: reply there. Put string literals (<code>GET</code>, <code>endPointRoot = "/API/v1/"</code>) in constants at the top.</p>
+
+</div>
+</section>
+
+<!-- ======================= SIDE 2 ======================= -->
+<section class="side">
+<div class="side2head"><b>Side 2: securing API services (L9–L12) and the term project</b> · authentication · HttpOnly cookies · keys · JWT · CSRF · API keys · SSL · OAuth · URI design, versioning · promise SQL · hashing · the 8 vulnerabilities</div>
+<div class="cols">
+
+<h2>Why secure; authentication types (L9)</h2>
+<ul>
+  <li>Reads (data provisioning) leak data; worse, POST/PUT/DELETE modify the DB. Threats: SQL injection, script injection, DoS, <b>man-in-the-middle</b> → use <b>TLS</b>: HTTPS encrypts the data in transit.</li>
+  <li><b>Hash, don't encrypt passwords</b>: a hash maps any size to a fixed-size unpredictable value, <b>one-way</b>: even we cannot de-hash it; encryption can be decrypted by whoever owns the key.</li>
+  <li><b>Basic</b>: credentials (username, password) encoded in a header of <b>every</b> request. <b>Token-based</b>: server generates a token (user info + expiry) at login; client sends it on later requests. <b>OAuth</b>: grant one site limited access to your data on another without sharing your password ("sign in with Google"). <b>MFA</b>: something you know (password), have (phone, token), are (biometrics).</li>
+</ul>
+
+<h2>HttpOnly cookies (L9, L10)</h2>
+<ul>
+  <li>Server generates the token for that client (origin + user), returns it in <code>Set-Cookie</code>; the browser <b>stores it and sends it automatically</b> on later requests to that domain. <b>Not accessible or visible to JavaScript</b> (<code>document.cookie</code> can't read it) → an XSS script can't steal it. You still see it in DevTools (normal). HttpOnly is browser-specific.</li>
+  <li>Server reads <code>req.headers.cookie</code>; valid → proceed; else <b>401</b>.</li>
+</ul>
+<table>
+  <tr><th>Attribute</th><th>Effect</th></tr>
+  <tr><td><b>HttpOnly</b></td><td>hidden from JS: mitigates XSS token theft</td></tr>
+  <tr><td><b>Secure</b></td><td>sent only over HTTPS (required with SameSite=None)</td></tr>
+  <tr><td><b>SameSite</b>=Strict/Lax</td><td>not sent on cross-site requests: mitigates <b>CSRF</b></td></tr>
+  <tr><td>SameSite=<b>None</b></td><td>sent cross-origin (client on another origin), needs Secure</td></tr>
+  <tr><td><b>Max-Age</b>=60 / Expires</td><td>lifetime in seconds (1 minute); Express <code>maxAge</code> is ms</td></tr>
+  <tr><td><b>Path=/</b></td><td>cookie valid for every path of the site</td></tr>
+  <tr><td>logout: <code>token=; Max-Age=0</code></td><td>deletes it; Path, SameSite, Secure, HttpOnly must match the original</td></tr>
+</table>
+<pre>// login POST: body chunks → JSON.parse → check
+res.writeHead(200, { 'Set-Cookie':
+  'token=R99R; HttpOnly; Path=/; SameSite=None; Secure',
+  'Content-Type': 'application/json' });
+// protected GET
+const cookie = req.headers.cookie;
+if (cookie &amp;&amp; cookie.includes('token=R99R'))
+  res.writeHead(200);
+else res.writeHead(401);
+// CORS with credentials: exact origin, never "*"
+res.setHeader('Access-Control-Allow-Origin',
+              'https://client.example');
+res.setHeader('Access-Control-Allow-Credentials',
+              'true');
+if (req.method === 'OPTIONS') {
+  res.writeHead(204); res.end(); return; }</pre>
+
+<h3>withCredentials (client)</h3>
+<ul>
+  <li><code>xhr.withCredentials = true;</code> (fetch: <code>credentials: 'include'</code>) makes the browser include cookies and auth headers <b>cross-origin</b>. Default false: browser <b>strips cookies</b> cross-origin (anti-CSRF) → server can't identify the user → 401. Same-origin: always sent.</li>
+  <li>Works only if the server replies <code>Access-Control-Allow-Credentials: true</code> (GET: else the response is discarded; non-GET: in the preflight) and an exact Allow-Origin.</li>
+  <li><b>Why an OPTIONS arrives</b> you never sent: credentials or <code>Content-Type: application/json</code> → preflight. <code>setRequestHeader('Content-Type','application/json')</code> tells the server "parse this as JSON".</li>
+  <li><b>Cookie undefined at server</b>: not sent: cross-origin without withCredentials, or page opened from <code>file://</code> (origin <code>null</code> ≠ Allow-Origin).</li>
+  <li>After a page refresh you stay logged in: the cookie is stored and resent automatically. Call <code>checkStatus()</code> on load, after login/logout, when a session may have expired.</li>
+</ul>
+
+<h2>Symmetric vs asymmetric keys (L9, L10)</h2>
+<ul>
+  <li><b>Symmetric</b>: one (secret) key locks and opens; problem: exchanging the key over an unsecured network. → <b>asymmetric</b> (RSA, Diffie-Hellman): <b>public key</b> given to anyone, <b>private key</b> only the owner.</li>
+  <li>Locked with Tom's <b>public</b> key → only Tom's <b>private</b> key opens it (confidential). Signed with Tom's <b>private</b> key → opens with Tom's public key → proves it came from Tom.</li>
+  <li><b>Amir → Tom</b>, not tampered + from Amir: 1 sign with <b>Tom's public</b> key (inner), 2 sign the whole with <b>Amir's private</b> key (outer). Tom: opens outer with <b>Amir's public</b> (from Amir), inner with <b>his private</b> (not tampered).</li>
+  <li><b>Secret key</b> = symmetric, used for sessions, API auth (OAuth client secret), signing JWTs. Secret and private keys must stay confidential.</li>
+</ul>
+
+<h2>JWT (L10)</h2>
+<ul>
+  <li><b>JSON Web Token</b>: compact, self-contained way to transmit info as a JSON object; <b>signed with the server's secret key</b> so the server can verify it and trust it. Signed = integrity of claims; encrypted = hides claims.</li>
+  <li>Three parts, base64url, dot-separated: <b>header</b> (alg, e.g. HS256) . <b>payload</b> (claims: user id, <code>exp</code>) . <b>signature</b>. Payload is readable, not secret: no passwords in it.</li>
+  <li>Purpose: <b>"lets a server trust that a request comes from an authenticated user without storing session state"</b> (stateless). Signing seals it: a tampered token fails verification.</li>
+  <li>Flow: login → server checks credentials → <code>jwt.sign(payload, secret, {expiresIn})</code> → returned <b>in an HttpOnly cookie</b> → browser sends it → <code>jwt.verify</code>.</li>
+  <li><b>Store</b> in an HttpOnly cookie, <b>not localStorage</b> (readable by JS → XSS). <b>Secret</b> in an <b>environment variable</b> (<code>process.env.JWT_SECRET</code>), long and random, never in code or repo. Short-lived tokens.</li>
+</ul>
+<pre>jwt.sign({ foo: 'bar' }, 'shhhhh!');
+//   2 issues: weak secret, no expiry
+const TOKEN_SECRET = require('crypto')
+  .randomBytes(64).toString('hex');
+const token = jwt.sign(user, TOKEN_SECRET,
+  { algorithm: "HS256", expiresIn: '120s' });
+res.cookie('token', token, { httpOnly: true,
+  secure: true, maxAge: 3600000 });   // ms</pre>
+<p class="sm"><b>Token best practices (8)</b>: 1 secure random generation · 2 unique per user/session · 3 HTTPS only · 4 HttpOnly (XSS) · 5 SameSite (CSRF) · 6 Secure · 7 short expiry, refresh · 8 stored server-side only hashed. Also: hash passwords, secrets in env vars, proper error handling and validation.</p>
+
+<h2>CSRF (L10)</h2>
+<p><b>Cross-site request forgery</b>: a malicious site makes the victim's browser send a request to your API; the browser attaches the victim's cookie automatically, so the forged request is authenticated. CORS blocks reading the reply, not sending a simple POST. Defences: <b>SameSite</b> Strict/Lax, check the <b>Origin</b> header against an allow-list, CSRF token, exact Allow-Origin with credentials. A <code>SameSite=None</code> cookie is exposed.</p>
+
+<h2>API keys and usage stats (L10)</h2>
+<ul>
+  <li>Tables: <code>user</code>(userid PK, name, email, password) 1:M <code>apikey</code>(apikeyid PK, apikey1, userid FK, stat, description) and <code>resource</code>(resourceid PK, uri, userid FK, stat DEFAULT 0, description): e.g. John has key MyAppKey and <code>/patients</code> used 14×, <code>/patients/{id}</code> 3×.</li>
+  <li>Update a stat = <b>read the row, then UPDATE</b>: two successive SQL statements → two promises chained.</li>
+  <li>DB rules: one entity per table; one purpose per column; related tables joined by foreign keys (mixing entities violates 2NF).</li>
+  <li>Project rule: no third-party auth APIs (implement authentication yourself).</li>
+</ul>
+
+<h2>SSL, OAuth, bearer token (L11)</h2>
+<ul>
+  <li><b>SSL/TLS</b> gives HTTPS its encryption; the browser–server <b>handshake</b> sets up an encrypted connection automatically (no code). Server sends its <b>SSL certificate</b> containing its <b>public key</b> (authentication).</li>
+  <li><b>OAuth</b> = standard for <b>access delegation</b>: users grant an app access to their data on another site (Google) without giving it their password. <b>Onboarding</b>: 1 app owner logs in to Google console, 2 lists the user data needed, 3 Google issues a <b>client ID</b> and <b>secret key</b>, 4 app shows the Google login button.</li>
+  <li>Flow: 1 app redirects user to Google's OAuth endpoint with its client_id · 2 user logs in, sees the <b>consent screen</b> · 3 Allow → Google creates an <b>access (bearer) token</b>, redirects back to the app's URL · 4 app sends the token with each request (<code>Authorization: Bearer &lt;token&gt;</code>). <b>Anyone holding a bearer token is authorized</b> → protect it; it times out (e.g. 6 months). App delegates authentication to Google.</li>
+  <li><b>Swagger</b> (OpenAPI): interface description language for documenting RESTful APIs in JSON (endpoints, params, responses) so consumers know how to use it. Setup not examined.</li>
+</ul>
+
+<h2>URI design, versioning (L11)</h2>
+<p><code>http://example.com/api/orders/1?name=value</code>: <b>domain</b> (server) · <b>URI</b> (maps to a method on the server) · <b>query string</b>. URI design = long-term commitment to consumers. Plural nouns: <code>GET /orders</code> list · <code>POST /orders</code> place · <code>GET /orders/1</code> details · <code>PUT /orders/1</code> update · <code>DELETE /orders/1</code> cancel; <code>/patients/name/{name}</code>, <code>/visits/{date1}/{date2}</code>.</p>
+<ul>
+  <li><b>Version in the URI</b> <code>/v1/catalog</code>; keep old versions for backward compatibility; unversioned <code>/catalog</code> → <b>3xx redirect</b> to latest (start versioning before first release). Also <code>apiv1.example.com</code>.</li>
+  <li><b>New version only on a breaking change</b>: response format changes, a type changes (int → float), part of the API removed.</li>
+</ul>
+
+<h2>The 8 API vulnerabilities (L12, Quiz 13)</h2>
+<p class="vh"><b>1 Broken user authentication</b>: weak/guessable passwords (brute force); no session timeout or non-HttpOnly cookie → session hijacked (Wireshark); tokens not invalidated at logout. <i>Fix</i>: MFA; session timeout; standard token handling and password storage (don't invent your own); rate-limit and lock out login and forgot-password endpoints: <code>if (loginAttempts[ip] &gt;= 3) return res.status(429)…</code></p>
+<p class="vh"><b>2 Excessive data exposure</b>: profile page needs name and email but the API returns the full record incl. SIN; error message shows the DB schema; all grades returned, "filtered on the client". <i>Fix</i>: filter on the <b>server</b>, return the minimum; encrypt sensitive data; no generic <code>to_json()</code>/<code>to_string()</code>: cherry-pick properties.</p>
+<p class="vh"><b>3 Lack of resources (no rate limiting)</b>: no limit on size or number of requests per client → memory/CPU exhausted; DoS; huge payload; bypass with many IPs/accounts. <i>Fix</i>: rate limiting per IP, user or app (Express Rate Limit); throttling; request validation (size limit → 413).</p>
+<p class="vh"><b>4 Broken function-level authorization</b>: a student runs <code>delete_course()</code>, an admin-only function. <i>Fix</i>: <code>if (req.user.role !== 'admin') return res.status(403)…</code>; no hard-coded credentials or keys; sanitize input; scanners, pen tests, code review; check the role <i>and</i> its relation to the course.</p>
+<p class="vh"><b>5 Broken object-level authorization</b>: <code>PUT /api/users/{user_id}/edit-profile</code> with another user's id; role checked but not access to that specific record. <i>Fix</i>: role-based + object-level access control (ACLs); fine-grained per-object permissions: the record must belong to the user.</p>
+<p class="vh"><b>6 Mass assignment</b>: one payload sets many properties: <code>User.update(req.body, …)</code> with <code>{"firstName":"John","isAdmin":true}</code>. <i>Fix</i>: avoid multi-property payloads; validate and <b>whitelist</b> allowed fields.</p>
+<p class="vh"><b>7 Security misconfiguration</b>: insecure settings: token in plain text, hard-coded <code>jwt.verify(token, 'secretkey')</code>; default DBMS password; detailed error stack returned. <i>Fix</i>: disable unneeded services/features; hash or encrypt tokens and API keys; generic errors.</p>
+<p class="vh"><b>8 Injection</b> (SQL, NoSQL, command): untrusted data sent to an interpreter as part of a command or query. <i>Fix</i>: <b>parameterized queries</b>, <code>?</code> placeholders, values passed separately.</p>
+<pre>// vulnerable: user input concatenated into SQL
+let q = `SELECT * FROM patient
+         WHERE name = '${req.query.name}'`;
+// input: Sara brown' union select * from patient --
+//  ' closes the string, UNION adds a query,
+//  -- comments out the program's closing quote
+//  → returns the ENTIRE table
+// fixed: placeholder, mysql escapes the value
+let q = `SELECT * FROM patient WHERE name = ?`;
+connection.query(q, [req.query.name],
+  (err, result) =&gt; { … });</pre>
+<p class="sm">Should <code>connection.query</code> be called through promises? <b>Yes</b>.</p>
+
+<h2>Term project: methods used (map to lectures)</h2>
+<table>
+  <tr><th>Requirement / threat</th><th>Method</th></tr>
+  <tr><td>Two origins (client, API server)</td><td>CORS allow-list with the exact client origin, <code>Allow-Credentials: true</code>, answer OPTIONS preflight</td></tr>
+  <tr><td>Registration, login (L9–L11)</td><td>own auth, no third-party auth API; password hashed with a random salt (PBKDF2 or bcrypt), re-hashed and compared at login; never stored or returned in plain text</td></tr>
+  <tr><td>Staying logged in</td><td>signed <b>JWT</b> (HS256, user id + exp) in an <b>HttpOnly, Secure, SameSite</b> cookie; client <code>credentials: 'include'</code>; secret in env var; logout clears cookie (Max-Age=0)</td></tr>
+  <tr><td>CSRF</td><td>SameSite and Origin check against the allow-list</td></tr>
+  <tr><td>Injection</td><td>parameterized queries (<code>?</code> + values array)</td></tr>
+  <tr><td>Object / function authorization</td><td>ownership check per record → 403/404; admin-only routes check role → 403</td></tr>
+  <tr><td>Mass assignment</td><td>allow-list of fields a request may set</td></tr>
+  <tr><td>Rate limiting, usage</td><td>limit per user/IP → 429; usage table counting calls per endpoint and user; free-call quota (e.g. 20); admin dashboard reads it</td></tr>
+  <tr><td>Data exposure, errors</td><td>return only needed fields; generic error messages, no stack</td></tr>
+  <tr><td>API contract</td><td>versioned <code>/api/v1/</code>, plural nouns, GET/POST/PATCH/DELETE, status codes 200, 201, 400, 401, 403, 404, 409, 413, 415, 422, 429, 500; Swagger/OpenAPI docs; HTTPS</td></tr>
+  <tr><td>AI output</td><td>treated as untrusted input: validated before use or storage</td></tr>
+</table>
+
+</div>
+</section>
+
+</body>
+</html>

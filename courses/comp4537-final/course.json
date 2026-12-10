@@ -1,0 +1,42 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Final",
+  "subtitle": "Thursday Dec 10, 3:30 to 5:30 PM: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 12, the labs, the quizzes and the term project",
+  "description": "The COMP 4537 final in its own format. The rules from the instructor's email, the scope lecture by lecture with the exclusions (lecture 7 from slide 6 on, writing SQL, Swagger setup, deployment tools, hosting an AI model), where the labs, the thirteen Learning Hub quizzes and the term project fit, and a way into each of the four question kinds; and a typed cheat sheet that prints on both sides of one letter page.",
+  "intro": ":::exam Final exam facts\n**Final: Thursday Dec 10, 3:30 to 5:30 PM.** In person, on the Learning Hub on your own laptop (charge it), at most **two hours**, worth **30 % of the course**. One browser tab only; no IDE, no developer tools; no questions during the exam. One **letter-size cheat sheet, both sides**, written, typed or printed, **your name at the top**; you hand it in. Cumulative: lectures 1 to 12, labs, quizzes, sample code and **the term project** (the methods you used, not exact syntax). Out: lecture 7 from slide 6 on, writing SQL, Swagger setup, deployment tools, hosting an AI model. Four kinds of question: multiple choice, coding, short answers, medium and long answers.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "final-format",
+        "note": "the rules, the scope and how to attack each question kind (8 min)"
+      },
+      {
+        "lesson": "cheat-sheet",
+        "note": "print it double-sided at 100 %, write your name at the top"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The exam",
+      "lessons": [
+        {
+          "id": "final-format",
+          "title": "Two hours, one letter sheet, lectures 1 to 12 and the term project",
+          "file": "chapters/01-final-format.md"
+        }
+      ]
+    },
+    {
+      "title": "2. The cheat sheet",
+      "lessons": [
+        {
+          "id": "cheat-sheet",
+          "title": "The cheat sheet: lectures 1 to 8 on side 1, security and the term project on side 2",
+          "file": "chapters/02-cheat-sheet.md"
+        }
+      ]
+    }
+  ]
+}

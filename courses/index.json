@@ -127,6 +127,12 @@
           "title": "Midterm",
           "subtitle": "Exam week Oct 26–30: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 6 in full and the Node-to-MySQL part of lecture 7",
           "description": "The midterm in its own four question kinds. The rules and scope with a strategy for each kind; twenty new what-prints programs on timers, scope, hoisting, promises, chaining and async/await, each run in the browser after you commit to an answer; a short-answer bank (REST's constraints, GET vs POST, CORS and preflight, blocking vs non-blocking, localStorage vs sessionStorage, idempotency, readyState, monolith vs microservices, the four XHR steps, PHP's four steps vs Node's three) with key points to tick; coding questions (a Node server that returns the date in blue, an XHR GET, a callback rewritten as a promise chain, CORS headers, a query string); two forty-item mock midterms in the exam's mix; the cheat sheet as a lesson and a print-ready letter page; and a closed-book recall drill of every fixed list in the course."
+        },
+        {
+          "id": "comp4537-final",
+          "title": "Final",
+          "subtitle": "Thursday Dec 10, 3:30 to 5:30 PM: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 12, the labs, the quizzes and the term project",
+          "description": "The COMP 4537 final in its own format. The rules from the instructor's email, the scope lecture by lecture with the exclusions (lecture 7 from slide 6 on, writing SQL, Swagger setup, deployment tools, hosting an AI model), where the labs, the thirteen Learning Hub quizzes and the term project fit, and a way into each of the four question kinds; and a typed cheat sheet that prints on both sides of one letter page."
         }
       ]
     },
@@ -216,11 +222,36 @@
       "title": "Mobile Development with Swift and SwiftUI",
       "description": "Medhat Elmasry's course, prepared for the final: a Final module with the Fall 2025 midterm word for word, grouped by the final's topics, and a cheat-sheet draft to copy by hand; topic modules for Firebase, Swift and SwiftUI, adaptive UI and MapKit, and the newer APIs (Foundation Models, testing, charts, SwiftData, photos, localization) follow.",
       "modules": [
-        "comp4977-firebase",
-        "comp4977-swiftui",
-        "comp4977-adaptive-map",
-        "comp4977-newer-apis",
-        "comp4977-final"
+        {
+          "id": "comp4977-firebase",
+          "title": "Firebase",
+          "subtitle": "Weeks 7 to 10: the final's largest post-midterm topic, 13 of its 70 questions",
+          "description": "Firebase for SwiftUI apps, from the Firebase Platform deck and the anonymous-auth script: what a backend-as-a-service gives you, project setup, email and password sign-in, anonymous sign-in, Firestore writes, reads and live listeners, and Storage, then a mock set of exam-style questions."
+        },
+        {
+          "id": "comp4977-swiftui",
+          "title": "Swift & SwiftUI",
+          "subtitle": "Weeks 1 to 6 and week 9: 22 of the final's 70 questions, its largest topic",
+          "description": "The Swift language and SwiftUI as the course taught them: values, optionals and collections; control flow, functions and errors; closures; enums, structs, classes and protocols; views and layout; @State and @Binding; binding with classes (ObservableObject, @StateObject, @ObservedObject, @EnvironmentObject); lists, navigation, tabs, sheets and alerts; REST, JSON, files and debugging; then a mock set of exam-style questions. The Fall 2025 midterm's 63 Swift and SwiftUI questions are the drills, in the Final module."
+        },
+        {
+          "id": "comp4977-adaptive-map",
+          "title": "Adaptive UI & MapKit",
+          "subtitle": "Weeks 9 and 10: 15 of the final's 70 questions (Adaptive UI 9, Map 6)",
+          "description": "Adaptive UI from the week 9 deck and script: flexible stacks, Spacer, no fixed sizes, Dynamic Type, GeometryReader, adaptive grids, ViewThatFits, NavigationSplitView and size classes with the iPhone portrait and landscape table. MapKit in SwiftUI from the week 10 script and Mapping project: Map, Marker, MapCameraPosition, Annotation, mapStyle, MapPolyline and MapCircle, map controls, marker selection and the user's location. Then a mock set of exam-style questions."
+        },
+        {
+          "id": "comp4977-newer-apis",
+          "title": "Newer APIs",
+          "subtitle": "Weeks 5 to 12: 21 of the final's 70 questions (Testing 6, Foundation Models 5, Charts 3, SwiftData 3, Localization 2, Photos 2)",
+          "description": "Foundation Models from the week 6 script: LanguageModelSession, respond(to:), @Generable and the availability check. Testing from the week 11 deck, the UI-Testing script and the Weather project: the test pyramid, XCTestCase and XCTAssert, mock services, XCUIApplication and accessibility identifiers. SwiftData from the week 5 deck and scripts: @Model, modelContainer, @Query, modelContext, CoreData compared; then search, sort, relationships and PhotosPicker from the week 12 polish script. Pie and donut charts with SectorMark, and localization with a String Catalog. Then a mock set of exam-style questions."
+        },
+        {
+          "id": "comp4977-final",
+          "title": "Final",
+          "subtitle": "Thursday Dec 10, 10:30 to 11:30 AM, SE12-325: 50 multiple choice and 20 matching, one handwritten cheat sheet; most questions from week 7 on",
+          "description": "The COMP 4977 final in its own format. The exam post and the topic breakdown; the Fall 2025 midterm's 80 questions word for word with the posted key, grouped by the final's topics (its nine Firebase questions are the only past questions on the final's largest post-midterm topic), with the three doubtful key answers flagged; and a two-sided cheat-sheet draft to copy by hand; and two full-length mock finals, 50 multiple choice and 20 matching each, in the posted topic mix."
+        }
       ]
     }
   ]

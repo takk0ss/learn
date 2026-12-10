@@ -37,3 +37,6 @@ courses/comp4976-*/slides/
 
 # COMP 4977 slide renders (figures/ holds the committed crops)
 courses/comp4977-*/slides/
+
+# COMP 4537 final-prep material, read locally only (the repo is public)
+/COMP4537FinalPrep/
