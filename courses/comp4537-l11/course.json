@@ -1,0 +1,22 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Lecture 11",
+  "subtitle": "Securing API services 3: SSL, OAuth and bearer tokens, Swagger, URI design and versioning, SQL with promises, bcrypt",
+  "description": "Lecture 11 of Amir Amintabar's COMP 4537: how HTTPS gets the server's public key from its SSL certificate; OAuth as access delegation, the onboarding steps, the login and consent flow and the bearer token (whoever holds it is authorized, so it is time limited and signed twice); documenting an API with Swagger; operations as method plus URI with plural nouns, the domain/URI/query-string split, endpoint design and versioning with /v1 and 3xx redirects for breaking changes. Then the labs' Node DB code: a query wrapped in a promise, a SELECT then UPDATE chain with a 404 throw, package.json's name, main and dependencies, and awaiting bcrypt.hash with 10 salt rounds. Ends with a 15-item mock quiz.",
+  "intro": ":::exam Final exam weight\nLecture 11 is fully in scope for the final (Thursday Dec 10, 3:30 to 5:30 PM). No quiz covered it, so expect short answers straight from the slides: what the certificate holds, the OAuth steps and why a bearer token is risky, what Swagger is, when to version, and reading the promise chain that updates a row only if it exists.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "ssl-oauth-bearer", "note": "the certificate answer, the four OAuth steps, why 'bearer'" },
+      { "lesson": "sql-promises-and-hashing", "note": "trace the chain for an existing and a missing patient; the 10 in bcrypt" },
+      { "lesson": "swagger-and-api-design", "note": "URL parts, the orders table, when to version" },
+      { "lesson": "mock-quiz-l11", "note": "take it cold" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. SSL and OAuth", "lessons": [ { "id": "ssl-oauth-bearer", "title": "SSL, OAuth, and the bearer token", "file": "chapters/01-ssl-oauth-bearer.md" } ] },
+    { "title": "2. Documentation and design", "lessons": [ { "id": "swagger-and-api-design", "title": "Documenting with Swagger, designing URIs, versioning", "file": "chapters/02-swagger-and-api-design.md" } ] },
+    { "title": "3. Node DB code", "lessons": [ { "id": "sql-promises-and-hashing", "title": "Running SQL in sequence with promises; package.json; bcrypt", "file": "chapters/03-sql-promises-and-hashing.md" } ] },
+    { "title": "4. Quiz", "lessons": [ { "id": "mock-quiz-l11", "title": "Mock quiz: Lecture 11", "file": "chapters/04-mock-quiz-l11.md" } ] }
+  ]
+}
