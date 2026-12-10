@@ -141,6 +141,12 @@
           "description": "Lecture 9 of Amir Amintabar's COMP 4537, the first security lecture: the async/await review and the bug in a chain of ten AJAX requests; what an API must be protected from (data leakage, POST/PUT/DELETE, SQL and script injection, DoS, man in the middle and TLS); hashing vs encrypting passwords; basic, token-based, OAuth and multi-factor authentication. Then the HttpOnly cookie login demo, client and server, with the CORS headers for credentials and the preflight; the slides' ten questions (the null origin, the undefined cookie, the stray OPTIONS request, the dev tools, Max-Age); the browser's withCredentials rules; and the key-exchange problem behind public and private keys. Ends with a 15-item mock quiz on Quiz 12's topics."
         },
         {
+          "id": "comp4537-l10",
+          "title": "Lecture 10",
+          "subtitle": "Securing API services 2: public and private keys, JWT in an HttpOnly cookie, CSRF, API keys",
+          "description": "Lecture 10 of Amir Amintabar's COMP 4537: the public/private key rules and the Amir-to-Tom message signed twice (Tom's public key inside, Amir's private key outside); secret vs private keys; JWT (what it is, header, payload and signature, stateless authentication, the two flaws in jwt.sign with a weak secret and no expiry, signing with a random secret and expiresIn, storing it in an HttpOnly Secure cookie, the secret in an environment variable) and the eight token best practices. Then the hosted login app's client and server: withCredentials, checkStatus, Access-Control-Allow-Credentials, the Set-Cookie attributes Path, SameSite=None and Secure, the logout cookie with Max-Age=0, the browser's default of stripping cross-origin cookies, and whether the code is open to CSRF with its defences. Then the user, apikey and resource tables for API keys and usage counts, updated with two chained queries. Ends with a 15-item mock quiz on Quiz 12's topics."
+        },
+        {
           "id": "comp4537-final",
           "title": "Final",
           "subtitle": "Thursday Dec 10, 3:30 to 5:30 PM: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 12, the labs, the quizzes and the term project",

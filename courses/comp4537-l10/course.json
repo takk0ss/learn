@@ -1,0 +1,84 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Lecture 10",
+  "subtitle": "Securing API services 2: public and private keys, JWT in an HttpOnly cookie, CSRF, API keys",
+  "description": "Lecture 10 of Amir Amintabar's COMP 4537: the public/private key rules and the Amir-to-Tom message signed twice (Tom's public key inside, Amir's private key outside); secret vs private keys; JWT (what it is, header, payload and signature, stateless authentication, the two flaws in jwt.sign with a weak secret and no expiry, signing with a random secret and expiresIn, storing it in an HttpOnly Secure cookie, the secret in an environment variable) and the eight token best practices. Then the hosted login app's client and server: withCredentials, checkStatus, Access-Control-Allow-Credentials, the Set-Cookie attributes Path, SameSite=None and Secure, the logout cookie with Max-Age=0, the browser's default of stripping cross-origin cookies, and whether the code is open to CSRF with its defences. Then the user, apikey and resource tables for API keys and usage counts, updated with two chained queries. Ends with a 15-item mock quiz on Quiz 12's topics.",
+  "intro": ":::exam Final exam weight\nLecture 10 is fully in scope for the final (Thursday Dec 10, 3:30 to 5:30 PM) and shared Quiz 12 with lecture 9. It is the heart of the term project's login: expect JWT's name, parts and purpose, which key signs and which verifies, cookie attributes, CSRF and its defences, and a question on how your project kept users logged in.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "jwt",
+        "note": "the three parts, the purpose, the two flaws in jwt.sign, HttpOnly storage"
+      },
+      {
+        "lesson": "login-review-and-csrf",
+        "note": "the cookie attribute table and the CSRF answer with defences"
+      },
+      {
+        "lesson": "keys-and-signing",
+        "note": "the four-row key table: which key, what it proves"
+      },
+      {
+        "lesson": "api-keys-and-usage",
+        "note": "read the ERD; why two queries"
+      },
+      {
+        "lesson": "mock-quiz-l10",
+        "note": "take it cold"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Keys",
+      "lessons": [
+        {
+          "id": "keys-and-signing",
+          "title": "Public and private keys: Amir signs twice for Tom",
+          "file": "chapters/01-keys-and-signing.md"
+        }
+      ]
+    },
+    {
+      "title": "2. JWT",
+      "lessons": [
+        {
+          "id": "jwt",
+          "title": "JWT: a signed token, kept in an HttpOnly cookie",
+          "file": "chapters/02-jwt.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Login and CSRF",
+      "lessons": [
+        {
+          "id": "login-review-and-csrf",
+          "title": "The hackathon login, cookie attributes, and CSRF",
+          "file": "chapters/03-login-review-and-csrf.md"
+        }
+      ]
+    },
+    {
+      "title": "4. API keys",
+      "lessons": [
+        {
+          "id": "api-keys-and-usage",
+          "title": "API keys and usage stats in the database",
+          "file": "chapters/04-api-keys-and-usage.md"
+        }
+      ]
+    },
+    {
+      "title": "5. Quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l10",
+          "title": "Mock quiz: Lecture 10",
+          "file": "chapters/05-mock-quiz-l10.md"
+        }
+      ]
+    }
+  ]
+}
