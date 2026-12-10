@@ -51,7 +51,7 @@
 <section class="side">
 <div class="head">
   <div class="name">Name:</div>
-  <div class="title"><b>COMP 4537 Final Sheet · Side 1: lectures 1 to 8</b><span>JS · HTML/CSS · JSON, storage · architecture · REST · Node · XHR · CORS · promises · MySQL from Node · HTTP verbs, status codes, Express. Side 2: security (L9–L12) and the term project.</span></div>
+  <div class="title"><b>COMP 4537 Final Sheet · Side 1: lectures 1 to 8 (+ L11 SQL promises, bcrypt)</b><span>JS · HTML/CSS · JSON, storage · architecture · REST · Node · XHR · CORS · promises · MySQL from Node · HTTP verbs, status codes, Express. Side 2: security (L9–L12) and the term project.</span></div>
 </div>
 <div class="cols">
 
@@ -266,7 +266,7 @@ app.listen(PORT, (err) =&gt; { if (err) throw err; });</pre>
 
 <!-- ======================= SIDE 2 ======================= -->
 <section class="side">
-<div class="side2head"><b>Side 2: securing API services (L9–L12) and the term project</b> · authentication · HttpOnly cookies · keys · JWT · CSRF · API keys · SSL · OAuth · URI design, versioning · promise SQL · hashing · the 8 vulnerabilities</div>
+<div class="side2head"><b>Side 2: securing API services (L9–L12) and the term project</b> · authentication · HttpOnly cookies · keys · JWT · CSRF · API keys · SSL · OAuth · URI design, versioning · the 8 vulnerabilities · auth code · your term project (SQL promises, bcrypt: side 1)</div>
 <div class="cols">
 
 <h2>Why secure; authentication types (L9)</h2>
@@ -391,21 +391,43 @@ connection.query(q, [req.query.name],
   (err, result) =&gt; { … });</pre>
 <p class="sm">Should <code>connection.query</code> be called through promises? <b>Yes</b>.</p>
 
-<h2>Term project: methods used (map to lectures)</h2>
+<h2>Term project: your build (map to lectures)</h2>
+<p class="sm">Website on Cloudflare Pages · API = one Cloudflare Worker (<code>worker.js</code>) · DB = D1 (SQLite): <code>users</code>, <code>tickets</code>, <code>api_usage</code> (1:M each) · AI = Jev API (server-side key in a Worker secret); bonus ModernBERT on a home PC via Cloudflare Tunnel.</p>
 <table>
-  <tr><th>Requirement / threat</th><th>Method</th></tr>
-  <tr><td>Two origins (client, API server)</td><td>CORS allow-list with the exact client origin, <code>Allow-Credentials: true</code>, answer OPTIONS preflight</td></tr>
-  <tr><td>Registration, login (L9–L11)</td><td>own auth, no third-party auth API; password hashed with a random salt (PBKDF2 or bcrypt), re-hashed and compared at login; never stored or returned in plain text</td></tr>
-  <tr><td>Staying logged in</td><td>signed <b>JWT</b> (HS256, user id + exp) in an <b>HttpOnly, Secure, SameSite</b> cookie; client <code>credentials: 'include'</code>; secret in env var; logout clears cookie (Max-Age=0)</td></tr>
-  <tr><td>CSRF</td><td>SameSite and Origin check against the allow-list</td></tr>
-  <tr><td>Injection</td><td>parameterized queries (<code>?</code> + values array)</td></tr>
-  <tr><td>Object / function authorization</td><td>ownership check per record → 403/404; admin-only routes check role → 403</td></tr>
-  <tr><td>Mass assignment</td><td>allow-list of fields a request may set</td></tr>
-  <tr><td>Rate limiting, usage</td><td>limit per user/IP → 429; usage table counting calls per endpoint and user; free-call quota (e.g. 20); admin dashboard reads it</td></tr>
-  <tr><td>Data exposure, errors</td><td>return only needed fields; generic error messages, no stack</td></tr>
-  <tr><td>API contract</td><td>versioned <code>/api/v1/</code>, plural nouns, GET/POST/PATCH/DELETE, status codes 200, 201, 400, 401, 403, 404, 409, 413, 415, 422, 429, 500; Swagger/OpenAPI docs; HTTPS</td></tr>
-  <tr><td>AI output</td><td>treated as untrusted input: validated before use or storage</td></tr>
+  <tr><th>Requirement / threat</th><th>What you did</th></tr>
+  <tr><td>Two origins</td><td>exact <code>CLIENT_ORIGIN</code> in Allow-Origin (never <code>*</code>), <code>Allow-Credentials: true</code>, OPTIONS → 204; client <code>credentials: 'include'</code></td></tr>
+  <tr><td>Passwords (L9, L11)</td><td>own auth; <b>PBKDF2-SHA256, 100,000 iterations, 16-byte salt</b> (Web Crypto; ~15 ms CPU vs ~105 ms bcrypt on a Worker); stored <code>pbkdf2$iter$salt$hash</code></td></tr>
+  <tr><td>Staying logged in (L10)</td><td><b>HS256 JWT</b> (sub + exp, 2 h) in <code>session=…; HttpOnly; Secure; SameSite=None; Path=/api/v1; Max-Age=7200</code>; role read from D1 each request; logout Max-Age=0</td></tr>
+  <tr><td>CSRF (L10)</td><td>SameSite=None gives none, so a disallowed <code>Origin</code> → <b>403 before the route</b></td></tr>
+  <tr><td>Injection (L12 #8)</td><td>every value through <code>?</code> + D1 <code>bind()</code></td></tr>
+  <tr><td>Authorization (#4, #5)</td><td>ticket looked up by id <i>and</i> owner, else <b>404</b>; <code>requireAdmin</code> → 403 (hiding the link is not protection)</td></tr>
+  <tr><td>Mass assignment (#6)</td><td>role never read from the body; only allowed fields; AI writes only <code>suggested_*</code></td></tr>
+  <tr><td>Rate limit vs usage (#3)</td><td>POST/PATCH/DELETE ~60/min per IP → 429. Separately: insert <code>api_usage</code> row, then count (2 queries); past <b>20</b> free calls a warning from call 21, still served</td></tr>
+  <tr><td>Errors, exposure (#2, #7)</td><td>generic 500, details in Worker log; no hash or token returned; Jev 401 → <b>502</b> (not the user's 401); 413 over 64 KB, 415 not JSON</td></tr>
+  <tr><td>AI output</td><td>untrusted: department checked against the 5 allowed before saving</td></tr>
 </table>
+<h3>Auth code (coding questions)</h3>
+<pre>// client: cross-origin with the cookie
+fetch(API + '/login', { method: 'POST',
+  credentials: 'include', headers:
+  { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ email, pw }) });
+// register: role fixed, dup email → 409
+const hash = await bcrypt.hash(pw, 10);
+db.promise('INSERT INTO user (email,hash,role)'
+  + ' VALUES (?,?,?)', [email, hash, 'user']);
+// login: no row or !(await bcrypt.compare(
+//   pw, hash)) → 401; else jwt.sign + cookie
+function requireUser(req, res, next) {
+  try { req.user = jwt.verify(req.cookies
+    .token, process.env.TOKEN_SECRET); next();
+  } catch (e) { res.status(401).end(); } }
+function requireAdmin(req, res, next) {
+  if (req.user.role !== 'admin')
+    return res.status(403).end();
+  next(); }
+app.delete('/api/v1/courses/:id',
+  requireUser, requireAdmin, handler);</pre>
 
 </div>
 </section>

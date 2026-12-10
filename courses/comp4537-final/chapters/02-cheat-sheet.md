@@ -32,7 +32,8 @@ Short and dense, because the midterm already examined most of it:
 - **Lecture 10**: symmetric vs asymmetric keys, the Amir-to-Tom double signing, JWT (parts, purpose, `jwt.sign` with its two classic mistakes fixed), the eight token best practices, CSRF and its defences, and the API key and usage tables.
 - **Lecture 11**: SSL certificates, OAuth onboarding and the bearer-token flow, Swagger as a concept, URI design and versioning.
 - **Lecture 12**: all eight vulnerabilities, each as example then fix, and the SQL injection string taken apart beside the parameterized version.
-- **Term project**: each requirement or threat mapped to the method a JWT-cookie API uses for it, ready for "how did your project handle…" questions.
+- **Term project**: your stack (Pages, one Worker, D1, Jev, ModernBERT), then each requirement or threat mapped to what you built: PBKDF2 at 100,000 iterations, the `session` cookie's attributes, the Origin check returning 403, the owner-scoped ticket lookup returning 404, the 60-a-minute rate limit kept apart from the 20 free calls, and Jev's 401 turned into 502.
+- **Auth code** for the coding questions: a `fetch` with `credentials: 'include'`, registration with `bcrypt.hash` and a fixed role, the login steps, and the `requireUser` and `requireAdmin` middleware on an admin-only route.
 
 ## What the sheet leaves out on purpose
 
