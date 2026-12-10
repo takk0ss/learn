@@ -54,7 +54,7 @@ The labs are in: Lab 1 (classes, coding style), Lab 2 (JSON, localStorage), Lab 
 - **Abuse**: rate limiting and a per-user API-usage table.
 - **Contract**: versioned URIs (`/api/v1/...`), correct status codes, CORS for the client's origin, OpenAPI documentation.
 
-Write down your own team's answer to each before the exam; the term-project module will walk through them.
+Write down your own team's answer to each before the exam; the [term-project module](#/comp4537-term-project/requirements-and-architecture) walks through them, and its [drill](#/comp4537-term-project/explain-your-project) asks each one as a written answer.
 
 ## About 110 minutes of questions in 120
 

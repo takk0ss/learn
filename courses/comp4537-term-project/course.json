@@ -1,0 +1,94 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Term project",
+  "subtitle": "Your team's AI support-ticket API in course terms: the methods to remember for the final",
+  "description": "The term project as the final examines it: the methods, not the syntax, for your team's build. Support tickets with an AI department suggestion the user must apply; a static website and an API Worker on different sites, D1 (SQLite), a third-party AI API and a self-hosted ModernBERT zero-shot classifier. The 16 versioned endpoints and one triage request traced through the code. Login with PBKDF2-SHA256, an HS256 JWT holding only sub and exp, an HttpOnly, Secure, SameSite=None cookie, credentialed CORS, an Origin check against CSRF, roles read from the database. The status codes (502 when the AI key is rejected), three tables with nullable usage rows, counting the 20 free calls, the admin tables, rate limiting. Lecture 12's threats mapped to your methods, untrusted AI output, the self-hosted model proof, tests. A real race-condition bug, the known limits, how you would change things. Ends with seven written-answer drills. No names, URLs, accounts or secrets.",
+  "intro": ":::exam Final exam weight\nThe term project is in scope for the final (Thursday Dec 10, 3:30 to 5:30 PM): *you don't need to memorize the exact syntax or functions, it's important to remember the methods you used.* Expect short written answers on how your API handled login, cross-site cookies, authorization, injection, usage counting and AI output. Lead with the method and the lecture idea; file names are a bonus.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "explain-your-project",
+        "note": "write all seven answers from memory"
+      },
+      {
+        "lesson": "login-jwt-cookie-cors",
+        "note": "PBKDF2, the JWT, the cookie table, the Origin check"
+      },
+      {
+        "lesson": "security-checklist",
+        "note": "the threat-to-method table and the AI rules"
+      },
+      {
+        "lesson": "endpoints-database-usage",
+        "note": "status codes, the three tables, the 20-call rules"
+      },
+      {
+        "lesson": "bugs-limits-changes",
+        "note": "the race-condition bug and the limits table"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The build",
+      "lessons": [
+        {
+          "id": "requirements-and-architecture",
+          "title": "The spec, and the support-ticket API your team built",
+          "file": "chapters/01-requirements-and-architecture.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Login",
+      "lessons": [
+        {
+          "id": "login-jwt-cookie-cors",
+          "title": "Login: PBKDF2, an HS256 JWT in an HttpOnly cookie, CORS and the Origin check",
+          "file": "chapters/02-login-jwt-cookie-cors.md"
+        }
+      ]
+    },
+    {
+      "title": "3. API and data",
+      "lessons": [
+        {
+          "id": "endpoints-database-usage",
+          "title": "Status codes, the three D1 tables, and counting the 20 free calls",
+          "file": "chapters/03-endpoints-database-usage.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Security and AI",
+      "lessons": [
+        {
+          "id": "security-checklist",
+          "title": "Security, the two AI models, and how you tested",
+          "file": "chapters/04-security-checklist.md"
+        }
+      ]
+    },
+    {
+      "title": "5. Bugs and limits",
+      "lessons": [
+        {
+          "id": "bugs-limits-changes",
+          "title": "A bug you fixed, the known limits, and how you would change things",
+          "file": "chapters/05-bugs-limits-changes.md"
+        }
+      ]
+    },
+    {
+      "title": "6. Drill",
+      "lessons": [
+        {
+          "id": "explain-your-project",
+          "title": "Explain your project: written-answer drill",
+          "file": "chapters/06-explain-your-project.md"
+        }
+      ]
+    }
+  ]
+}
