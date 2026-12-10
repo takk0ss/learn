@@ -135,6 +135,12 @@
           "description": "Lecture 8 of Amir Amintabar's COMP 4537: the REST convention (a resource at a meaningful address, CRUD through HTTP methods), the six verbs GET, HEAD, POST, PUT, PATCH and DELETE, PUT vs PATCH, when POST is required, and the five classes of status codes with the ones the security lectures use (201, 204, 401 vs 403, 404, 429, 500). Then seven modern architectures (microservices, serverless, API-first, edge, headless, DDD, DOMA) and the pressures behind them. Then the clinic API built twice: an http-module server with CORS headers and the POST body stream, and an Express and MySQL server with CORS middleware, environment variables, Access-Control-Allow-Headers for the preflight, and GET, PUT routes on req.params, with the SQL-injection flaw lecture 12 fixes. Ends with a 15-item mock quiz."
         },
         {
+          "id": "comp4537-l9",
+          "title": "Lecture 9",
+          "subtitle": "Securing API services 1: authentication types, HttpOnly cookies, withCredentials, key exchange",
+          "description": "Lecture 9 of Amir Amintabar's COMP 4537, the first security lecture: the async/await review and the bug in a chain of ten AJAX requests; what an API must be protected from (data leakage, POST/PUT/DELETE, SQL and script injection, DoS, man in the middle and TLS); hashing vs encrypting passwords; basic, token-based, OAuth and multi-factor authentication. Then the HttpOnly cookie login demo, client and server, with the CORS headers for credentials and the preflight; the slides' ten questions (the null origin, the undefined cookie, the stray OPTIONS request, the dev tools, Max-Age); the browser's withCredentials rules; and the key-exchange problem behind public and private keys. Ends with a 15-item mock quiz on Quiz 12's topics."
+        },
+        {
           "id": "comp4537-final",
           "title": "Final",
           "subtitle": "Thursday Dec 10, 3:30 to 5:30 PM: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 12, the labs, the quizzes and the term project",

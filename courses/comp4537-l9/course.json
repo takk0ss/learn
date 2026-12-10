@@ -1,0 +1,79 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Lecture 9",
+  "subtitle": "Securing API services 1: authentication types, HttpOnly cookies, withCredentials, key exchange",
+  "description": "Lecture 9 of Amir Amintabar's COMP 4537, the first security lecture: the async/await review and the bug in a chain of ten AJAX requests; what an API must be protected from (data leakage, POST/PUT/DELETE, SQL and script injection, DoS, man in the middle and TLS); hashing vs encrypting passwords; basic, token-based, OAuth and multi-factor authentication. Then the HttpOnly cookie login demo, client and server, with the CORS headers for credentials and the preflight; the slides' ten questions (the null origin, the undefined cookie, the stray OPTIONS request, the dev tools, Max-Age); the browser's withCredentials rules; and the key-exchange problem behind public and private keys. Ends with a 15-item mock quiz on Quiz 12's topics.",
+  "intro": ":::exam Final exam weight\nLecture 9 is fully in scope for the final (Thursday Dec 10, 3:30 to 5:30 PM) and was tested by Quiz 12 together with lecture 10. Expect multiple choice on what HttpOnly, Secure and Max-Age do, a short answer on why HttpOnly beats localStorage, a symptom-and-cause question from the demo, and code reading of the login server. Your term project used an HttpOnly cookie, so a project question may start here.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "httponly-cookie-demo",
+        "note": "the five-step flow and the server's status codes"
+      },
+      {
+        "lesson": "cookie-questions-and-withcredentials",
+        "note": "the symptoms and causes, and the withCredentials table"
+      },
+      {
+        "lesson": "why-secure-and-authentication",
+        "note": "hash vs encrypt, and the four authentication types"
+      },
+      {
+        "lesson": "public-and-private-keys",
+        "note": "which key locks, which opens"
+      },
+      {
+        "lesson": "mock-quiz-l9",
+        "note": "take it cold"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Why secure",
+      "lessons": [
+        {
+          "id": "why-secure-and-authentication",
+          "title": "Why secure an API, and four ways to authenticate",
+          "file": "chapters/01-why-secure-and-authentication.md"
+        }
+      ]
+    },
+    {
+      "title": "2. HttpOnly cookies",
+      "lessons": [
+        {
+          "id": "httponly-cookie-demo",
+          "title": "HttpOnly cookies: the login demo, client and server",
+          "file": "chapters/02-httponly-cookie-demo.md"
+        },
+        {
+          "id": "cookie-questions-and-withcredentials",
+          "title": "Ten questions about the demo, and withCredentials",
+          "file": "chapters/03-cookie-questions-and-withcredentials.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Keys",
+      "lessons": [
+        {
+          "id": "public-and-private-keys",
+          "title": "Key exchange: why public and private keys",
+          "file": "chapters/04-public-and-private-keys.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Quiz",
+      "lessons": [
+        {
+          "id": "mock-quiz-l9",
+          "title": "Mock quiz: Lecture 9",
+          "file": "chapters/05-mock-quiz-l9.md"
+        }
+      ]
+    }
+  ]
+}
