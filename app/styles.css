@@ -647,10 +647,10 @@ select.q-input { width: auto; }
 .match-row { display: grid; grid-template-columns: minmax(140px, 1fr) minmax(140px, 1fr) auto; gap: 10px; align-items: center; padding: 6px 10px; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
 .match-row.correct { border-color: var(--green); background: var(--green-soft); }
 .match-row.incorrect { border-color: var(--red); background: var(--red-soft); }
-.match-term { font-size: 14px; color: var(--ink); }
+.match-term { font-size: 14px; color: var(--ink); min-width: 0; overflow-wrap: anywhere; }
 .match-drop { min-height: 34px; border: 1px dashed var(--rule-strong); border-radius: 6px; display: flex; align-items: center; padding: 2px 6px; }
 .match-drop-hint { color: var(--ink-dim); font-size: 12px; }
-.match-select { grid-column: 3; }
+.match-select { grid-column: 3; max-width: 220px; }
 .match-answer { grid-column: 1 / -1; font-size: 12px; color: var(--red); }
 .match-pool { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule); min-height: 40px; }
 .match-chip { font-family: var(--mono); font-size: 13px; background: var(--blue-soft); border: 1px solid var(--blue); color: var(--ink); border-radius: 6px; padding: 5px 10px; cursor: grab; }

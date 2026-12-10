@@ -1,0 +1,101 @@
+{
+  "title": "COMP 4977 · Newer APIs",
+  "subtitle": "Weeks 5 to 12: 21 of the final's 70 questions (Testing 6, Foundation Models 5, Charts 3, SwiftData 3, Localization 2, Photos 2)",
+  "description": "Foundation Models from the week 6 script: LanguageModelSession, respond(to:), @Generable and the availability check. Testing from the week 11 deck, the UI-Testing script and the Weather project: the test pyramid, XCTestCase and XCTAssert, mock services, XCUIApplication and accessibility identifiers. SwiftData from the week 5 deck and scripts: @Model, modelContainer, @Query, modelContext, CoreData compared; then search, sort, relationships and PhotosPicker from the week 12 polish script. Pie and donut charts with SectorMark, and localization with a String Catalog. Then a mock set of exam-style questions.",
+  "intro": ":::exam What the final asks\n**21 of the final's 70 questions: Testing 6, Foundation Models 5, Charts 3, SwiftData 3, Localization 2, Photos 2.** Only SwiftData has past questions (midterm 71 and 79, both on what it is for). The rest come from short scripts, so learn their exact names: LanguageModelSession, @Generable, XCTestCase, XCUIApplication, @Model, @Query, PhotosPicker, SectorMark, String Catalog.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "unit-testing",
+        "note": "the pyramid, XCTestCase, XCTAssertEqual, the mock service"
+      },
+      {
+        "lesson": "foundation-models",
+        "note": "LanguageModelSession, respond(to:), @Generable"
+      },
+      {
+        "lesson": "ui-testing",
+        "note": "XCUIApplication, accessibilityIdentifier, the five steps"
+      },
+      {
+        "lesson": "swiftdata",
+        "note": "@Model, modelContainer, @Query, modelContext"
+      },
+      {
+        "lesson": "search-sort-relationships-photos",
+        "note": "PhotosPicker and loadTransferable"
+      },
+      {
+        "lesson": "charts-and-localization",
+        "note": "SectorMark, innerRadius, String Catalog"
+      },
+      {
+        "lesson": "mock-quiz-newer-apis",
+        "note": "21 exam-style questions"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Apple Intelligence",
+      "lessons": [
+        {
+          "id": "foundation-models",
+          "title": "Foundation Models gives Swift the on-device model behind Apple Intelligence: a LanguageModelSession answers respond(to:), and @Generable returns Swift structs",
+          "file": "chapters/01-foundation-models.md"
+        }
+      ]
+    },
+    {
+      "title": "2. Testing",
+      "lessons": [
+        {
+          "id": "unit-testing",
+          "title": "Unit tests are fast and isolated: an XCTestCase method calls the code and checks it with XCTAssertEqual, and a mock service stands in for the real API",
+          "file": "chapters/02-unit-testing.md"
+        },
+        {
+          "id": "ui-testing",
+          "title": "UI tests launch the app with XCUIApplication, find controls by accessibilityIdentifier, tap and type, then assert what is on screen",
+          "file": "chapters/03-ui-testing.md"
+        }
+      ]
+    },
+    {
+      "title": "3. SwiftData and Photos",
+      "lessons": [
+        {
+          "id": "swiftdata",
+          "title": "SwiftData saves @Model classes: modelContainer(for:) sets up storage, @Query reads, and modelContext inserts and deletes",
+          "file": "chapters/04-swiftdata.md"
+        },
+        {
+          "id": "search-sort-relationships-photos",
+          "title": "A Query takes a #Predicate filter and SortDescriptor sort; two @Model classes that point at each other form a relationship; PhotosPicker loads a photo as Data",
+          "file": "chapters/05-search-sort-relationships-photos.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Charts and Localization",
+      "lessons": [
+        {
+          "id": "charts-and-localization",
+          "title": "Swift Charts draws a pie with SectorMark and a donut with innerRadius; localization adds a language and a String Catalog whose keys Text looks up",
+          "file": "chapters/06-charts-and-localization.md"
+        }
+      ]
+    },
+    {
+      "title": "5. Exam practice",
+      "lessons": [
+        {
+          "id": "mock-quiz-newer-apis",
+          "title": "Mock Foundation Models, testing, SwiftData, photos, charts and localization questions in the final's format: 15 multiple choice and 6 matching rows",
+          "file": "chapters/07-mock-quiz-newer-apis.md"
+        }
+      ]
+    }
+  ]
+}

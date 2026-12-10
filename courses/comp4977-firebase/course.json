@@ -1,0 +1,44 @@
+{
+  "title": "COMP 4977 · Firebase",
+  "subtitle": "Weeks 7 to 10: the final's largest post-midterm topic, 13 of its 70 questions",
+  "description": "Firebase for SwiftUI apps, from the Firebase Platform deck and the anonymous-auth script: what a backend-as-a-service gives you, project setup, email and password sign-in, anonymous sign-in, Firestore writes, reads and live listeners, and Storage, then a mock set of exam-style questions.",
+  "intro": ":::exam What the final asks\n**13 of the final's 70 questions are on Firebase.** The midterm's nine Firebase questions asked for method names (four on Authentication alone), the console steps and the Firestore data model. Expect the same recall: which call, which file, which step, which property wrapper.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "email-password-auth", "note": "the four Auth calls: the midterm asked for them four times" },
+      { "lesson": "firestore-writes", "note": "collections, documents, addDocument vs setData" },
+      { "lesson": "reading-and-listening", "note": "getDocuments vs addSnapshotListener vs @FirestoreQuery" },
+      { "lesson": "mock-quiz-firebase", "note": "15 exam-style questions" }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The platform",
+      "lessons": [
+        { "id": "what-firebase-is", "title": "Firebase is Google's backend-as-a-service: sign-in, a cloud database and file storage behind one SDK", "file": "chapters/01-what-firebase-is.md" },
+        { "id": "setup", "title": "Setup is a console project, GoogleService-Info.plist, the SDK package and one call to FirebaseApp.configure()", "file": "chapters/02-setup.md" }
+      ]
+    },
+    {
+      "title": "2. Authentication",
+      "lessons": [
+        { "id": "email-password-auth", "title": "Email and password sign-in is four calls on Auth.auth(): createUser, signIn, currentUser and signOut", "file": "chapters/03-email-password-auth.md" },
+        { "id": "anonymous-auth", "title": "Anonymous sign-in gives each device a user id without asking for credentials", "file": "chapters/04-anonymous-auth.md" }
+      ]
+    },
+    {
+      "title": "3. Firestore and Storage",
+      "lessons": [
+        { "id": "firestore-writes", "title": "Firestore stores documents in collections; addDocument picks the id, setData writes to an id you name", "file": "chapters/05-firestore-writes.md" },
+        { "id": "reading-and-listening", "title": "getDocuments reads once; addSnapshotListener and @FirestoreQuery keep the screen in sync", "file": "chapters/06-reading-and-listening.md" }
+      ]
+    },
+    {
+      "title": "4. Exam practice",
+      "lessons": [
+        { "id": "mock-quiz-firebase", "title": "Mock Firebase questions in the final's format: 13 multiple choice and 2 matching", "file": "chapters/07-mock-quiz-firebase.md" }
+      ]
+    }
+  ]
+}

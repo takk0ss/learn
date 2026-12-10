@@ -1,0 +1,101 @@
+{
+  "title": "COMP 4977 · Final",
+  "subtitle": "Thursday Dec 10, 10:30 to 11:30 AM, SE12-325: 50 multiple choice and 20 matching, one handwritten cheat sheet; most questions from week 7 on",
+  "description": "The COMP 4977 final in its own format. The exam post and the topic breakdown; the Fall 2025 midterm's 80 questions word for word with the posted key, grouped by the final's topics (its nine Firebase questions are the only past questions on the final's largest post-midterm topic), with the three doubtful key answers flagged; and a two-sided cheat-sheet draft to copy by hand; and two full-length mock finals, 50 multiple choice and 20 matching each, in the posted topic mix.",
+  "intro": ":::exam Final exam facts\n**Final: Thursday Dec 10, 10:30 to 11:30 AM, room SE12-325.** One hour: **50 multiple choice and 20 match-two-columns questions**, no coding. One **hand-written** letter-size cheat sheet, both sides. All topics, but most questions from week 7 on. Breakdown: Swift & SwiftUI 22, Firebase 13, Adaptive UI 9, Map 6, Testing 6, Apple Foundation Models 5, Chart 3, SwiftData 3, Localization 2, Photos 2.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "final-format",
+        "note": "the format and where the marks are (5 min)"
+      },
+      {
+        "lesson": "midterm-firebase-adaptive-swiftdata",
+        "note": "the nine Firebase questions first: the final has 13"
+      },
+      {
+        "lesson": "midterm-swiftui-state-and-data",
+        "note": "state, binding and data: the wrappers the final will ask again"
+      },
+      {
+        "lesson": "midterm-swiftui-views-xcode",
+        "note": "views, navigation and Xcode"
+      },
+      {
+        "lesson": "midterm-swift-language",
+        "note": "Swift basics, quickly"
+      },
+      {
+        "lesson": "cheat-sheet",
+        "note": "copy it by hand, heaviest topics first"
+      },
+      {
+        "lesson": "mock-final-a",
+        "note": "a timed hour in the final's format; mock B after reviewing misses"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The exam",
+      "lessons": [
+        {
+          "id": "final-format",
+          "title": "The final: 70 recall questions in one hour, weighted to Firebase, SwiftUI and the post-midterm weeks",
+          "file": "chapters/01-final-format.md"
+        }
+      ]
+    },
+    {
+      "title": "2. The Fall 2025 midterm, word for word",
+      "lessons": [
+        {
+          "id": "midterm-firebase-adaptive-swiftdata",
+          "title": "The 17 Firebase, adaptive UI and SwiftData questions",
+          "file": "chapters/02-midterm-firebase-adaptive-swiftdata.md"
+        },
+        {
+          "id": "midterm-swift-language",
+          "title": "The 27 Swift language questions",
+          "file": "chapters/03-midterm-swift-language.md"
+        },
+        {
+          "id": "midterm-swiftui-state-and-data",
+          "title": "The 16 state, binding and data questions",
+          "file": "chapters/04-midterm-swiftui-state-and-data.md"
+        },
+        {
+          "id": "midterm-swiftui-views-xcode",
+          "title": "The 20 views, navigation and Xcode questions",
+          "file": "chapters/05-midterm-swiftui-views-xcode.md"
+        }
+      ]
+    },
+    {
+      "title": "3. The cheat sheet",
+      "lessons": [
+        {
+          "id": "cheat-sheet",
+          "title": "The cheat sheet: every API name and list the final can ask, in exam-weight order",
+          "file": "chapters/06-cheat-sheet.md"
+        }
+      ]
+    },
+    {
+      "title": "4. Mock finals",
+      "lessons": [
+        {
+          "id": "mock-final-a",
+          "title": "Mock final A: 50 multiple choice and 20 matching questions in the final's topic mix, one hour",
+          "file": "chapters/07-mock-final-a.md"
+        },
+        {
+          "id": "mock-final-b",
+          "title": "Mock final B: a second set of 50 multiple choice and 20 matching questions in the final's topic mix",
+          "file": "chapters/08-mock-final-b.md"
+        }
+      ]
+    }
+  ]
+}

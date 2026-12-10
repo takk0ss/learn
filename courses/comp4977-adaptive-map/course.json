@@ -1,0 +1,73 @@
+{
+  "title": "COMP 4977 · Adaptive UI & MapKit",
+  "subtitle": "Weeks 9 and 10: 15 of the final's 70 questions (Adaptive UI 9, Map 6)",
+  "description": "Adaptive UI from the week 9 deck and script: flexible stacks, Spacer, no fixed sizes, Dynamic Type, GeometryReader, adaptive grids, ViewThatFits, NavigationSplitView and size classes with the iPhone portrait and landscape table. MapKit in SwiftUI from the week 10 script and Mapping project: Map, Marker, MapCameraPosition, Annotation, mapStyle, MapPolyline and MapCircle, map controls, marker selection and the user's location. Then a mock set of exam-style questions.",
+  "intro": ":::exam What the final asks\n**15 of the final's 70 questions: Adaptive UI 9, Map 6.** The midterm's two size-class questions (the vertical size class environment value; an iPhone's width class in portrait) show the style. Maps have no past questions: learn the SwiftUI names (Marker, Annotation, MapCameraPosition, MapCircle, MapCompass) and the deck's UIKit ones (MKMapView, MKAnnotation, MKOverlay).\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "size-classes",
+        "note": "the iPhone table: portrait is compact wide, landscape compact tall"
+      },
+      {
+        "lesson": "adaptive-layout",
+        "note": "the tools: maxWidth, GeometryReader, adaptive grid, ViewThatFits"
+      },
+      {
+        "lesson": "mapkit-markers-camera",
+        "note": "Map, Marker, MapCameraPosition"
+      },
+      {
+        "lesson": "annotations-overlays-location",
+        "note": "Annotation vs Marker, shapes, controls, location permission"
+      },
+      {
+        "lesson": "mock-quiz-adaptive-map",
+        "note": "15 exam-style questions"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. Adaptive UI",
+      "lessons": [
+        {
+          "id": "adaptive-layout",
+          "title": "An adaptive UI uses flexible stacks, Spacer and maxWidth instead of fixed sizes, and lets GeometryReader, adaptive grids and ViewThatFits fit the space",
+          "file": "chapters/01-adaptive-layout.md"
+        },
+        {
+          "id": "size-classes",
+          "title": "Size classes sort width and height into compact or regular; an iPhone in portrait is compact wide and regular tall",
+          "file": "chapters/02-size-classes.md"
+        }
+      ]
+    },
+    {
+      "title": "2. MapKit",
+      "lessons": [
+        {
+          "id": "mapkit-markers-camera",
+          "title": "MapKit in SwiftUI: import MapKit, show Map(), add a Marker at a CLLocationCoordinate2D, and set where it looks with MapCameraPosition",
+          "file": "chapters/03-mapkit-markers-camera.md"
+        },
+        {
+          "id": "annotations-overlays-location",
+          "title": "Annotation shows any view at a coordinate; MapPolyline and MapCircle draw, mapStyle and mapControls change the map, and UserAnnotation shows the user",
+          "file": "chapters/04-annotations-overlays-location.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Exam practice",
+      "lessons": [
+        {
+          "id": "mock-quiz-adaptive-map",
+          "title": "Mock adaptive UI and MapKit questions in the final's format: 10 multiple choice and 5 matching rows",
+          "file": "chapters/05-mock-quiz-adaptive-map.md"
+        }
+      ]
+    }
+  ]
+}

@@ -209,6 +209,19 @@
           "description": "The LIBS 7102 final in its own format. The rules and how to split 120 minutes between the two halves; how the essay is marked and how to plan it in ten minutes; the 25-question final exam prep quiz word for word; all 39 listed questions for lectures 6 to 10 answered in writing against a marker's checklist; a fully worked Kant and virtue-ethics essay on a new computing dilemma; two mock finals; and a page of answer skeletons for the night before."
         }
       ]
+    },
+    {
+      "id": "comp4977",
+      "code": "COMP 4977",
+      "title": "Mobile Development with Swift and SwiftUI",
+      "description": "Medhat Elmasry's course, prepared for the final: a Final module with the Fall 2025 midterm word for word, grouped by the final's topics, and a cheat-sheet draft to copy by hand; topic modules for Firebase, Swift and SwiftUI, adaptive UI and MapKit, and the newer APIs (Foundation Models, testing, charts, SwiftData, photos, localization) follow.",
+      "modules": [
+        "comp4977-firebase",
+        "comp4977-swiftui",
+        "comp4977-adaptive-map",
+        "comp4977-newer-apis",
+        "comp4977-final"
+      ]
     }
   ]
 }

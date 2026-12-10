@@ -1,0 +1,98 @@
+{
+  "title": "COMP 4977 · Swift & SwiftUI",
+  "subtitle": "Weeks 1 to 6 and week 9: 22 of the final's 70 questions, its largest topic",
+  "description": "The Swift language and SwiftUI as the course taught them: values, optionals and collections; control flow, functions and errors; closures; enums, structs, classes and protocols; views and layout; @State and @Binding; binding with classes (ObservableObject, @StateObject, @ObservedObject, @EnvironmentObject); lists, navigation, tabs, sheets and alerts; REST, JSON, files and debugging; then a mock set of exam-style questions. The Fall 2025 midterm's 63 Swift and SwiftUI questions are the drills, in the Final module.",
+  "intro": ":::exam What the final asks\n**22 of the final's 70 questions are Swift and SwiftUI**, the largest share. The Fall 2025 midterm spent 63 of its 80 questions here, in the same style: which keyword, which property wrapper, which view, what does this code print. Week 9's binding with classes came after the midterm, so it has no past questions yet.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      {
+        "lesson": "state-and-binding",
+        "note": "@State and @Binding: the most-asked SwiftUI idea"
+      },
+      {
+        "lesson": "binding-with-classes",
+        "note": "week 9, after the midterm: @StateObject, @ObservedObject, @Published, @EnvironmentObject"
+      },
+      {
+        "lesson": "lists-navigation-tabs-alerts",
+        "note": "List, NavigationView, TabView, sheet, alert"
+      },
+      {
+        "lesson": "enums-structs-classes-protocols",
+        "note": "value vs reference types, protocols"
+      },
+      {
+        "lesson": "mock-quiz-swiftui",
+        "note": "22 exam-style questions"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "title": "1. The Swift language",
+      "lessons": [
+        {
+          "id": "values-optionals-collections",
+          "title": "Swift values: let is a constant, var a variable, ? marks a value that may be nil, and arrays, dictionaries and sets hold the rest",
+          "file": "chapters/01-values-optionals-collections.md"
+        },
+        {
+          "id": "control-flow-functions-errors",
+          "title": "Control flow and functions: switch must be exhaustive, ranges are ... and ..<, labels are required, guard exits early",
+          "file": "chapters/02-control-flow-functions-errors.md"
+        },
+        {
+          "id": "closures",
+          "title": "A closure is a block of code you pass; sorting by year shrinks from a named function to one line with shorthand arguments",
+          "file": "chapters/03-closures.md"
+        },
+        {
+          "id": "enums-structs-classes-protocols",
+          "title": "Structs are copied, classes are shared: value types, reference types, inheritance and protocols",
+          "file": "chapters/04-enums-structs-classes-protocols.md"
+        }
+      ]
+    },
+    {
+      "title": "2. SwiftUI",
+      "lessons": [
+        {
+          "id": "swiftui-views-and-layout",
+          "title": "A SwiftUI view is a struct whose body returns some View; stacks lay out children and modifiers return new views",
+          "file": "chapters/05-swiftui-views-and-layout.md"
+        },
+        {
+          "id": "state-and-binding",
+          "title": "@State makes a view's own data changeable and redraws on change; @Binding lets a child view change its parent's @State",
+          "file": "chapters/06-state-and-binding.md"
+        },
+        {
+          "id": "binding-with-classes",
+          "title": "A class model needs ObservableObject and @Published; the owner uses @StateObject, a child @ObservedObject, and the whole app @EnvironmentObject",
+          "file": "chapters/07-binding-with-classes.md"
+        },
+        {
+          "id": "lists-navigation-tabs-alerts",
+          "title": "List shows rows, NavigationView drills down, TabView switches sections, and sheets and alerts appear when a Bool turns true",
+          "file": "chapters/08-lists-navigation-tabs-alerts.md"
+        },
+        {
+          "id": "rest-json-files-debugging",
+          "title": "Data in and out: URLSession downloads, JSONDecoder decodes into Codable structs, FileManager finds the documents folder",
+          "file": "chapters/09-rest-json-files-debugging.md"
+        }
+      ]
+    },
+    {
+      "title": "3. Exam practice",
+      "lessons": [
+        {
+          "id": "mock-quiz-swiftui",
+          "title": "Mock Swift and SwiftUI questions in the final's format: 16 multiple choice and 6 matching rows",
+          "file": "chapters/10-mock-quiz-swiftui.md"
+        }
+      ]
+    }
+  ]
+}
