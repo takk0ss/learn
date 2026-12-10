@@ -1,0 +1,22 @@
+{
+  "lang": "js",
+  "title": "COMP 4537 · Lecture 12",
+  "subtitle": "Securing API services 4: eight vulnerabilities of an API server and their preventions",
+  "description": "Lecture 12 of Amir Amintabar's COMP 4537: eight API-server vulnerabilities, each with examples on an API-centric LMS and its preventions. Broken user authentication (MFA, session timeout, standard token and password handling, lockout and a 429 middleware); excessive data exposure (filter on the server, cherry-pick fields); lack of resources without rate limiting (DoS, huge payloads, bypass by many IPs; rate limiting, throttling, validation); broken function level authorization (403 role check, role plus relation); broken object level authorization (ids swapped in the URL; object-level access control); mass assignment (isAdmin in req.body; whitelist); security misconfiguration (default passwords, stack traces, plain-text secrets); and SQL injection on the patient table, read quote by quote, fixed with parameterized queries. Ends with a 15-item mock quiz on Quiz 13's topics.",
+  "intro": ":::exam Final exam weight\nLecture 12 is fully in scope for the final (Thursday Dec 10, 3:30 to 5:30 PM) and is Quiz 13's lecture. Expect scenarios and code snippets where you name the vulnerability and its prevention, and the SQL injection walk-through.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "misconfiguration-and-injection", "note": "the injection anatomy, the ? fix, and the eight-row table at the end" },
+      { "lesson": "authorization-and-mass-assignment", "note": "tell function level, object level and mass assignment apart" },
+      { "lesson": "authentication-exposure-rate-limits", "note": "examples and preventions for 1 to 3" },
+      { "lesson": "mock-quiz-l12", "note": "take it cold" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. Authentication, exposure, rate limits", "lessons": [ { "id": "authentication-exposure-rate-limits", "title": "Broken authentication, excessive data exposure, no rate limiting", "file": "chapters/01-authentication-exposure-rate-limits.md" } ] },
+    { "title": "2. Authorization", "lessons": [ { "id": "authorization-and-mass-assignment", "title": "Function level, object level, and mass assignment", "file": "chapters/02-authorization-and-mass-assignment.md" } ] },
+    { "title": "3. Misconfiguration and injection", "lessons": [ { "id": "misconfiguration-and-injection", "title": "Security misconfiguration and SQL injection", "file": "chapters/03-misconfiguration-and-injection.md" } ] },
+    { "title": "4. Quiz", "lessons": [ { "id": "mock-quiz-l12", "title": "Mock quiz: Lecture 12", "file": "chapters/04-mock-quiz-l12.md" } ] }
+  ]
+}

@@ -34,7 +34,7 @@ The final is the midterm's format again over twice the material: the same four k
 | [9 Securing APIs 1: HttpOnly cookies](#/comp4537-l9/why-secure-and-authentication) | all | — | 12 |
 | [10 Securing APIs 2: public and private keys, JWT](#/comp4537-l10/keys-and-signing) | all | — | 12 |
 | [11 Securing APIs 3: SSL, OAuth, bearer tokens, documentation](#/comp4537-l11/ssl-oauth-bearer) | all but Swagger setup | how to set up Swagger | — |
-| 12 Securing APIs 4: best practices | all | — | 13 |
+| [12 Securing APIs 4: best practices](#/comp4537-l12/authentication-exposure-rate-limits) | all | — | 13 |
 
 The email's exclusion says *Lecture 6 "COMP4537-7-CRUD and Database ..." slide 6 till the end*: the title is lecture 7's, so read it as lecture 7. That is wider than the midterm's cut, which kept slides 4–30. What survives is the Node side: *how to connect to a DB in nodejs, how to create tables or insert data in nodejs*. That is the [CRUD from Node lesson](#/comp4537-l7/crud-from-node) and Lab 5. You must still read a `CREATE TABLE` or `INSERT` string inside Node code; you will not write a query from scratch.
 

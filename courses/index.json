@@ -153,6 +153,12 @@
           "description": "Lecture 11 of Amir Amintabar's COMP 4537: how HTTPS gets the server's public key from its SSL certificate; OAuth as access delegation, the onboarding steps, the login and consent flow and the bearer token (whoever holds it is authorized, so it is time limited and signed twice); documenting an API with Swagger; operations as method plus URI with plural nouns, the domain/URI/query-string split, endpoint design and versioning with /v1 and 3xx redirects for breaking changes. Then the labs' Node DB code: a query wrapped in a promise, a SELECT then UPDATE chain with a 404 throw, package.json's name, main and dependencies, and awaiting bcrypt.hash with 10 salt rounds. Ends with a 15-item mock quiz."
         },
         {
+          "id": "comp4537-l12",
+          "title": "COMP 4537 · Lecture 12",
+          "subtitle": "Securing API services 4: eight vulnerabilities of an API server and their preventions",
+          "description": "Lecture 12 of Amir Amintabar's COMP 4537: eight API-server vulnerabilities, each with examples on an API-centric LMS and its preventions. Broken user authentication (MFA, session timeout, standard token and password handling, lockout and a 429 middleware); excessive data exposure (filter on the server, cherry-pick fields); lack of resources without rate limiting (DoS, huge payloads, bypass by many IPs; rate limiting, throttling, validation); broken function level authorization (403 role check, role plus relation); broken object level authorization (ids swapped in the URL; object-level access control); mass assignment (isAdmin in req.body; whitelist); security misconfiguration (default passwords, stack traces, plain-text secrets); and SQL injection on the patient table, read quote by quote, fixed with parameterized queries. Ends with a 15-item mock quiz on Quiz 13's topics."
+        },
+        {
           "id": "comp4537-final",
           "title": "Final",
           "subtitle": "Thursday Dec 10, 3:30 to 5:30 PM: two hours on the Learning Hub, one double-sided letter cheat sheet; lectures 1 to 12, the labs, the quizzes and the term project",
