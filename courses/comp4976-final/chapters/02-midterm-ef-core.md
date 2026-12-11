@@ -1,0 +1,39 @@
+---
+title: "The 16 midterm practice questions on Entity Framework Core and the database, word for word"
+minutes: 10
+---
+
+The final *covers all topics in the course*, but its breakdown names only weeks 6 to 13. These questions are on weeks 1 to 5, so expect at most a few like them. They are the instructor's practice questions with options in their original order and answers from your answer key. Questions on the week 6 to 13 topics are in the weekly modules, next to their lessons.
+
+## The CLI commands and the code calls
+
+| Task | CLI | Code |
+|---|---|---|
+| add the provider | `dotnet add package Microsoft.EntityFrameworkCore.SqlServer` | |
+| create a migration | `dotnet ef migrations add M1` | a class with `Up()` and `Down()` |
+| apply migrations | `dotnet ef database update` | `context.Database.Migrate()` |
+| insert | | `_context.Books.Add(book); _context.SaveChanges();` |
+| find by key | | `ctx.Categories.Find(9)` |
+
+The context class inherits `DbContext` and has one `DbSet<T>` per table. Its connection string is in `appsettings.json`.
+
+```quiz
+[
+  {"q": "5. When you add an Entity Framework migration using code-first development, a file is created that inherits from the Migration class and contains the following two methods:", "options": ["a. Start() and End()", "b. Up() and Down()", "c. Update() and Rollback()", "d. Build() and TearDown()", "e. Stop() and Start()"], "answer": 1, "shuffle": false, "explain": "b. A migration class overrides Up() (apply the change) and Down() (undo it)."},
+  {"q": "7. Which of the following terminal window commands will create a database schema in Entity Framework Core?", "options": ["a. dotnet update-database", "b. dotnet ef database update", "c. ef database update", "d. dotnet database update", "e. dotnet update database"], "answer": 1, "shuffle": false, "explain": "b. The EF Core CLI is `dotnet ef`; `database update` applies migrations and creates the schema."},
+  {"q": "25. Which of the following terminal window commands will add an Entity Framework migration to a project in ASP.NET Core.", "options": ["a. migrations ef add M1", "b. dotnet add M1", "c. ef migrations add M1", "d. dotnet migrations add M1", "e. dotnet ef migrations add M1"], "answer": 4, "shuffle": false, "explain": "e. `dotnet ef migrations add <Name>`; the labs add `-o Data/Migrations`."},
+  {"q": "20. Which of the following dotnet terminal commands is the correct way to add a package Microsoft.EntityFrameworkCore.SqlServer to a .NET Core project?", "options": ["a. dotnet add-package Microsoft.EntityFrameworkCore.SqlServer", "b. dotnet add Microsoft.EntityFrameworkCore.SqlServer", "c. dotnet add package Microsoft.EntityFrameworkCore.SqlServer", "d. dotnet package add Microsoft.EntityFrameworkCore.SqlServer", "e. dotnet package Microsoft.EntityFrameworkCore.SqlServer"], "answer": 2, "shuffle": false, "explain": "c. `dotnet add package <name>`, the same form used for every NuGet package in the labs."},
+  {"q": "10. In which ASP.NET Core application file would you find the following code? public DbSet<Student> Students { get; set; }", "options": ["a. view file", "b. Program.cs file", "c. controller file", "d. database migration configuration file", "e. database context file"], "answer": 4, "shuffle": false, "explain": "e. A `DbSet<T>` property, one per table, lives in the class that inherits DbContext."},
+  {"q": "43. The Code-First entity framework context class inherits from the _____ class.", "options": ["a. DatabaseContext", "b. DbContext", "c. ContextBase", "d. EntityContext", "e. DataContext"], "answer": 1, "shuffle": false, "explain": "b. Every EF Core context inherits `DbContext`."},
+  {"q": "14. An incoming request is received with details to create a new book item in the database. What code combination will insert the new book into a database table named Books?", "options": ["a. _context.Books.Add(book); _context.SaveChanges();", "b. _context.Books.Add(); _context.SaveChanges(book);", "c. _context.Books.Add(book); _context.DBSave();", "d. _context.Books.Insert(book); _context.SaveChanges(book);", "e. _context.Books.Save(book); _context.AddChanges(book);"], "answer": 0, "shuffle": false, "explain": "a. `Add` marks the entity as new; `SaveChanges()` sends the INSERT."},
+  {"q": "37. A database context object is created with the following command: NorthwindContext context = new NorthwindContext(). Which command will save changes whenever you add, update, and delete data?", "options": ["a. context.Commit();", "b. context.CommitChanges();", "c. context.Update();", "d. context.SaveChanges();", "e. context.PersistChanges();"], "answer": 3, "shuffle": false, "explain": "d. `SaveChanges()` commits every pending add, update and delete."},
+  {"q": "8. Which of the following allows you to find a Category by primary key \"CategoryId=9\" using Entity Framework?", "options": ["a. Category cat = ctx.Categories.Select(c => c.CategoryId == 9);", "b. Category cat = ctx.Categories.Get(9);", "c. Category cat = ctx.Categories.Find(9);", "d. Category cat = ctx.Categories.Select(9);", "e. Category cat = ctx.Get(9);"], "answer": 2, "shuffle": false, "explain": "c. `Find(key)` looks up by primary key. `Select` projects, it does not find."},
+  {"q": "15. Which ASP.NET Core C# command will programmatically apply any outstanding migrations? Assume that object 'context' is an instance of the DbContext class.", "options": ["a. context.Process.Migrate();", "b. context.SqlServer.Migrate();", "c. context.Migrate();", "d. context.Migration.Add();", "e. context.Database.Migrate();"], "answer": 4, "shuffle": false, "explain": "e. `context.Database.Migrate()` applies pending migrations at start-up, as the gRPC and Aspire labs do."},
+  {"q": "22. The _____ annotation ensures that entity framework code-first development makes a class properly the primary key when the database table is created.", "options": ["a. [ID]", "b. [PRIMARYKEY]", "c. [PK]", "d. [KEY]", "e. [PRIMARY]"], "answer": 3, "shuffle": false, "explain": "d. The real attribute is spelled `[Key]` (System.ComponentModel.DataAnnotations); the option is in capitals."},
+  {"q": "32. You are coding the FirstName property using the code-first database approach. public virtual string FirstName { get; set; }. What annotation is appropriate so that the database column width does not exceed 50 characters?", "options": ["a. [MaxWidth(50)]", "b. [Max(50)]", "c. [MaxLength(50)]", "d. [ColumnWidth(50)]", "e. [Width(50)]"], "answer": 2, "shuffle": false, "explain": "c. `[MaxLength(50)]` sets the column width (`[StringLength(50)]` also works)."},
+  {"q": "40. You created an ASP.NET Core application with \"Individual User Account\" authentication. In which directory will you find the ApplicationDbContext.cs database context file?", "options": ["a. Data", "b. Migration", "c. Services", "d. Models", "e. Properties"], "answer": 0, "shuffle": false, "explain": "a. The Individual accounts template puts ApplicationDbContext in the Data folder (with Data/Migrations)."},
+  {"q": "48. In an \"ASP.NET Core\" application, the DB connection string is found in a text file named _____", "options": ["a. .app.json", "b. launchSettings.json", "c. config.json", "d. settings.json", "e. appsettings.json"], "answer": 4, "shuffle": false, "explain": "e. Connection strings live under `ConnectionStrings` in appsettings.json."},
+  {"q": "16. What is the admin username used by SQL Server, SQL Express and LocalDB?", "options": ["a. admin", "b. administrator", "c. root", "d. sqladmin", "e. sa"], "answer": 4, "shuffle": false, "explain": "e. sa is the system administrator login."},
+  {"q": "50. To iterate through the results of an Entity Framework query in C#, you typically use a _____ statement.", "options": ["a. while", "b. do-while", "c. for", "d. foreach", "e. for-in"], "answer": 3, "shuffle": false, "explain": "d. `foreach (var c in ctx.Categories)` iterates the query results."}
+]
+```

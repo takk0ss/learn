@@ -337,6 +337,12 @@
           "title": "Week 12: TDD with xUnit, localization",
           "subtitle": "TDD's 5 questions and Localization's 3",
           "description": "Red, green, refactor, the three laws, xUnit asserts and attributes, the FizzBuzz lab, .resx localization with IStringLocalizer and culture providers, the RazorInternational lab, and a mock quiz with an xUnit coding question."
+        },
+        {
+          "id": "comp4976-final",
+          "title": "Final: format, midterm questions, drills, cheat sheet, mocks",
+          "subtitle": "Fri Dec 11, 1:30 PM, SE12-308: 60 MCQ, 10 matching, 1 coding",
+          "description": "The exam post and breakdown, the remaining 41 midterm practice questions word for word, coding drills for SignalR, Blazor and gRPC, a two-sided cheat-sheet draft to copy by hand, and two full mock finals."
         }
       ]
     }

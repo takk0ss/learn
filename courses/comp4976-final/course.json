@@ -1,0 +1,37 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Final",
+  "subtitle": "Friday Dec 11, 1:30 to 2:30 PM, SE12-308: 60 multiple choice, 10 matching and 1 coding question, one handwritten cheat sheet; almost all from week 6 on",
+  "description": "The COMP 4976 final in its own format. The exam post and the topic breakdown; the 41 midterm practice questions not already in a weekly module (EF Core, MVC, Razor, Web API, the .NET CLI and Azure) word for word with your answer key; coding drills for the three heaviest topics (a SignalR hub and client, a Blazor form page, a gRPC service and client); a two-sided cheat-sheet draft to copy by hand; and two full-length mock finals, 60 multiple choice, 10 matching rows and a coding question each, in the posted topic mix.",
+  "intro": ":::exam Final exam facts\n**Final: Friday Dec 11, 1:30 to 2:30 PM, room SE12-308.** One hour: **60 multiple choice and 10 match-two-columns questions, one mark each, plus 1 coding question**. One **hand-written** letter-size cheat sheet, both sides. All topics, but most questions from week 6 on. Breakdown: SignalR 11, Blazor 9, AI 7, Cache 6, gRPC 6, Aspire 6, TDD 5, ML.NET 5, file-based apps 5, Tag Helpers 4, Localization 3, Static web apps 3.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "final-format", "note": "the format and where the marks are (5 min)" },
+      { "lesson": "coding-drills", "note": "write each drill on paper, then check" },
+      { "lesson": "cheat-sheet", "note": "copy it by hand, heaviest topics first" },
+      { "lesson": "mock-final-a", "note": "a timed hour; reread what you miss" },
+      { "lesson": "mock-final-b", "note": "the second timed hour" },
+      { "lesson": "midterm-ef-core", "note": "weeks 1 to 5, if time is left" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. The exam", "lessons": [
+      { "id": "final-format", "title": "The final: 60 multiple choice, 10 matching and one coding question in one hour", "file": "chapters/01-final-format.md" }
+    ] },
+    { "title": "2. The other midterm practice questions, word for word", "lessons": [
+      { "id": "midterm-ef-core", "title": "The 16 Entity Framework Core and database questions", "file": "chapters/02-midterm-ef-core.md" },
+      { "id": "midterm-mvc-api-azure", "title": "The 25 MVC, Razor, Web API, .NET CLI and Azure questions", "file": "chapters/03-midterm-mvc-api-azure.md" }
+    ] },
+    { "title": "3. The coding question", "lessons": [
+      { "id": "coding-drills", "title": "Coding drills: a SignalR hub and client, a Blazor form page, a gRPC service", "file": "chapters/04-coding-drills.md" }
+    ] },
+    { "title": "4. The cheat sheet", "lessons": [
+      { "id": "cheat-sheet", "title": "The cheat sheet: every name, command and list the final can ask, in exam-weight order", "file": "chapters/05-cheat-sheet.md" }
+    ] },
+    { "title": "5. Mock finals", "lessons": [
+      { "id": "mock-final-a", "title": "Mock final A: 60 multiple choice, 10 matching rows and a coding question, one hour", "file": "chapters/06-mock-final-a.md" },
+      { "id": "mock-final-b", "title": "Mock final B: a second full paper in the final's topic mix", "file": "chapters/07-mock-final-b.md" }
+    ] }
+  ]
+}
