@@ -1,0 +1,28 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 10",
+  "subtitle": "gRPC and Interactive Server Blazor: gRPC's 6 questions and part of Blazor's 9",
+  "description": "Week 10 of Medhat Elmasry's COMP 4976. gRPC: an open-source RPC framework on HTTP/2 and Protobuf, contract first and binary versus HTTP APIs' content first and readable JSON, the .proto syntax (service, rpc, message, field numbers, repeated, optional), the NuGet packages, and the HTTP/2-only endpoint. The lab: dotnet new grpc, GrpcServices Server and Client, the generated base and client classes, overrides with ServerCallContext, AddGrpc and MapGrpcService, GrpcChannel and the Async calls, the five CRUD rpcs over SQLite. Interactive Server Blazor: the SignalR architecture, the four render modes and @rendermode, dotnet scaffold CRUD pages, QuickGrid pagination, TemplateColumn and GridSort, and Blazor as a gRPC client with AddGrpcClient and Aspire. A mock with two gRPC coding questions.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **gRPC 6** of its 70 questions, and Blazor's 9 cover this week and week 7. Expect proto syntax, which class is generated where, the Program.cs lines, and the render modes. A proto plus its service is a plausible coding question.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "grpc", "note": "slides 2-4 and the .proto syntax" },
+      { "lesson": "grpc-lab", "note": "the server vs client table at the end" },
+      { "lesson": "blazor-server", "note": "render modes, QuickGrid, AddGrpcClient" },
+      { "lesson": "mock-quiz-w10", "note": "10 questions and two coding questions" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. gRPC", "lessons": [
+      { "id": "grpc", "title": "gRPC calls a method on another machine through a shared .proto contract, in binary over HTTP/2", "file": "chapters/01-grpc.md" },
+      { "id": "grpc-lab", "title": "The gRPC lab: StudentsService over SQLite, and a console client that copies the proto", "file": "chapters/02-grpc-lab.md" }
+    ] },
+    { "title": "2. Interactive Server Blazor", "lessons": [
+      { "id": "blazor-server", "title": "Interactive Server Blazor runs on the server over SignalR: render modes, scaffolding, QuickGrid, a gRPC client", "file": "chapters/03-blazor-server.md" }
+    ] },
+    { "title": "3. Practice", "lessons": [
+      { "id": "mock-quiz-w10", "title": "Mock quiz, week 10: 10 questions and two gRPC coding questions", "file": "chapters/04-mock-quiz-w10.md" }
+    ] }
+  ]
+}

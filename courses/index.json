@@ -307,6 +307,12 @@
           "title": "Week 13: output caching, Redis, cache Tag Helper",
           "subtitle": "10 of the final's 70 questions",
           "description": "Output caching with named policies and vary-by, Redis concepts and the IDistributedCache lab, the <cache> Tag Helper's expiry and vary-by attributes, and a mock quiz with two coding questions."
+        },
+        {
+          "id": "comp4976-w10",
+          "title": "Week 10: gRPC, Interactive Server Blazor",
+          "subtitle": "gRPC's 6 questions and part of Blazor's 9",
+          "description": "gRPC concepts and .proto syntax, the server and console client lab, Interactive Server Blazor with render modes, scaffolding, QuickGrid and a gRPC client, and a mock quiz with two coding questions."
         }
       ]
     }
