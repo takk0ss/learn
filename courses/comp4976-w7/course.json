@@ -1,0 +1,34 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 7",
+  "subtitle": "SignalR, Blazor WebAssembly and Azure Static Web Apps: 23 of the final's 70 questions",
+  "description": "Week 7 of Medhat Elmasry's COMP 4976, the final's heaviest week. SignalR: persistent connections instead of polling, the WebSockets to long-polling fallback, server-to-client RPC, Clients.All, Caller, Others and Users, then the chat and sketchpad lab (ChatHub, AddSignalR, MapHub, HubConnectionBuilder, on, start, invoke). Blazor WebAssembly: .NET in the browser, Mono and IL shaking, components, the class library plus Web API plus blazorwasm solution with CORS, then the CRUD pages (@page, @inject HttpClient, OnInitializedAsync, EditForm, @bind-Value, NavLink, NavigationManager, route parameters, QuickGrid). Azure Static Web Apps: hosting, the GitHub Actions workflow, Azure Functions for the API. The 13 Blazor midterm practice questions word for word, and a 23-question mock with a SignalR coding question.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **SignalR 11, Blazor 9 and static web apps 3** of its 70 questions: a third of the exam is this week. Expect short recall of directives, tags, methods and commands, code recognition, and matching. The one coding question's topic is not announced; a SignalR hub with its client is a likely candidate.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "signalr-real-time", "note": "fallback order and the four Clients targets" },
+      { "lesson": "signalr-chat-and-draw", "note": "AddSignalR, MapHub, build, on, start, invoke" },
+      { "lesson": "blazor-crud-components", "note": "@page, @inject, OnInitializedAsync, EditForm, @bind-Value" },
+      { "lesson": "midterm-practice-blazor", "note": "the instructor's own style" },
+      { "lesson": "mock-quiz-w7", "note": "23 questions and the coding question" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. SignalR", "lessons": [
+      { "id": "signalr-real-time", "title": "SignalR keeps one connection open so the server can call the browser: transports, fallback and the four Clients targets", "file": "chapters/01-signalr-real-time.md" },
+      { "id": "signalr-chat-and-draw", "title": "The SignalR lab: ChatHub, AddSignalR and MapHub, then HubConnectionBuilder, on, start and invoke", "file": "chapters/02-signalr-chat-and-draw.md" }
+    ] },
+    { "title": "2. Blazor WebAssembly", "lessons": [
+      { "id": "blazor-webassembly", "title": "Blazor WebAssembly is .NET in the browser: C# components call a Web API, never the database", "file": "chapters/03-blazor-webassembly.md" },
+      { "id": "blazor-crud-components", "title": "Blazor CRUD pages: @page, HttpClient, OnInitializedAsync, EditForm, @bind-Value, NavigationManager, QuickGrid", "file": "chapters/04-blazor-crud-components.md" }
+    ] },
+    { "title": "3. Azure Static Web Apps", "lessons": [
+      { "id": "static-web-apps", "title": "Static Web Apps host a SPA globally, redeploy on every push, and run the API in Azure Functions", "file": "chapters/05-static-web-apps.md" }
+    ] },
+    { "title": "4. Practice", "lessons": [
+      { "id": "midterm-practice-blazor", "title": "The 13 midterm practice questions on Blazor, word for word", "file": "chapters/06-midterm-practice-blazor.md" },
+      { "id": "mock-quiz-w7", "title": "Mock quiz, week 7: 23 questions and a coding question", "file": "chapters/07-mock-quiz-w7.md" }
+    ] }
+  ]
+}

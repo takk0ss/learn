@@ -289,6 +289,20 @@
           "description": "The COMP 4977 final in its own format. The exam post and the topic breakdown; the Fall 2025 midterm's 80 questions word for word with the posted key, grouped by the final's topics (its nine Firebase questions are the only past questions on the final's largest post-midterm topic), with the three doubtful key answers flagged; and a two-sided cheat-sheet draft to copy by hand; and two full-length mock finals, 50 multiple choice and 20 matching each, in the posted topic mix."
         }
       ]
+    },
+    {
+      "id": "comp4976",
+      "code": "COMP 4976",
+      "title": "Web Application Development with Microsoft Technologies",
+      "description": "Medhat Elmasry's course, prepared for the final (60 multiple choice, 10 matching, 1 coding question, one hour): one module per teaching week from week 6 on, heaviest first, with the slides' diagrams, the labs' code explained line by line, the midterm practice questions word for word, and a mock quiz per week in the final's style.",
+      "modules": [
+        {
+          "id": "comp4976-w7",
+          "title": "Week 7: SignalR, Blazor WASM, static web apps",
+          "subtitle": "23 of the final's 70 questions",
+          "description": "SignalR transports and Clients targets, the chat and sketchpad lab, Blazor WebAssembly and its CRUD pages, Azure Static Web Apps, the 13 Blazor midterm practice questions, and a mock quiz."
+        }
+      ]
     }
   ]
 }
