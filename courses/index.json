@@ -325,6 +325,12 @@
           "title": "Week 6: file-based apps, small language models",
           "subtitle": "File-based apps' 5 questions and part of AI's 7",
           "description": ".NET 10 file-based apps and their directives, a one-file Web API, small language models and C# clients for Ollama, the AI Toolkit and Docker Model Runner, and a mock quiz with a coding question."
+        },
+        {
+          "id": "comp4976-w11",
+          "title": "Week 11: ML.NET, GitHub Copilot SDK",
+          "subtitle": "ML.NET's 5 questions and part of AI's 7",
+          "description": "ML.NET concepts, the grade-prediction pipeline and AutoML labs, the GitHub Copilot SDK with its weather and Blazor agents, midterm Q61, and a mock quiz with an ML.NET coding question."
         }
       ]
     }

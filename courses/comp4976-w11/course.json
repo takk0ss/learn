@@ -1,0 +1,28 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 11",
+  "subtitle": "ML.NET and the GitHub Copilot SDK: ML.NET's 5 questions and part of AI's 7",
+  "description": "Week 11 of Medhat Elmasry's COMP 4976. ML.NET: Microsoft's open-source ML framework for C# and F#, its tasks, the pipeline architecture and six-step workflow, data loading and transforms, label, feature and score, the regression trainers (OLS, SDCA, LightGBM, FastTree, Poisson), metrics (accuracy, AUC, F1, R², RMSE), Model.Load and prediction engines, AutoML, ONNX and TensorFlow. The labs: a FastTree pipeline predicting final grades (LoadColumn, CopyColumns, Concatenate, Fit, Save, TrainTestSplit, Evaluate, CreatePredictionEngine) and the mlnet CLI. The GitHub Copilot SDK: what you write and what the SDK handles, the agent workflow, agent, tool, session and prompt, the weather assistant and a Blazor agent over SQLite, best practices, security and deployment. Midterm Q61 and a mock with an ML.NET coding question.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **ML.NET 5** of its 70 questions; the Copilot SDK counts toward **AI's 7**. Expect label, feature and score, the task list, the trainer table, AutoML, and the SDK's division of labour. An ML.NET pipeline is a plausible coding question.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "mlnet", "note": "tasks, workflow, label/feature/score, trainers, metrics" },
+      { "lesson": "mlnet-labs", "note": "the pipeline code and the mlnet command" },
+      { "lesson": "copilot-sdk", "note": "slide 4, core concepts, best practices, deployment" },
+      { "lesson": "mock-quiz-w11", "note": "Q61, 8 questions and a coding question" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. ML.NET", "lessons": [
+      { "id": "mlnet", "title": "ML.NET trains and serves ML models in C#: a pipeline turns features into a predicted label", "file": "chapters/01-mlnet.md" },
+      { "id": "mlnet-labs", "title": "The ML.NET labs: a FastTree grade predictor, and AutoML with the mlnet CLI", "file": "chapters/02-mlnet-labs.md" }
+    ] },
+    { "title": "2. GitHub Copilot SDK", "lessons": [
+      { "id": "copilot-sdk", "title": "The Copilot SDK runs Copilot's agent in your app: you write tools, the SDK plans and calls them", "file": "chapters/03-copilot-sdk.md" }
+    ] },
+    { "title": "3. Practice", "lessons": [
+      { "id": "mock-quiz-w11", "title": "Mock quiz, week 11: Q61, 8 questions and an ML.NET coding question", "file": "chapters/04-mock-quiz-w11.md" }
+    ] }
+  ]
+}
