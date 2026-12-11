@@ -22,18 +22,23 @@ Short and dense, because the midterm already examined most of it:
 - **HTML, CSS, OOP, hosting**, **JSON and Web Storage**, **architectures** (monolith to microservices, plus lecture 8's serverless, API-first, edge, headless, DDD, DOMA).
 - **GET vs POST**, idempotency, REST's five constraints.
 - **Node**: PHP's four steps vs Node's three, the restaurant analogy, an `http` server, **XHR** with readyState 0 to 4, **CORS** and the preflight.
-- **Promises**: the rules, an ordering example, a chain and its async/await twin.
+- **Promises**: the rules, an ordering example, a chain and its async/await twin, and what prints when an async function reaches `await`.
 - **MySQL from Node** (connect, create table, insert with `?`), the **promise wrapper** for running SQL in sequence, `package.json`, `bcrypt.hash(…, 10)`.
 - **Lecture 8**: the six verbs, a status-code table, the patients endpoint table, and an Express server with the CORS middleware, `req.params`, and the `data`/`end` body stream.
+- **Coding examples**: a full CRUD server with async/await and `db.promise(sql, values)` (400, 201, 404 and 204 where they belong), and a client for it written with both `fetch` and XHR.
 
 ## Side 2: API security and the term project
 
 - **Lecture 9**: why to secure (TLS, man in the middle), hashing vs encryption, the four kinds of authentication, HttpOnly cookies with a table of every cookie attribute, the cookie server code, and `withCredentials` with the questions from the slides (the stray OPTIONS request, the undefined cookie, the `null` origin).
-- **Lecture 10**: symmetric vs asymmetric keys, the Amir-to-Tom double signing, JWT (parts, purpose, `jwt.sign` with its two classic mistakes fixed), the eight token best practices, CSRF and its defences, and the API key and usage tables.
+- **Lecture 10**: symmetric vs asymmetric keys, the Amir-to-Tom double signing, JWT (parts, purpose, `jwt.sign` with its two classic mistakes fixed), the eight token best practices, CSRF and its defences with an Origin-check middleware that also sets the CORS headers, and the API key and usage tables.
 - **Lecture 11**: SSL certificates, OAuth onboarding and the bearer-token flow, Swagger as a concept, URI design and versioning.
 - **Lecture 12**: all eight vulnerabilities, each as example then fix, and the SQL injection string taken apart beside the parameterized version.
-- **Term project**: your stack (Pages, one Worker, D1, Jev, ModernBERT), then each requirement or threat mapped to what you built: PBKDF2 at 100,000 iterations, the `session` cookie's attributes, the Origin check returning 403, the owner-scoped ticket lookup returning 404, the 60-a-minute rate limit kept apart from the 20 free calls, and Jev's 401 turned into 502.
-- **Auth code** for the coding questions: a `fetch` with `credentials: 'include'`, registration with `bcrypt.hash` and a fixed role, the login steps, and the `requireUser` and `requireAdmin` middleware on an admin-only route.
+- **Term project**: your stack in one line and a seven-row table of what you built: PBKDF2 at 100,000 iterations, the `session` cookie's attributes, the Origin check returning 403, the owner-scoped ticket lookup returning 404, the 60-a-minute rate limit kept apart from the 20 free calls, and Jev's 401 turned into 502.
+- **Coding examples, auth and fixes**: a client that logs in and calls `/me` with `credentials: 'include'`, registration (bcrypt, fixed role, 409), login and logout with the JWT cookie, `requireUser` and `requireAdmin`, and the fixes for object-level authorization, data exposure, mass assignment and login rate limiting.
+
+There are no page headers; the name box sits at the top of column 1 on side 1. Every code block has a comment on each step, saying what the line does or why it is there. Code is 5.3 pt and text 6 pt; check a printed copy is readable.
+
+Headings are coloured by topic: blue for JS and web basics (lectures 1 to 3), purple for Node, XHR, CORS, promises, SQL and Express, rust for authentication, cookies, JWT, OAuth and URIs (lectures 9 to 11), red for the eight vulnerabilities, slate for the term project, and teal for the coding examples. Code comments are green. Print in colour; in black and white the headings still read as white on dark.
 
 ## What the sheet leaves out on purpose
 

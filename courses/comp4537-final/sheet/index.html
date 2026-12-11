@@ -8,20 +8,20 @@
   @page { size: letter; margin: 0.28in; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #fff; color: #000; }
-  body { font-family: Arial, Helvetica, sans-serif; font-size: 6.6pt; line-height: 1.1; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 6pt; line-height: 1.1; }
   .side { page-break-after: always; break-after: page; }
   .side:last-child { page-break-after: auto; break-after: auto; }
   .head { display: flex; align-items: stretch; gap: 5pt; margin-bottom: 2pt; }
-  .name { border: 1.2pt solid #000; width: 2.3in; height: 0.3in; padding: 1pt 3pt; font-size: 7pt; font-weight: bold; }
+  .name { border: 1.2pt solid #000; height: 0.24in; padding: 1pt 3pt; margin-bottom: 2pt; font-size: 7pt; font-weight: bold; }
   .title { flex: 1; display: flex; flex-direction: column; justify-content: center; border-bottom: 1.2pt solid #000; }
   .title b { font-size: 9.5pt; }
-  .title span { font-size: 6.6pt; }
-  .side2head { border-bottom: 1.2pt solid #000; margin-bottom: 2pt; font-size: 6.6pt; }
+  .title span { font-size: 6pt; }
+  .side2head { border-bottom: 1.2pt solid #000; margin-bottom: 2pt; font-size: 6pt; }
   .side2head b { font-size: 9pt; }
   .cols { columns: 3; column-gap: 0.1in; column-rule: 0.5pt solid #000; }
-  h2 { font-size: 7pt; margin: 2pt 0 1pt; padding: 0.3pt 2pt; background: #000; color: #fff; break-after: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h2 { font-size: 6.6pt; margin: 2pt 0 1pt; padding: 0.3pt 2pt; background: #000; color: #fff; break-after: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   h2:first-child { margin-top: 0; }
-  h3 { font-size: 6.6pt; margin: 1.5pt 0 0.5pt; border-bottom: 0.5pt solid #000; break-after: avoid; }
+  h3 { font-size: 6.1pt; margin: 1.5pt 0 0.5pt; border-bottom: 0.5pt solid #000; break-after: avoid; }
   p { margin: 0 0 1pt; }
   ul, ol { margin: 0 0 1pt; padding-left: 7pt; }
   ul { list-style: none; }
@@ -29,44 +29,49 @@
   li { margin: 0; position: relative; }
   ul > li::before { content: "•"; position: absolute; left: -6pt; }
   code, pre { font-family: Consolas, "Courier New", monospace; }
-  code { font-size: 6.2pt; }
-  pre { font-size: 5.8pt; line-height: 1.05; margin: 0.5pt 0 1pt; padding: 0.5pt 2pt; border: 0.5pt solid #000; white-space: pre-wrap; break-inside: avoid; }
-  table { border-collapse: collapse; width: 100%; margin: 0.5pt 0 1.5pt; break-inside: avoid; font-size: 6.1pt; line-height: 1.05; }
+  code { font-size: 5.6pt; }
+  pre { font-size: 5.3pt; line-height: 1.0; margin: 0.5pt 0 1pt; padding: 0.5pt 2pt; border: 0.5pt solid #000; white-space: pre-wrap; break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: 0.5pt 0 1.5pt; break-inside: avoid; font-size: 5.6pt; line-height: 1.05; }
   th, td { border: 0.5pt solid #000; padding: 0.3pt 1.5pt; vertical-align: top; text-align: left; }
   th { background: #ddd; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   svg { display: block; width: 100%; height: auto; margin: 0.5pt 0 1pt; break-inside: avoid; }
   svg text { font-family: Arial, Helvetica, sans-serif; }
-  .sm { font-size: 6.1pt; }
+  .sm { font-size: 5.6pt; }
   .vh { margin: 0 0 1pt; padding-left: 3pt; border-left: 1.5pt solid #000; }
   .real { font-style: italic; }
   @media screen {
     body { max-width: 8.5in; margin: 0 auto; padding: 0.28in; }
     .side { border-bottom: 2px dashed #888; padding-bottom: 0.3in; margin-bottom: 0.3in; }
   }
+  h2.js { background: #1e40af; } h2.node { background: #6b21a8; } h2.auth { background: #9a3412; }
+  h2.vuln { background: #b91c1c; } h2.tp { background: #334155; } h2.code { background: #0f766e; }
+  h3.code { color: #0f766e; border-bottom-color: #0f766e; }
+  pre.code { border-left: 2pt solid #0f766e; }
+  pre .c { color: #15803d; }
+  .vh { border-left-color: #b91c1c; } .vh > b:first-child { color: #b91c1c; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  th { background: #e5e7eb; }
 </style>
 </head>
 <body>
 
 <!-- ======================= SIDE 1 ======================= -->
 <section class="side">
-<div class="head">
-  <div class="name">Name:</div>
-  <div class="title"><b>COMP 4537 Final Sheet · Side 1: lectures 1 to 8 (+ L11 SQL promises, bcrypt)</b><span>JS · HTML/CSS · JSON, storage · architecture · REST · Node · XHR · CORS · promises · MySQL from Node · HTTP verbs, status codes, Express. Side 2: security (L9–L12) and the term project.</span></div>
-</div>
 <div class="cols">
+<div class="name">Name:</div>
 
-<h2>JS values and scope (L1)</h2>
+<h2 class="js">JS values and scope (L1)</h2>
 <ul>
   <li><b>6 primitives</b>: Boolean, null, undefined, Number, String, Symbol; + Object (<code>typeof []</code> "object"). <code>==</code> converts types; <code>===</code> type then value: <code>'10'==10</code> true, <code>[]==0</code> true, <code>''==false</code> true, <code>'10'===10</code> false.</li>
   <li><b>Falsy (6)</b>: <code>undefined null 0 false NaN ''</code>; <code>"0" [] {}</code> truthy. undefined = not set; null = cleared on purpose; undeclared → ReferenceError "x is not defined".</li>
   <li>Every function returns at least <code>undefined</code>. Arrows <code>() =&gt; {}</code>, <code>v =&gt; "Hi " + v</code>, <code>(a, b) =&gt; a + b</code>. Parameter = name in definition, argument = value passed.</li>
   <li><b>Hoisting</b>: <code>var</code> declaration moves to top of its <b>function</b> scope (reads <code>undefined</code>); <code>let/const</code> <b>block</b> scope, read early → error <span class="real">[real: TDZ ReferenceError]</span>. Global <code>var</code> adds <code>window.a</code>; let does not. <code>const</code> can't be reassigned (TypeError) but its object's properties can change. No keyword → global. Style: const, then let, never var.</li>
 </ul>
-<pre>{ var a = 10; } console.log(a);  // 10
-{ let b = 10; } console.log(b);  // ReferenceError
-console.log(v); var v = 1;       // undefined</pre>
+<pre>{ var a = 10; } console.log(a); <span class="c">// 10 (var ignores {})</span>
+{ let b = 10; } console.log(b); <span class="c">// ReferenceError (block)</span>
+console.log(v); var v = 1; <span class="c">// undefined (hoisted only)</span></pre>
 
-<h2>HTML, CSS, DOM, OOP, hosting (L1)</h2>
+<h2 class="js">HTML, CSS, DOM, OOP, hosting (L1)</h2>
 <ul>
   <li><b>Block</b> div h1–h6 p form section; <b>inline</b> span a img. <code>id</code> unique, <code>class</code> shared. Same <code>name</code> radios = one group. URL: protocol, domain, folder path, file (none → index.html).</li>
   <li>CSS inline / internal <code>&lt;style&gt;</code> / external <code>&lt;link rel="stylesheet"&gt;</code>. <code>div p</code> descendant, <code>&gt;</code> child, <code>+</code> adjacent, <code>~</code> sibling; id &gt; class &gt; element. Box: content → padding → border → margin. <code>display:none</code> frees space, <code>visibility:hidden</code> keeps it. position static (default), relative, absolute, fixed, sticky. em = element font-size, % = parent.</li>
@@ -75,20 +80,21 @@ console.log(v); var v = 1;       // undefined</pre>
   <li>Hosting: shared (cheapest) · VPS · dedicated · cloud. Needs DB server, several Node apps, SSL.</li>
 </ul>
 
-<h2>Event queue (L1, L6)</h2>
+<h2 class="js">Event queue (L1, L6)</h2>
 <p>Order: <b>1</b> all sync code (incl. promise executors) → <b>2</b> all microtasks (<code>.then .catch .finally</code>, after <code>await</code>) → <b>3</b> one timer (setTimeout, even 0 ms), then microtasks again.</p>
-<pre>console.log(1);
-setTimeout(() =&gt; console.log(2), 0);
-Promise.resolve().then(() =&gt; console.log(3));
-console.log(4);                       // 1 4 3 2</pre>
+<pre>console.log(1);                       <span class="c">// sync: now</span>
+setTimeout(() =&gt; console.log(2), 0);  <span class="c">// timer: last</span>
+Promise.resolve().then(() =&gt; console.log(3)); <span class="c">// microtask</span>
+console.log(4);                       <span class="c">// sync: now</span>
+<span class="c">// prints 1 4 3 2: sync, then microtasks, then timers</span></pre>
 
-<h2>JSON, Web Storage (L2)</h2>
+<h2 class="js">JSON, Web Storage (L2)</h2>
 <ul>
   <li><code>JSON.stringify(obj)</code> object → string (<b>serialize</b>, to send over the network); <code>JSON.parse(str)</code> → object (<b>deserialize</b>).</li>
   <li><b>localStorage</b> no expiry; <b>sessionStorage</b> lost when the tab closes. Per <b>origin</b> (protocol + domain + port), ~5 MB, <b>strings only</b>: <code>setItem getItem(→null) removeItem clear</code>. Never a password (any script reads it: XSS).</li>
 </ul>
 
-<h2>Architecture (L2, L8)</h2>
+<h2 class="js">Architecture (L2, L8)</h2>
 <ul>
   <li>"Decisions you make before you write code." <b>Monolithic</b> (one unit; new feature: shut down, add, recompile; good for MVPs) → <b>Layered</b> (presentation, business, application, data access) → <b>Microservices</b> (loosely coupled, independently deployable; fix billing alone; cons: many API calls, orchestration).</li>
   <li><b>Reliability</b> works normally · <b>Robustness</b> handles bad input (400) · <b>Resilience</b> recovers.</li>
@@ -96,7 +102,7 @@ console.log(4);                       // 1 4 3 2</pre>
   <li>Why: user expectations, mobile/IoT, modularity, API-first, containers, AI/ML, security, low latency, fault isolation, partial (continuous) deployment.</li>
 </ul>
 
-<h2>Web API, GET vs POST, REST (L3)</h2>
+<h2 class="js">Web API, GET vs POST, REST (L3)</h2>
 <p>4 parts: <b>headers</b>, <b>data</b> (body), <b>endpoint</b> (URL), <b>method</b>. API server returns JSON/XML.</p>
 <table>
   <tr><th></th><th>GET</th><th>POST</th></tr>
@@ -108,98 +114,115 @@ console.log(4);                       // 1 4 3 2</pre>
 <p>Which is secure? "<b>none!</b>" (use HTTPS). <b>Idempotent</b>: same result if repeated: GET, PUT, DELETE yes; POST no.</p>
 <p><b>REST</b> = style/constraints: 1 <b>Client–Server</b> (separation of concerns) · 2 <b>Stateless</b> (request carries all info: scalability) · 3 <b>Cacheable</b> (Cache-Control, ETag) · 4 <b>Uniform Interface</b> (core: <code>/users/123</code>, nouns in URL, verbs = methods) · 5 <b>Layered System</b> (gateway/proxy invisible). Optional: code on demand.</p>
 
-<h2>Node.js (L4)</h2>
+<h2 class="node">Node.js (L4)</h2>
 <ul>
   <li>JS runtime on V8 outside the browser; "single-threaded, non-blocking, asynchronous". <b>PHP 4 steps</b>: send task → <b>wait</b> → return → next. <b>Node 3</b>: send task → ready for next → return when read.</li>
   <li>Restaurant: one waiter for all tables = non-blocking (Node); waiter waits at kitchen = blocking; waiter per table = multi-threaded.</li>
   <li><code>exports.area = f;</code> → <code>require('./modules/math')</code>. Built-in <code>http url fs</code>; others <code>npm install</code>.</li>
 </ul>
-<pre>const http = require('http');
+<pre>const http = require('http');  <span class="c">// built-in modules</span>
 const url = require('url');
-http.createServer(function (req, res) {
-  const q = url.parse(req.url, true); // q.query.name
+http.createServer(function (req, res) { <span class="c">// per request</span>
+  <span class="c">// true → q.query is an object: ?name=Sara</span>
+  const q = url.parse(req.url, true);
   res.writeHead(200, {"Content-Type": "text/html",
-    "Access-Control-Allow-Origin": "*"});
-  res.end("Hello " + q.query.name);
-}).listen(8888);</pre>
+    "Access-Control-Allow-Origin": "*"}); <span class="c">// CORS: any</span>
+  res.end("Hello " + q.query.name); <span class="c">// body + finish</span>
+}).listen(8888);                    <span class="c">// port</span></pre>
 <p class="sm"><code>fs.readFile(path, (err, data) =&gt; …)</code>: err → 404. Without <code>true</code>, <code>q.query</code> is a string.</p>
 
-<h2>AJAX / XHR (L5)</h2>
-<pre>const x = new XMLHttpRequest();          // 1 create
-x.onreadystatechange = function () {     // 2 handler
+<h2 class="node">AJAX / XHR (L5)</h2>
+<pre>const x = new XMLHttpRequest();          <span class="c">// 1 create</span>
+x.onreadystatechange = function () {     <span class="c">// 2 handler</span>
+  <span class="c">// runs on every readyState change; 4 = DONE</span>
   if (this.readyState == 4 &amp;&amp; this.status == 200)
     document.getElementById("demo")
-      .innerHTML = this.responseText; };
-x.open("POST", root + "patients/", true); // 3 open
-x.setRequestHeader("Content-Type",
-                   "application/json");
-x.send(JSON.stringify(patient));  // 4 send
-// GET: send(); a body is ignored</pre>
+      .innerHTML = this.responseText; }; <span class="c">// reply text</span>
+x.open("POST", root + "patients/", true); <span class="c">// 3 open, async</span>
+x.setRequestHeader("Content-Type",  <span class="c">// JSON body</span>
+                   "application/json"); <span class="c">// → preflight</span>
+x.send(JSON.stringify(patient));  <span class="c">// 4 send</span>
+<span class="c">// GET: x.send(); a body is ignored</span>
+<span class="c">// send cookies cross-origin: x.withCredentials = true;</span></pre>
 <p class="sm">readyState <b>0</b> UNSENT · <b>1</b> OPENED · <b>2</b> HEADERS_RECEIVED · <b>3</b> LOADING (repeats) · <b>4</b> DONE (also for 404/500: check status).</p>
 
-<h2>CORS (L5, L8, L9)</h2>
+<h2 class="node">CORS (L5, L8, L9)</h2>
 <ul>
   <li>"A security feature <b>implemented in browsers</b>, <b>configured by the contacted server</b> in the response header." Default same-origin policy. <b>Origin = protocol + domain + port</b>. A <code>file://</code> page has origin <code>null</code>.</li>
   <li><b>Preflight</b> = browser sends <b>OPTIONS</b> first when the request is not simple (JSON Content-Type, credentials, PUT/DELETE). Server answers 204 with <code>Access-Control-Allow-Origin / -Methods / -Headers</code>. <b>Allow-Headers</b> answers the request's <code>Access-Control-Request-Headers</code> (needed for <code>Content-Type: application/json</code>). Postman ignores CORS.</li>
 </ul>
 
-<h2>Promises (L6, L9 s3–5)</h2>
+<h2 class="node">Promises (L6, L9 s3–5)</h2>
 <ul>
   <li>pending → fulfilled (resolve) or rejected (reject) = settled, once; later calls ignored. Executor runs <b>immediately</b>. Handlers never run synchronously.</li>
   <li><code>.then</code> returns a new promise: return value → fulfils next; throw → rejects next (skips to <code>.catch</code>). <code>.catch(f)</code> = <code>.then(null, f)</code>. <code>.finally</code> no argument, passes value through.</li>
   <li><b>async</b> function always returns a promise (<code>return "Hello"</code> = <code>Promise.resolve("Hello")</code>); <b>await</b> pauses only that function; try/catch = .catch. A function returning a promise must be called through <code>.then</code>/<code>await</code>.</li>
 </ul>
-<pre>let p = new Promise((res, rej) =&gt; {
-  res("4"); console.log("2"); rej("3"); });
+<pre>let p = new Promise((res, rej) =&gt; { <span class="c">// executor: runs now</span>
+  res("4");          <span class="c">// settles p: fulfilled with "4"</span>
+  console.log("2");  <span class="c">// still runs (sync)</span>
+  rej("3"); });      <span class="c">// ignored: already settled</span>
 console.log("1");
-p.then(m =&gt; console.log(m), e =&gt; console.log(e));
-console.log("8");          // 2 1 8 4  ("3" never)</pre>
-<pre>findPatientP(7)               // chain, no nesting
+p.then(m =&gt; console.log(m),    <span class="c">// fulfilled → "4"</span>
+       e =&gt; console.log(e));   <span class="c">// rejected (not here)</span>
+console.log("8");  <span class="c">// handlers wait until sync code ends</span>
+<span class="c">// prints 2 1 8 4  ("3" never)</span></pre>
+<pre>findPatientP(7)               <span class="c">// returns a promise</span>
   .then(p =&gt; { console.log(p.name);
-               return findVisitsP(p); })
+       return findVisitsP(p); }) <span class="c">// its result → next then</span>
   .then(v =&gt; console.log(v.length + " visits"))
-  .catch(e =&gt; console.log(e.message))
-  .finally(() =&gt; console.log("done"));
-async function show(id) {     // same, async/await
-  try { const p = await findPatientP(id);
+  .catch(e =&gt; console.log(e.message)) <span class="c">// any reject above</span>
+  .finally(() =&gt; console.log("done")); <span class="c">// always runs</span>
+async function show(id) {     <span class="c">// same, async/await</span>
+  try { const p = await findPatientP(id); <span class="c">// wait here</span>
         console.log(p.name);
-  } catch (e) { console.log(e.message); }
+  } catch (e) { console.log(e.message); } <span class="c">// = .catch</span>
 }
-show(7); console.log("after"); // "after" first</pre>
+show(7); console.log("after"); <span class="c">// "after" first: await</span>
+                               <span class="c">// pauses only show()</span></pre>
+<pre>async function f() {
+  console.log("B");  <span class="c">// sync until the first await</span>
+  await null;        <span class="c">// rest of f → microtask queue</span>
+  console.log("D"); }
+console.log("A"); f(); console.log("C");
+<span class="c">// prints A B C D</span></pre>
 
-<h2>MySQL from Node (L5, Lab 5, L7 s1–5)</h2>
-<pre>const mysql = require("mysql");
-const db = mysql.createConnection({        // 1
+<h2 class="node">MySQL from Node (L5, Lab 5, L7 s1–5)</h2>
+<pre>const mysql = require("mysql");     <span class="c">// npm i mysql</span>
+const db = mysql.createConnection({ <span class="c">// 1 settings</span>
   host: "localhost", user: "root",
   password: "", database: "webdev" });
-db.connect(err =&gt; {                        // 2
+db.connect(err =&gt; {                 <span class="c">// 2 open it</span>
   if (err) throw err;
-  db.query("CREATE TABLE IF NOT EXISTS patient" +
+  db.query("CREATE TABLE IF NOT EXISTS patient" + <span class="c">// 3</span>
     " (patientid INT AUTO_INCREMENT PRIMARY KEY," +
-    " name VARCHAR(100))", (err) =&gt; {      // 3
+    " name VARCHAR(100))", (err) =&gt; {
     if (err) throw err;
+    <span class="c">// nested: runs only after CREATE finished</span>
+    <span class="c">// ? = placeholder, value from the array (safe)</span>
     db.query("INSERT INTO patient (name) VALUES (?)",
-      ["Sara"], (err, result) =&gt; {
+      ["Sara"], (err, result) =&gt; { <span class="c">// result.insertId</span>
         if (err) throw err; });
   });
 });</pre>
 <p class="sm">CRUD ↔ HTTP: Create INSERT POST · Read SELECT GET · Update UPDATE PUT/PATCH · Delete DELETE DELETE. DB code only on the server (credentials). <b>Least privilege</b>: read endpoint uses a SELECT-only DB user. Writing SQL / DB design (L7 s6+) not examined.</p>
 
-<h2>SQL with promises, package.json, hashing (L11)</h2>
-<pre>db.promise = (sql) =&gt; {
+<h2 class="node">SQL with promises, package.json, hashing (L11)</h2>
+<pre>db.promise = (sql) =&gt; {   <span class="c">// callback → promise</span>
   return new Promise((resolve, reject) =&gt; {
-    db.query(sql, (err, result) =&gt; {   // executor
-      if (err) { reject(new Error()); }
-      else { resolve(result); }
+    db.query(sql, (err, result) =&gt; {
+      if (err) { reject(new Error()); } <span class="c">// → .catch</span>
+      else { resolve(result); }   <span class="c">// → .then(result)</span>
     });
   });
 };
-// PUT /patients/{id}: check it exists, then update
+<span class="c">// exam: add values → db.query(sql, values, cb)</span>
+<span class="c">// PUT /patients/{id}: check it exists, then update</span>
 db.promise("SELECT * FROM patient WHERE patientid="
-           + id)
-  .then((result) =&gt; {
-    if (result.length &gt; 0) return db.promise(upd);
-    else throw '404 Not Found!'; })
+           + id)            <span class="c">// 1st query (slide style)</span>
+  .then((result) =&gt; {       <span class="c">// result = array of rows</span>
+    if (result.length &gt; 0) return db.promise(upd); <span class="c">// 2nd</span>
+    else throw '404 Not Found!'; })  <span class="c">// jumps to .catch</span>
   .then((result) =&gt; console.log(result.message))
   .catch((err) =&gt; console.log(err));</pre>
 <ul>
@@ -207,7 +230,7 @@ db.promise("SELECT * FROM patient WHERE patientid="
   <li><code>const hashed = await bcrypt.hash("123", 10);</code> async → returns a promise, await it. <b>10 = salt rounds</b> (cost: 2^10 iterations; salt makes equal passwords hash differently). Login: <code>await bcrypt.compare(plain, hashed)</code>.</li>
 </ul>
 
-<h2>HTTP verbs, status codes (L8)</h2>
+<h2 class="node">HTTP verbs, status codes (L8)</h2>
 <p><b>GET</b> retrieve only · <b>HEAD</b> = GET without body · <b>POST</b> submit, creates a new instance · <b>PUT</b> replaces the whole resource · <b>PATCH</b> partial change (one property) · <b>DELETE</b>. POST when: large data (no size limit), creating a resource (patient, order, payment).</p>
 <table>
   <tr><th>Code</th><th>Meaning</th></tr>
@@ -228,55 +251,110 @@ db.promise("SELECT * FROM patient WHERE patientid="
   <tr><td>DELETE</td><td>/API/v1/patients/1</td><td>delete (only id needed)</td></tr>
 </table>
 
-<h2>Express (L8)</h2>
+<h2 class="node">Express (L8)</h2>
 <pre>const express = require("express");
-// npm init --yes; npm i express mysql
-const PORT = process.env.PORT || 8888; // env var
+<span class="c">// npm init --yes; npm i express mysql</span>
+const PORT = process.env.PORT || 8888; <span class="c">// env or 8888</span>
 const app = express();
-app.use(function (req, res, next) {  // middleware:
+app.use(function (req, res, next) { <span class="c">// before every route</span>
   res.header('Access-Control-Allow-Origin', '*');
   res.header('Access-Control-Allow-Methods',
     'GET, PUT, POST, DELETE, OPTIONS');
   res.header('Access-Control-Allow-Headers',
     'Content-Type, Authorization, Content-Length,' +
     ' X-Requested-With');
-  next();             // headers before the routes
+  next();               <span class="c">// go on to the matching route</span>
 });
 app.get("/API/v1/patients/:id", (req, res) =&gt; {
-  connection.query(
+  connection.query(     <span class="c">// :id arrives as req.params.id</span>
     "SELECT * FROM patient WHERE patientid = ?",
     [req.params.id], (err, result) =&gt; {
       if (err) return res.status(500).send("error");
-      res.send(JSON.stringify(result));
+      res.send(JSON.stringify(result)); <span class="c">// rows as JSON</span>
     });
 });
 app.put("/API/v1/patients/:id", (req, res) =&gt; {
-  let body = "";
+  let body = "";               <span class="c">// body arrives in chunks</span>
   req.on('data', chunk =&gt; {
     if (chunk != null) body += chunk; });
-  req.on('end', () =&gt; {
-    /* JSON.parse(body); UPDATE …; res.status(200) */
+  req.on('end', () =&gt; {        <span class="c">// all in: reply here</span>
+    const p = JSON.parse(body);  <span class="c">// string → object</span>
+    <span class="c">/* UPDATE … WHERE patientid = ?; res.status(200) */</span>
   });
 });
 app.listen(PORT, (err) =&gt; { if (err) throw err; });</pre>
 <p class="sm"><code>req.on('data')</code> fires per chunk (data may come in several); <code>req.on('end')</code> once all has arrived: reply there. Put string literals (<code>GET</code>, <code>endPointRoot = "/API/v1/"</code>) in constants at the top.</p>
+<h3 class="code">Coding example: full CRUD with async/await</h3>
+<pre class="code"><span class="c">// Full CRUD, async/await. db.promise(sql, values):</span>
+db.promise = (sql, values) =&gt; new Promise((ok, fail) =&gt;
+  db.query(sql, values, (e, r) =&gt; e ? fail(e) : ok(r)));
+app.use(express.json());   <span class="c">// JSON body → req.body</span>
+app.get('/api/v1/patients', async (req, res) =&gt; {
+  try { res.json(await db.promise(
+          'SELECT patientid, name FROM patient'));
+  } catch (e) { res.sendStatus(500); }
+});
+app.post('/api/v1/patients', async (req, res) =&gt; {
+  if (!req.body.name)                 <span class="c">// validate input</span>
+    return res.status(400).json({ error: 'name needed' });
+  const r = await db.promise(
+    'INSERT INTO patient (name) VALUES (?)',
+    [req.body.name]);
+  res.status(201).json({ id: r.insertId }); <span class="c">// Created</span>
+});
+app.put('/api/v1/patients/:id', async (req, res) =&gt; {
+  const r = await db.promise(
+    'UPDATE patient SET name = ? WHERE patientid = ?',
+    [req.body.name, req.params.id]);
+  if (r.affectedRows === 0) return res.sendStatus(404);
+  res.json({ updated: r.affectedRows });   <span class="c">// 200</span>
+});
+app.delete('/api/v1/patients/:id', async (req, res) =&gt; {
+  const r = await db.promise(
+    'DELETE FROM patient WHERE patientid = ?',
+    [req.params.id]);
+  if (r.affectedRows === 0) return res.sendStatus(404);
+  res.sendStatus(204);                 <span class="c">// done, no body</span>
+});</pre>
+<h3 class="code">Coding example: a client for that API</h3>
+<pre class="code"><span class="c">// GET all, then POST one, from the browser</span>
+const API = 'https://api.example/api/v1/patients';
+async function demo() {
+  const r = await fetch(API);         <span class="c">// GET: no body</span>
+  if (!r.ok) return console.log('error', r.status);
+  const list = await r.json();        <span class="c">// body → object</span>
+  console.log(list.length + ' patients');
+  const c = await fetch(API, { method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name: 'Sara' }) }); <span class="c">// → 201</span>
+  console.log(c.status, (await c.json()).id);
+}
+<span class="c">// same GET with XHR, parsing the JSON reply</span>
+const x = new XMLHttpRequest();
+x.onreadystatechange = function () {
+  if (this.readyState == 4 &amp;&amp; this.status == 200) {
+    const list = JSON.parse(this.responseText);
+    document.getElementById("out").innerHTML =
+      list.map(p =&gt; p.name).join(", ");  <span class="c">// show names</span>
+  } };
+x.open("GET", API, true); x.send();</pre>
+
 
 </div>
 </section>
 
 <!-- ======================= SIDE 2 ======================= -->
 <section class="side">
-<div class="side2head"><b>Side 2: securing API services (L9–L12) and the term project</b> · authentication · HttpOnly cookies · keys · JWT · CSRF · API keys · SSL · OAuth · URI design, versioning · the 8 vulnerabilities · auth code · your term project (SQL promises, bcrypt: side 1)</div>
 <div class="cols">
 
-<h2>Why secure; authentication types (L9)</h2>
+<h2 class="auth">Why secure; authentication types (L9)</h2>
 <ul>
   <li>Reads (data provisioning) leak data; worse, POST/PUT/DELETE modify the DB. Threats: SQL injection, script injection, DoS, <b>man-in-the-middle</b> → use <b>TLS</b>: HTTPS encrypts the data in transit.</li>
   <li><b>Hash, don't encrypt passwords</b>: a hash maps any size to a fixed-size unpredictable value, <b>one-way</b>: even we cannot de-hash it; encryption can be decrypted by whoever owns the key.</li>
   <li><b>Basic</b>: credentials (username, password) encoded in a header of <b>every</b> request. <b>Token-based</b>: server generates a token (user info + expiry) at login; client sends it on later requests. <b>OAuth</b>: grant one site limited access to your data on another without sharing your password ("sign in with Google"). <b>MFA</b>: something you know (password), have (phone, token), are (biometrics).</li>
 </ul>
 
-<h2>HttpOnly cookies (L9, L10)</h2>
+<h2 class="auth">HttpOnly cookies (L9, L10)</h2>
 <ul>
   <li>Server generates the token for that client (origin + user), returns it in <code>Set-Cookie</code>; the browser <b>stores it and sends it automatically</b> on later requests to that domain. <b>Not accessible or visible to JavaScript</b> (<code>document.cookie</code> can't read it) → an XSS script can't steal it. You still see it in DevTools (normal). HttpOnly is browser-specific.</li>
   <li>Server reads <code>req.headers.cookie</code>; valid → proceed; else <b>401</b>.</li>
@@ -291,22 +369,22 @@ app.listen(PORT, (err) =&gt; { if (err) throw err; });</pre>
   <tr><td><b>Path=/</b></td><td>cookie valid for every path of the site</td></tr>
   <tr><td>logout: <code>token=; Max-Age=0</code></td><td>deletes it; Path, SameSite, Secure, HttpOnly must match the original</td></tr>
 </table>
-<pre>// login POST: body chunks → JSON.parse → check
-res.writeHead(200, { 'Set-Cookie':
+<pre><span class="c">// login POST: collect body chunks, JSON.parse, check</span>
+res.writeHead(200, { 'Set-Cookie':  <span class="c">// browser stores it</span>
   'token=R99R; HttpOnly; Path=/; SameSite=None; Secure',
   'Content-Type': 'application/json' });
-// protected GET
-const cookie = req.headers.cookie;
+<span class="c">// protected GET: browser resends the cookie by itself</span>
+const cookie = req.headers.cookie;   <span class="c">// "token=R99R"</span>
 if (cookie &amp;&amp; cookie.includes('token=R99R'))
-  res.writeHead(200);
-else res.writeHead(401);
-// CORS with credentials: exact origin, never "*"
+  res.writeHead(200);                <span class="c">// known token</span>
+else res.writeHead(401);             <span class="c">// none or wrong</span>
+<span class="c">// CORS with credentials: exact origin, never "*"</span>
 res.setHeader('Access-Control-Allow-Origin',
               'https://client.example');
 res.setHeader('Access-Control-Allow-Credentials',
-              'true');
-if (req.method === 'OPTIONS') {
-  res.writeHead(204); res.end(); return; }</pre>
+              'true');     <span class="c">// else browser hides reply</span>
+if (req.method === 'OPTIONS') {  <span class="c">// preflight: headers</span>
+  res.writeHead(204); res.end(); return; } <span class="c">// no body</span></pre>
 
 <h3>withCredentials (client)</h3>
 <ul>
@@ -317,7 +395,7 @@ if (req.method === 'OPTIONS') {
   <li>After a page refresh you stay logged in: the cookie is stored and resent automatically. Call <code>checkStatus()</code> on load, after login/logout, when a session may have expired.</li>
 </ul>
 
-<h2>Symmetric vs asymmetric keys (L9, L10)</h2>
+<h2 class="auth">Symmetric vs asymmetric keys (L9, L10)</h2>
 <ul>
   <li><b>Symmetric</b>: one (secret) key locks and opens; problem: exchanging the key over an unsecured network. → <b>asymmetric</b> (RSA, Diffie-Hellman): <b>public key</b> given to anyone, <b>private key</b> only the owner.</li>
   <li>Locked with Tom's <b>public</b> key → only Tom's <b>private</b> key opens it (confidential). Signed with Tom's <b>private</b> key → opens with Tom's public key → proves it came from Tom.</li>
@@ -325,7 +403,7 @@ if (req.method === 'OPTIONS') {
   <li><b>Secret key</b> = symmetric, used for sessions, API auth (OAuth client secret), signing JWTs. Secret and private keys must stay confidential.</li>
 </ul>
 
-<h2>JWT (L10)</h2>
+<h2 class="auth">JWT (L10)</h2>
 <ul>
   <li><b>JSON Web Token</b>: compact, self-contained way to transmit info as a JSON object; <b>signed with the server's secret key</b> so the server can verify it and trust it. Signed = integrity of claims; encrypted = hides claims.</li>
   <li>Three parts, base64url, dot-separated: <b>header</b> (alg, e.g. HS256) . <b>payload</b> (claims: user id, <code>exp</code>) . <b>signature</b>. Payload is readable, not secret: no passwords in it.</li>
@@ -333,20 +411,39 @@ if (req.method === 'OPTIONS') {
   <li>Flow: login → server checks credentials → <code>jwt.sign(payload, secret, {expiresIn})</code> → returned <b>in an HttpOnly cookie</b> → browser sends it → <code>jwt.verify</code>.</li>
   <li><b>Store</b> in an HttpOnly cookie, <b>not localStorage</b> (readable by JS → XSS). <b>Secret</b> in an <b>environment variable</b> (<code>process.env.JWT_SECRET</code>), long and random, never in code or repo. Short-lived tokens.</li>
 </ul>
-<pre>jwt.sign({ foo: 'bar' }, 'shhhhh!');
-//   2 issues: weak secret, no expiry
-const TOKEN_SECRET = require('crypto')
-  .randomBytes(64).toString('hex');
+<pre>jwt.sign({ foo: 'bar' }, 'shhhhh!');  <span class="c">// BAD:</span>
+<span class="c">//   2 issues: weak secret, no expiry</span>
+const TOKEN_SECRET = require('crypto') <span class="c">// 64 random</span>
+  .randomBytes(64).toString('hex');   <span class="c">// bytes, hex</span>
+<span class="c">// payload (readable!) + secret → header.payload.sig</span>
 const token = jwt.sign(user, TOKEN_SECRET,
-  { algorithm: "HS256", expiresIn: '120s' });
-res.cookie('token', token, { httpOnly: true,
-  secure: true, maxAge: 3600000 });   // ms</pre>
+  { algorithm: "HS256", expiresIn: '120s' }); <span class="c">// exp</span>
+res.cookie('token', token, { httpOnly: true, <span class="c">// no JS</span>
+  secure: true, maxAge: 3600000 }); <span class="c">// HTTPS; ms = 1 h</span>
+<span class="c">// later: jwt.verify(token, TOKEN_SECRET) → payload;</span>
+<span class="c">//   throws if tampered or expired</span></pre>
 <p class="sm"><b>Token best practices (8)</b>: 1 secure random generation · 2 unique per user/session · 3 HTTPS only · 4 HttpOnly (XSS) · 5 SameSite (CSRF) · 6 Secure · 7 short expiry, refresh · 8 stored server-side only hashed. Also: hash passwords, secrets in env vars, proper error handling and validation.</p>
 
-<h2>CSRF (L10)</h2>
+<h2 class="auth">CSRF (L10)</h2>
 <p><b>Cross-site request forgery</b>: a malicious site makes the victim's browser send a request to your API; the browser attaches the victim's cookie automatically, so the forged request is authenticated. CORS blocks reading the reply, not sending a simple POST. Defences: <b>SameSite</b> Strict/Lax, check the <b>Origin</b> header against an allow-list, CSRF token, exact Allow-Origin with credentials. A <code>SameSite=None</code> cookie is exposed.</p>
+<pre class="code"><span class="c">// CORS + CSRF in one middleware (term project style)</span>
+const ALLOWED = ['https://client.example'];
+app.use((req, res, next) =&gt; {
+  const o = req.headers.origin;  <span class="c">// browser sets it</span>
+  if (o &amp;&amp; !ALLOWED.includes(o))
+    return res.sendStatus(403);  <span class="c">// other site: refuse</span>
+  if (o) {                       <span class="c">// exact origin, not *</span>
+    res.header('Access-Control-Allow-Origin', o);
+    res.header('Access-Control-Allow-Credentials', 'true');
+    res.header('Access-Control-Allow-Headers',
+      'Content-Type');
+    res.header('Access-Control-Allow-Methods',
+      'GET, POST, PATCH, DELETE'); }
+  if (req.method === 'OPTIONS') return res.sendStatus(204);
+  next();                        <span class="c">// preflight answered above</span>
+});</pre>
 
-<h2>API keys and usage stats (L10)</h2>
+<h2 class="auth">API keys and usage stats (L10)</h2>
 <ul>
   <li>Tables: <code>user</code>(userid PK, name, email, password) 1:M <code>apikey</code>(apikeyid PK, apikey1, userid FK, stat, description) and <code>resource</code>(resourceid PK, uri, userid FK, stat DEFAULT 0, description): e.g. John has key MyAppKey and <code>/patients</code> used 14×, <code>/patients/{id}</code> 3×.</li>
   <li>Update a stat = <b>read the row, then UPDATE</b>: two successive SQL statements → two promises chained.</li>
@@ -354,7 +451,7 @@ res.cookie('token', token, { httpOnly: true,
   <li>Project rule: no third-party auth APIs (implement authentication yourself).</li>
 </ul>
 
-<h2>SSL, OAuth, bearer token (L11)</h2>
+<h2 class="auth">SSL, OAuth, bearer token (L11)</h2>
 <ul>
   <li><b>SSL/TLS</b> gives HTTPS its encryption; the browser–server <b>handshake</b> sets up an encrypted connection automatically (no code). Server sends its <b>SSL certificate</b> containing its <b>public key</b> (authentication).</li>
   <li><b>OAuth</b> = standard for <b>access delegation</b>: users grant an app access to their data on another site (Google) without giving it their password. <b>Onboarding</b>: 1 app owner logs in to Google console, 2 lists the user data needed, 3 Google issues a <b>client ID</b> and <b>secret key</b>, 4 app shows the Google login button.</li>
@@ -362,14 +459,14 @@ res.cookie('token', token, { httpOnly: true,
   <li><b>Swagger</b> (OpenAPI): interface description language for documenting RESTful APIs in JSON (endpoints, params, responses) so consumers know how to use it. Setup not examined.</li>
 </ul>
 
-<h2>URI design, versioning (L11)</h2>
+<h2 class="auth">URI design, versioning (L11)</h2>
 <p><code>http://example.com/api/orders/1?name=value</code>: <b>domain</b> (server) · <b>URI</b> (maps to a method on the server) · <b>query string</b>. URI design = long-term commitment to consumers. Plural nouns: <code>GET /orders</code> list · <code>POST /orders</code> place · <code>GET /orders/1</code> details · <code>PUT /orders/1</code> update · <code>DELETE /orders/1</code> cancel; <code>/patients/name/{name}</code>, <code>/visits/{date1}/{date2}</code>.</p>
 <ul>
   <li><b>Version in the URI</b> <code>/v1/catalog</code>; keep old versions for backward compatibility; unversioned <code>/catalog</code> → <b>3xx redirect</b> to latest (start versioning before first release). Also <code>apiv1.example.com</code>.</li>
   <li><b>New version only on a breaking change</b>: response format changes, a type changes (int → float), part of the API removed.</li>
 </ul>
 
-<h2>The 8 API vulnerabilities (L12, Quiz 13)</h2>
+<h2 class="vuln">The 8 API vulnerabilities (L12, Quiz 13)</h2>
 <p class="vh"><b>1 Broken user authentication</b>: weak/guessable passwords (brute force); no session timeout or non-HttpOnly cookie → session hijacked (Wireshark); tokens not invalidated at logout. <i>Fix</i>: MFA; session timeout; standard token handling and password storage (don't invent your own); rate-limit and lock out login and forgot-password endpoints: <code>if (loginAttempts[ip] &gt;= 3) return res.status(429)…</code></p>
 <p class="vh"><b>2 Excessive data exposure</b>: profile page needs name and email but the API returns the full record incl. SIN; error message shows the DB schema; all grades returned, "filtered on the client". <i>Fix</i>: filter on the <b>server</b>, return the minimum; encrypt sensitive data; no generic <code>to_json()</code>/<code>to_string()</code>: cherry-pick properties.</p>
 <p class="vh"><b>3 Lack of resources (no rate limiting)</b>: no limit on size or number of requests per client → memory/CPU exhausted; DoS; huge payload; bypass with many IPs/accounts. <i>Fix</i>: rate limiting per IP, user or app (Express Rate Limit); throttling; request validation (size limit → 413).</p>
@@ -378,57 +475,123 @@ res.cookie('token', token, { httpOnly: true,
 <p class="vh"><b>6 Mass assignment</b>: one payload sets many properties: <code>User.update(req.body, …)</code> with <code>{"firstName":"John","isAdmin":true}</code>. <i>Fix</i>: avoid multi-property payloads; validate and <b>whitelist</b> allowed fields.</p>
 <p class="vh"><b>7 Security misconfiguration</b>: insecure settings: token in plain text, hard-coded <code>jwt.verify(token, 'secretkey')</code>; default DBMS password; detailed error stack returned. <i>Fix</i>: disable unneeded services/features; hash or encrypt tokens and API keys; generic errors.</p>
 <p class="vh"><b>8 Injection</b> (SQL, NoSQL, command): untrusted data sent to an interpreter as part of a command or query. <i>Fix</i>: <b>parameterized queries</b>, <code>?</code> placeholders, values passed separately.</p>
-<pre>// vulnerable: user input concatenated into SQL
+<pre><span class="c">// vulnerable: user input concatenated into SQL</span>
 let q = `SELECT * FROM patient
          WHERE name = '${req.query.name}'`;
-// input: Sara brown' union select * from patient --
-//  ' closes the string, UNION adds a query,
-//  -- comments out the program's closing quote
-//  → returns the ENTIRE table
-// fixed: placeholder, mysql escapes the value
+<span class="c">// input: Sara brown' union select * from patient --</span>
+<span class="c">//  ' closes the string, UNION adds a query,</span>
+<span class="c">//  -- comments out the program's closing quote</span>
+<span class="c">//  → returns the ENTIRE table</span>
+<span class="c">// fixed: ? placeholder, value sent separately and</span>
+<span class="c">// escaped by mysql: the input is only ever a name</span>
 let q = `SELECT * FROM patient WHERE name = ?`;
 connection.query(q, [req.query.name],
   (err, result) =&gt; { … });</pre>
 <p class="sm">Should <code>connection.query</code> be called through promises? <b>Yes</b>.</p>
 
-<h2>Term project: your build (map to lectures)</h2>
-<p class="sm">Website on Cloudflare Pages · API = one Cloudflare Worker (<code>worker.js</code>) · DB = D1 (SQLite): <code>users</code>, <code>tickets</code>, <code>api_usage</code> (1:M each) · AI = Jev API (server-side key in a Worker secret); bonus ModernBERT on a home PC via Cloudflare Tunnel.</p>
+<h2 class="tp">Term project: your build</h2>
+<p class="sm">Pages site · one Worker API · D1 (users, tickets, api_usage) · Jev AI (key in a Worker secret) · bonus ModernBERT.</p>
 <table>
-  <tr><th>Requirement / threat</th><th>What you did</th></tr>
-  <tr><td>Two origins</td><td>exact <code>CLIENT_ORIGIN</code> in Allow-Origin (never <code>*</code>), <code>Allow-Credentials: true</code>, OPTIONS → 204; client <code>credentials: 'include'</code></td></tr>
-  <tr><td>Passwords (L9, L11)</td><td>own auth; <b>PBKDF2-SHA256, 100,000 iterations, 16-byte salt</b> (Web Crypto; ~15 ms CPU vs ~105 ms bcrypt on a Worker); stored <code>pbkdf2$iter$salt$hash</code></td></tr>
-  <tr><td>Staying logged in (L10)</td><td><b>HS256 JWT</b> (sub + exp, 2 h) in <code>session=…; HttpOnly; Secure; SameSite=None; Path=/api/v1; Max-Age=7200</code>; role read from D1 each request; logout Max-Age=0</td></tr>
-  <tr><td>CSRF (L10)</td><td>SameSite=None gives none, so a disallowed <code>Origin</code> → <b>403 before the route</b></td></tr>
-  <tr><td>Injection (L12 #8)</td><td>every value through <code>?</code> + D1 <code>bind()</code></td></tr>
-  <tr><td>Authorization (#4, #5)</td><td>ticket looked up by id <i>and</i> owner, else <b>404</b>; <code>requireAdmin</code> → 403 (hiding the link is not protection)</td></tr>
-  <tr><td>Mass assignment (#6)</td><td>role never read from the body; only allowed fields; AI writes only <code>suggested_*</code></td></tr>
-  <tr><td>Rate limit vs usage (#3)</td><td>POST/PATCH/DELETE ~60/min per IP → 429. Separately: insert <code>api_usage</code> row, then count (2 queries); past <b>20</b> free calls a warning from call 21, still served</td></tr>
-  <tr><td>Errors, exposure (#2, #7)</td><td>generic 500, details in Worker log; no hash or token returned; Jev 401 → <b>502</b> (not the user's 401); 413 over 64 KB, 415 not JSON</td></tr>
-  <tr><td>AI output</td><td>untrusted: department checked against the 5 allowed before saving</td></tr>
+  <tr><th>Topic</th><th>What you did</th></tr>
+  <tr><td>Passwords</td><td><b>PBKDF2-SHA256, 100,000 iter, 16-byte salt</b> (built in; bcrypt too slow on a Worker)</td></tr>
+  <tr><td>Session</td><td><b>HS256 JWT</b> (sub, exp 2 h) in <code>session</code>: HttpOnly; Secure; SameSite=None; Path=/api/v1; Max-Age=7200. Role read from D1 each request</td></tr>
+  <tr><td>CORS, CSRF</td><td>exact origin + Allow-Credentials; OPTIONS → 204; bad <code>Origin</code> → <b>403</b> before the route</td></tr>
+  <tr><td>Authorization</td><td>ticket by id <i>and</i> owner, else <b>404</b>; <code>requireAdmin</code> → 403</td></tr>
+  <tr><td>Input</td><td><code>?</code> + <code>bind()</code>; role never from body; AI answer checked against the 5 departments, writes only <code>suggested_*</code></td></tr>
+  <tr><td>Limits</td><td>~60 writes/min per IP → 429; separately <b>20</b> free calls counted in <code>api_usage</code> (warning from call 21, still served)</td></tr>
+  <tr><td>Errors</td><td>generic 500; Jev 401 → <b>502</b>; 413 over 64 KB; 415 not JSON</td></tr>
 </table>
-<h3>Auth code (coding questions)</h3>
-<pre>// client: cross-origin with the cookie
-fetch(API + '/login', { method: 'POST',
-  credentials: 'include', headers:
-  { 'Content-Type': 'application/json' },
-  body: JSON.stringify({ email, pw }) });
-// register: role fixed, dup email → 409
-const hash = await bcrypt.hash(pw, 10);
-db.promise('INSERT INTO user (email,hash,role)'
-  + ' VALUES (?,?,?)', [email, hash, 'user']);
-// login: no row or !(await bcrypt.compare(
-//   pw, hash)) → 401; else jwt.sign + cookie
-function requireUser(req, res, next) {
-  try { req.user = jwt.verify(req.cookies
-    .token, process.env.TOKEN_SECRET); next();
-  } catch (e) { res.status(401).end(); } }
-function requireAdmin(req, res, next) {
+<h2 class="code">Coding examples: auth and the fixes (L9–L12)</h2>
+<h3 class="code">Client: log in, then call a protected route</h3>
+<pre class="code">async function loginThenMe(email, password) {
+  const r = await fetch(API + '/login', { method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'include',   <span class="c">// keep the Set-Cookie</span>
+    body: JSON.stringify({ email, password }) });
+  if (!r.ok) return console.log('failed', r.status);
+  const me = await fetch(API + '/me',
+    { credentials: 'include' }); <span class="c">// else no cookie: 401</span>
+  console.log(await me.json());
+}</pre>
+<h3 class="code">Register: bcrypt, fixed role, 409 (L11, L12 #6)</h3>
+<pre class="code">app.use(express.json());  <span class="c">// JSON body → req.body</span>
+app.use(cookieParser());  <span class="c">// Cookie header → req.cookies</span>
+app.post('/register', async (req, res) =&gt; {
+  const { email, password } = req.body; <span class="c">// never role</span>
+  if (!email || !password) return res.sendStatus(400);
+  try {
+    const hash = await bcrypt.hash(password, 10);
+    await db.promise('INSERT INTO user (email, hash,'
+      + ' role) VALUES (?, ?, ?)', [email, hash, 'user']);
+    res.status(201).json({ email });  <span class="c">// no hash back</span>
+  } catch (err) {
+    if (err.code === 'ER_DUP_ENTRY')  <span class="c">// email taken</span>
+      return res.sendStatus(409);
+    res.sendStatus(500);
+  }
+});</pre>
+<h3 class="code">Login, logout: JWT in an HttpOnly cookie (L10)</h3>
+<pre class="code">app.post('/login', limitLogin, async (req, res) =&gt; {
+  const { email, password } = req.body;
+  const rows = await db.promise(
+    'SELECT id, hash FROM user WHERE email = ?', [email]);
+  if (rows.length === 0 ||        <span class="c">// same 401 for both:</span>
+      !(await bcrypt.compare(password, rows[0].hash)))
+    return res.sendStatus(401); <span class="c">// hides which emails exist</span>
+  const token = jwt.sign({ id: rows[0].id },
+    process.env.TOKEN_SECRET, { expiresIn: '1h' });
+  res.cookie('token', token, { httpOnly: true,
+    secure: true, sameSite: 'none', maxAge: 3600000 });
+  res.json({ message: 'Logged in' }); <span class="c">// token not in body</span>
+});
+app.post('/logout', (req, res) =&gt; {
+  res.clearCookie('token', { httpOnly: true,  <span class="c">// same</span>
+    secure: true, sameSite: 'none' });  <span class="c">// attributes</span>
+  res.sendStatus(204);
+});</pre>
+<h3 class="code">Middleware: who is it, are they allowed (L12 #4)</h3>
+<pre class="code">async function requireUser(req, res, next) {
+  const token = req.cookies.token;
+  if (!token) return res.sendStatus(401); <span class="c">// not logged in</span>
+  try {
+    const { id } = jwt.verify(token,
+      process.env.TOKEN_SECRET);  <span class="c">// throws if bad/expired</span>
+    const rows = await db.promise(  <span class="c">// role fresh from DB</span>
+      'SELECT id, role FROM user WHERE id = ?', [id]);
+    if (rows.length === 0) return res.sendStatus(401);
+    req.user = rows[0]; next();   <span class="c">// route sees req.user</span>
+  } catch (e) { res.sendStatus(401); }
+}
+function requireAdmin(req, res, next) { <span class="c">// after user</span>
   if (req.user.role !== 'admin')
-    return res.status(403).end();
-  next(); }
+    return res.sendStatus(403);    <span class="c">// logged in, not allowed</span>
+  next();
+}
 app.delete('/api/v1/courses/:id',
-  requireUser, requireAdmin, handler);</pre>
-
+  requireUser, requireAdmin,      <span class="c">// run in order</span>
+  async (req, res) =&gt; { <span class="c">/* DELETE … WHERE id = ? */</span> });</pre>
+<h3 class="code">Fixes for #5, #2, #6, #1/#3 (L12)</h3>
+<pre class="code"><span class="c">// #5 object level + #2 exposure: owner's row, named cols</span>
+app.get('/api/v1/tickets/:id', requireUser,
+  async (req, res) =&gt; {
+    const rows = await db.promise('SELECT id, subject,'
+      + ' status FROM ticket WHERE id = ?'
+      + ' AND user_id = ?',       <span class="c">// must be theirs</span>
+      [req.params.id, req.user.id]);
+    if (rows.length === 0) return res.sendStatus(404);
+    res.json(rows[0]);          <span class="c">// never SELECT * / SIN</span>
+  });
+<span class="c">// #6 mass assignment: copy only allowed fields</span>
+const changes = {};
+for (const f of ['firstName', 'lastName'])
+  if (req.body[f] !== undefined) changes[f] = req.body[f];
+<span class="c">// {"isAdmin": true} in the body is simply ignored</span>
+<span class="c">// #1/#3 brute force, rate limit: count per IP</span>
+const attempts = {};
+function limitLogin(req, res, next) {
+  attempts[req.ip] = (attempts[req.ip] || 0) + 1;
+  if (attempts[req.ip] &gt; 3) return res.sendStatus(429);
+  next(); }             <span class="c">// reset after a successful login</span></pre>
 </div>
 </section>
 
