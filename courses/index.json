@@ -319,6 +319,12 @@
           "title": "Week 9: .NET Aspire, Docker, MCP",
           "subtitle": "Aspire's 6 questions and part of AI's 7",
           "description": "Aspire's AppHost, Service Defaults, service discovery and dashboard, the starter and SoccerFIFA labs, Docker containers and compose, MCP, the 15 midterm practice questions, and a mock quiz with an AppHost coding question."
+        },
+        {
+          "id": "comp4976-w6",
+          "title": "Week 6: file-based apps, small language models",
+          "subtitle": "File-based apps' 5 questions and part of AI's 7",
+          "description": ".NET 10 file-based apps and their directives, a one-file Web API, small language models and C# clients for Ollama, the AI Toolkit and Docker Model Runner, and a mock quiz with a coding question."
         }
       ]
     }

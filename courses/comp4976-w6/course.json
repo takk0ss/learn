@@ -1,0 +1,28 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 6",
+  "subtitle": "File-based apps and small language models: file-based apps' 5 questions and part of AI's 7",
+  "description": "Week 6 of Medhat Elmasry's COMP 4976. File-based apps in .NET 10: one .cs file run with dotnet run, no .csproj, no Program.cs, no Main; what .NET infers; inline dependencies (the slide's #r nuget and the lab's #:package); scenarios and limitations. The lab: the shebang line, #:property, #:project, #:sdk, a one-file Web API with its .run.json and .appsettings.json, build, publish and dotnet project convert. Small language models: size, distillation, pruning, quantization, benefits, Llama, Qwen and Phi, and C# clients for Ollama, the AI Toolkit and Docker Model Runner with OllamaSharp, the OpenAI SDK and Semantic Kernel. A mock with a file-based coding question.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **file-based apps 5** of its 70 questions; SLMs count toward **AI's 7**. The file-based deck is 10 short slides: expect its bullets nearly word for word, plus directive syntax.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "file-based-apps", "note": "all 10 slides" },
+      { "lesson": "file-based-lab", "note": "the directive table" },
+      { "lesson": "small-language-models", "note": "slides 3-6 and the demo table" },
+      { "lesson": "mock-quiz-w6", "note": "8 questions and a coding question" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. File-based apps", "lessons": [
+      { "id": "file-based-apps", "title": "A .NET 10 file-based app is one .cs file run with dotnet run: no .csproj, no Program.cs, no Main", "file": "chapters/01-file-based-apps.md" },
+      { "id": "file-based-lab", "title": "The file-based lab: #!, #:package, #:property, #:project, #:sdk, a one-file Web API, convert", "file": "chapters/02-file-based-lab.md" }
+    ] },
+    { "title": "2. Small language models", "lessons": [
+      { "id": "small-language-models", "title": "SLMs are compact LLMs run locally: distillation, pruning, quantization, and C# clients", "file": "chapters/03-small-language-models.md" }
+    ] },
+    { "title": "3. Practice", "lessons": [
+      { "id": "mock-quiz-w6", "title": "Mock quiz, week 6: 8 questions and a file-based coding question", "file": "chapters/04-mock-quiz-w6.md" }
+    ] }
+  ]
+}
