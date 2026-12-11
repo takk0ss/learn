@@ -1,0 +1,28 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 12",
+  "subtitle": "TDD with xUnit and ASP.NET Core localization: TDD's 5 questions and Localization's 3",
+  "description": "Week 12 of Medhat Elmasry's COMP 4976. Unit testing and TDD: red, green, refactor; Robert C. Martin's three laws; one logical assert per test; arrange, act, assert; the xUnit Assert methods and attributes ([Fact], Skip, Timeout, [Theory] with [InlineData]); refactoring rules for names and functions. The FizzBuzz lab: a class library and an xUnit project, failing first and then passing, exception tests, and dotnet test in a GitHub workflow. Localization: globalization versus localization, .resx files per culture, IStringLocalizer<T> through DI, resource file naming, the query string, cookie and Accept-Language culture providers, and the RazorInternational lab. A mock quiz with an xUnit coding question.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **TDD 5** and **Localization 3** of its 70 questions. Expect the red-green-refactor steps, the three laws, which assert passes, what each attribute does, the .resx naming patterns, and the three culture providers. An xUnit test class is a plausible coding question.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "tdd-xunit", "note": "the cycle, three laws, assert table, attributes" },
+      { "lesson": "fizzbuzz-lab", "note": "the dotnet commands and the failing-then-passing tests" },
+      { "lesson": "localization", "note": "definitions, missing key, file names, providers" },
+      { "lesson": "mock-quiz-w12", "note": "8 questions and a coding question" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. Test-driven development", "lessons": [
+      { "id": "tdd-xunit", "title": "TDD writes a failing test first, then just enough code to pass it: red, green, refactor", "file": "chapters/01-tdd-xunit.md" },
+      { "id": "fizzbuzz-lab", "title": "The TDD lab: FizzBuzz tested with xUnit, failing first and then passing", "file": "chapters/02-fizzbuzz-lab.md" }
+    ] },
+    { "title": "2. Localization", "lessons": [
+      { "id": "localization", "title": "Localization reads strings from a .resx per culture, chosen by query string, cookie or header", "file": "chapters/03-localization.md" }
+    ] },
+    { "title": "3. Practice", "lessons": [
+      { "id": "mock-quiz-w12", "title": "Mock quiz, week 12: 8 questions and an xUnit coding question", "file": "chapters/04-mock-quiz-w12.md" }
+    ] }
+  ]
+}

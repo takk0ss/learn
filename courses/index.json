@@ -331,6 +331,12 @@
           "title": "Week 11: ML.NET, GitHub Copilot SDK",
           "subtitle": "ML.NET's 5 questions and part of AI's 7",
           "description": "ML.NET concepts, the grade-prediction pipeline and AutoML labs, the GitHub Copilot SDK with its weather and Blazor agents, midterm Q61, and a mock quiz with an ML.NET coding question."
+        },
+        {
+          "id": "comp4976-w12",
+          "title": "Week 12: TDD with xUnit, localization",
+          "subtitle": "TDD's 5 questions and Localization's 3",
+          "description": "Red, green, refactor, the three laws, xUnit asserts and attributes, the FizzBuzz lab, .resx localization with IStringLocalizer and culture providers, the RazorInternational lab, and a mock quiz with an xUnit coding question."
         }
       ]
     }

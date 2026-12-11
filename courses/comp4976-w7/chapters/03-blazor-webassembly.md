@@ -50,7 +50,7 @@ A component is a `.razor` file in the `Pages` folder. The template's Counter pag
 
 Slide 8: Blazor is good at **single-page applications, especially if there is an API to talk to**.
 
-Slide 9: your .NET code runs inside WASM. When an exception occurs it *bubbles up to WASM → WASM converts it to a JS error → reported via mono.js → printed to the browser console → **the app continues to run***.
+Slide 9: your .NET code runs inside WASM. When an exception occurs it *bubbles up to WASM → WASM converts it to a JS error → reported via mono.js → printed to the browser console* → **the app continues to run**.
 
 Tooling (slide 7, dated): .NET Core SDK 2.1.500 or later, the Blazor templates, Visual Studio 2017. The lab uses current .NET with **VS Code or Visual Studio 2022**, and Blazor works on Windows, Mac and Linux.
 
