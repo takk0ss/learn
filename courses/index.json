@@ -313,6 +313,12 @@
           "title": "Week 10: gRPC, Interactive Server Blazor",
           "subtitle": "gRPC's 6 questions and part of Blazor's 9",
           "description": "gRPC concepts and .proto syntax, the server and console client lab, Interactive Server Blazor with render modes, scaffolding, QuickGrid and a gRPC client, and a mock quiz with two coding questions."
+        },
+        {
+          "id": "comp4976-w9",
+          "title": "Week 9: .NET Aspire, Docker, MCP",
+          "subtitle": "Aspire's 6 questions and part of AI's 7",
+          "description": "Aspire's AppHost, Service Defaults, service discovery and dashboard, the starter and SoccerFIFA labs, Docker containers and compose, MCP, the 15 midterm practice questions, and a mock quiz with an AppHost coding question."
         }
       ]
     }

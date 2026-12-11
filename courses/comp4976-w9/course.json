@@ -1,0 +1,29 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 9",
+  "subtitle": ".NET Aspire, Docker and MCP: Aspire's 6 questions and part of AI's 7",
+  "description": "Week 9 of Medhat Elmasry's COMP 4976. .NET Aspire: cloud-native orchestration, the App Host as conductor, Service Defaults, service discovery, observability (logs, metrics, traces), the dashboard and health checks; the starter template, AddProject, WithReference, WaitFor, WithEnvironment, aspire run, and the SoccerFIFA lab moving a solution onto Aspire with SQL Server (AddConnectionString, AddSqlServer().AddDatabase, AddSqlServerDbContext). Docker: containers versus VMs, docker run -p, exec, push, network ls, the WordPress demo and docker-compose. MCP: the Model Context Protocol and Lab 9's Azure Functions MCP server. The 15 midterm practice questions on Docker, MCP and Aspire word for word, and a mock with an AppHost coding question.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **Aspire 6** of its 70 questions; MCP counts toward **AI's 7**. Expect the App Host's jobs, AddServiceDefaults, service discovery, logs versus metrics versus traces, and AppHost code. An AppHost is a plausible coding question.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "aspire", "note": "AppHost, Service Defaults, service discovery, observability" },
+      { "lesson": "aspire-lab", "note": "AddProject, WithReference, WaitFor, AddSqlServer" },
+      { "lesson": "mcp-and-midterm-practice", "note": "15 instructor questions" },
+      { "lesson": "mock-quiz-w9", "note": "10 questions and an AppHost to write" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. .NET Aspire", "lessons": [
+      { "id": "aspire", "title": ".NET Aspire orchestrates a distributed app: AppHost, Service Defaults, service discovery, dashboard", "file": "chapters/01-aspire.md" },
+      { "id": "aspire-lab", "title": "The Aspire labs: the starter, AddProject and WithReference, SoccerFIFA with SQL Server", "file": "chapters/02-aspire-lab.md" }
+    ] },
+    { "title": "2. Docker and MCP", "lessons": [
+      { "id": "docker", "title": "A container packages an app with what it needs and shares the host's kernel: docker run, exec, push, compose", "file": "chapters/03-docker.md" },
+      { "id": "mcp-and-midterm-practice", "title": "MCP servers expose tools to AI models; the 15 midterm practice questions on Docker, MCP and Aspire", "file": "chapters/04-mcp-and-midterm-practice.md" }
+    ] },
+    { "title": "3. Practice", "lessons": [
+      { "id": "mock-quiz-w9", "title": "Mock quiz, week 9: 10 questions and an AppHost coding question", "file": "chapters/05-mock-quiz-w9.md" }
+    ] }
+  ]
+}
