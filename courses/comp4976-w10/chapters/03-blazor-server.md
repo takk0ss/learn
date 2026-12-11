@@ -100,12 +100,12 @@ builder.Services.AddGrpcClient<StudentRemote.StudentRemoteClient>(options => {
 ```razor
 @page "/students"
 @rendermode InteractiveServer
-@inject StudentRemote.StudentRemoteClient grpcClient
+@inject StudentRemote.StudentRemoteClient _grpcClient
 
 @code {
   List<StudentModel> students = new();
   protected override async Task OnInitializedAsync() {
-    var reply = await grpcClient.RetrieveAllStudentsAsync(new Empty());
+    var reply = await _grpcClient.RetrieveAllStudentsAsync(new Empty());
     students = reply.Items.ToList();
   }
 }

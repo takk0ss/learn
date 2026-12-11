@@ -119,7 +119,7 @@ public void OnGet() => ViewData["Message"] = _localizer["Message"];
 Response.Cookies.Append(
     CookieRequestCultureProvider.DefaultCookieName,
     CookieRequestCultureProvider.MakeCookieValue(new RequestCulture(culture)),
-    new CookieOptions { Expires = DateTimeOffset.UtcNow.AddMonths(1) });
+    new CookieOptions { Expires = DateTimeOffset.UtcNow.AddYears(1) });
 return LocalRedirect(returnUrl);
 ```
 
@@ -137,7 +137,7 @@ The Localization Lab assignment: translate all the text of the Sports app into o
   { "type": "match", "q": "Match each culture provider to its source.", "pairs": [["QueryStringRequestCultureProvider", "?culture=fr-FR in the URL"], ["CookieRequestCultureProvider", "a culture cookie"], ["AcceptLanguageHeaderRequestCultureProvider", "the Accept-Language header"]], "explain": "Slide 9." },
   { "q": "In the lab, what does `AddDataAnnotationsLocalization()` add?", "options": ["Translated validation and display messages", "Translated database rows", "Right-to-left CSS", "Currency conversion"], "answer": 0, "explain": "The Contact model's ErrorMessage strings become keys." },
   { "q": "Why does the lab use IHtmlLocalizer for the `Learn` string?", "options": ["Its value contains an HTML link that must not be encoded", "IStringLocalizer cannot read .resx", "It is faster", "It works without DI"], "answer": 0, "explain": "IStringLocalizer output is HTML-encoded in Razor." },
-  { "q": "How does the lab's language switcher remember the choice across pages?", "options": ["It writes the culture cookie in OnPost", "It adds ?culture to every link", "It changes the browser's Accept-Language", "It stores it in appsettings.json"], "answer": 0, "explain": "`CookieRequestCultureProvider.MakeCookieValue` with a one-month expiry." },
+  { "q": "How does the lab's language switcher remember the choice across pages?", "options": ["It writes the culture cookie in OnPost", "It adds ?culture to every link", "It changes the browser's Accept-Language", "It stores it in appsettings.json"], "answer": 0, "explain": "`CookieRequestCultureProvider.MakeCookieValue` with a one-year expiry." },
   { "q": "Supported cultures are en, de, fr and zh, with default en. What does `/?culture=gn` show?", "options": ["English", "An error page", "German", "Blank strings"], "answer": 0, "explain": "Unsupported, so the default culture is used." }
 ]
 ```
