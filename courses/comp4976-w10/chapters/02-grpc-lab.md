@@ -150,6 +150,6 @@ Run the server first, then the client.
   { "q": "Which line creates the client's connection?", "options": ["`GrpcChannel.ForAddress(\"http://localhost:5285\")`", "`new HttpClient(\"http://localhost:5285\")`", "`new HubConnectionBuilder().withUrl(...)`", "`Grpc.Connect(5285)`"], "answer": 0, "explain": "The port must match the server's." },
   { "q": "`RetrieveAllStudents` takes no input. What does the proto pass?", "options": ["An empty message: `message Empty {}`", "`void`", "Nothing; the rpc has no parentheses", "`null`"], "answer": 0, "explain": "Every rpc takes exactly one message." },
   { "q": "How does the server fill `StudentList`'s repeated `items` field?", "options": ["`list.Items.AddRange(studentList)`", "`list.Items = studentList`", "`list.SetItems(studentList)`", "`list.items.push(studentList)`"], "answer": 0, "explain": "Repeated fields are read-only collections." },
-  { "type": "match", "q": "Match each name to where it comes from.", "pairs": [["`StudentRemote.StudentRemoteBase`", "generated for the server"], ["`StudentRemote.StudentRemoteClient`", "generated for the client"], ["`GetStudentInfoAsync`", "awaitable client call"], ["`Reply.IsOk`", "proto field `isOk`"]], "explain": "Lesson table." }
+  { "type": "match", "q": "Match each name to where it comes from.", "pairs": [["`StudentRemote.StudentRemoteBase`", "generated for the server"], ["`StudentRemote.StudentRemoteClient`", "generated for the client"], ["`GetStudentInfoAsync`", "awaitable client call"], ["`Reply.IsOk`", "proto field isOk"]], "explain": "Lesson table." }
 ]
 ```

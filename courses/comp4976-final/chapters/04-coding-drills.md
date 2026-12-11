@@ -5,48 +5,48 @@ minutes: 30
 
 The instructor gave no hint about the coding question. These three drills cover the three heaviest topics, each a lab rewritten with new names. The weekly mocks already drill the others: output caching and Redis (week 13), the Aspire AppHost (week 9), a file-based app (week 6), an ML.NET pipeline (week 11), an xUnit class (week 12). Write each answer on paper first, then compare it with the model answer below it.
 
-## A SignalR hub that tells everyone else a score changed
+## A SignalR hub that tells every other bidder about a new bid
 
 ```quiz
 [
-  { "type": "free", "q": "Write a SignalR `ScoreHub` with a method `PostScore(string team, int points)` that sends `\"ScoreUpdated\"` with both values to every client except the caller. Write the two Program.cs lines that register and map it at `/scoreHub`. Then write the JavaScript that connects, shows each update in `<ul id=\"scores\">`, starts the connection, and calls `PostScore` when `#postButton` is clicked.", "model": "See the listing below.", "points": ["`public class ScoreHub : Hub`", "`await Clients.Others.SendAsync(\"ScoreUpdated\", team, points)` (Others, not All)", "`builder.Services.AddSignalR();` before Build", "`app.MapHub<ScoreHub>(\"/scoreHub\");`", "`new signalR.HubConnectionBuilder().withUrl(\"/scoreHub\").build()`", "`connection.on(\"ScoreUpdated\", (team, points) => ...)` adds an li", "`connection.start()` and `connection.invoke(\"PostScore\", team, points)`"], "rows": 12, "explain": "Week 7's ChatHub with Clients.Others from slide 18." }
+  { "type": "free", "q": "Write a SignalR `AuctionHub` with a method `PlaceBid(string bidder, decimal amount)` that sends `\"BidPlaced\"` with both values to every client except the caller. Write the two Program.cs lines that register and map it at `/auctionHub`. Then write the JavaScript that connects, shows each update in `<ul id=\"bids\">`, starts the connection, and calls `PlaceBid` when `#bidButton` is clicked.", "model": "See the listing below.", "points": ["`public class AuctionHub : Hub`", "`await Clients.Others.SendAsync(\"BidPlaced\", bidder, amount)` (Others, not All)", "`builder.Services.AddSignalR();` before Build", "`app.MapHub<AuctionHub>(\"/auctionHub\");`", "`new signalR.HubConnectionBuilder().withUrl(\"/auctionHub\").build()`", "`connection.on(\"BidPlaced\", (bidder, amount) => ...)` adds an li", "`connection.start()` and `connection.invoke(\"PlaceBid\", bidder, amount)`"], "rows": 12, "explain": "Week 7's ChatHub with Clients.Others from slide 18." }
 ]
 ```
 
-### Model answer: ScoreHub
+### Model answer: AuctionHub
 
 ```csharp
-// Hubs/ScoreHub.cs
+// Hubs/AuctionHub.cs
 using Microsoft.AspNetCore.SignalR;
 
-public class ScoreHub : Hub {
-  public async Task PostScore(string team, int points) {
-    await Clients.Others.SendAsync("ScoreUpdated", team, points);
+public class AuctionHub : Hub {
+  public async Task PlaceBid(string bidder, decimal amount) {
+    await Clients.Others.SendAsync("BidPlaced", bidder, amount);
   }
 }
 
 // Program.cs
 builder.Services.AddSignalR();               // before var app = builder.Build();
-app.MapHub<ScoreHub>("/scoreHub");           // after app.UseAuthorization();
+app.MapHub<AuctionHub>("/auctionHub");       // after app.UseAuthorization();
 ```
 
 ```js
-// wwwroot/js/score.js, loaded after signalr.js
+// wwwroot/js/auction.js, loaded after signalr.js
 "use strict";
-var connection = new signalR.HubConnectionBuilder().withUrl("/scoreHub").build();
+var connection = new signalR.HubConnectionBuilder().withUrl("/auctionHub").build();
 
-connection.on("ScoreUpdated", function (team, points) {
+connection.on("BidPlaced", function (bidder, amount) {
   var li = document.createElement("li");
-  li.textContent = team + ": " + points;     // textContent, so no HTML is run
-  document.getElementById("scores").appendChild(li);
+  li.textContent = bidder + ": " + amount;     // textContent, so no HTML is run
+  document.getElementById("bids").appendChild(li);
 });
 
 connection.start().catch(function (err) { return console.error(err.toString()); });
 
-document.getElementById("postButton").addEventListener("click", function (event) {
-  var team = document.getElementById("teamInput").value;
-  var points = parseInt(document.getElementById("pointsInput").value);
-  connection.invoke("PostScore", team, points)
+document.getElementById("bidButton").addEventListener("click", function (event) {
+  var bidder = document.getElementById("bidderInput").value;
+  var amount = parseFloat(document.getElementById("amountInput").value);
+  connection.invoke("PlaceBid", bidder, amount)
     .catch(function (err) { return console.error(err.toString()); });
   event.preventDefault();
 });
@@ -54,8 +54,8 @@ document.getElementById("postButton").addEventListener("click", function (event)
 
 The names must match:
 
-- `invoke("PostScore")` matches the hub's `PostScore` method.
-- `SendAsync("ScoreUpdated")` matches `on("ScoreUpdated")`.
+- `invoke("PlaceBid")` matches the hub's `PlaceBid` method.
+- `SendAsync("BidPlaced")` matches `on("BidPlaced")`.
 - With `Clients.Others`, the caller does not get its own update; `Clients.All` would include it.
 
 ## A Blazor WebAssembly page that lists and adds books

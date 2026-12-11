@@ -79,7 +79,7 @@ The BlazorServer_QuickGrid notes use 46 sample students:
 
 - **`PropertyColumn`** shows one property; `Sortable="true"` sorts on a header click.
 - **`TemplateColumn`** shows any markup; **`@context`** is the row's item. It is not sortable until you give it **`SortBy`** with a **`GridSort<T>`**.
-- **`PaginationState { ItemsPerPage = 10 }`** plus **`<Paginator State=...>`** splits 46 rows into 5 pages (10, 10, 10, 10, 6). The paginator can go above or below the grid. Week 7's older sample writes `Value=` for the same attribute.
+- **`PaginationState { ItemsPerPage = 10 }`** plus **`<Paginator State=...>`** splits 46 rows into 5 pages (10, 10, 10, 10, 6). The paginator can go above or below the grid.
 
 ## The lab: Blazor Server as the gRPC client
 

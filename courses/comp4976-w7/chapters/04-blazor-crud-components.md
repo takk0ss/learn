@@ -128,22 +128,23 @@ Each table row links to the shared edit/delete page, passing the id and a mode i
 | update | `PutAsJsonAsync(url, obj)` | PUT |
 | delete | `DeleteAsync(url)` | DELETE |
 
-## QuickGrid replaces the table with sorting and paging
+## QuickGrid replaces the table with sortable columns
+
+The "Using QuickGrid in our Blazor WASM app" notes:
 
 1. Add the package **`Microsoft.AspNetCore.Components.QuickGrid`** and `@using Microsoft.AspNetCore.Components.QuickGrid` in `_Imports.razor`.
-2. QuickGrid takes an **`IQueryable`**, so the page converts the array: `students = studentArray?.AsQueryable();`.
-3. Replace the table:
+2. QuickGrid takes an **`IQueryable`**, so declare `IQueryable<Student>? students;` and convert the array in `load()`: `students = studentArray?.AsQueryable();`.
+3. Replace the whole table:
 
 ```razor
-<QuickGrid Items="@students" Pagination="@pages">
+<QuickGrid Items="@(students)">
+  <PropertyColumn Property="@(p => p.StudentId)" Sortable="true" />
   <PropertyColumn Property="@(p => p.FirstName)" Sortable="true" />
   <PropertyColumn Property="@(p => p.LastName)" Sortable="true" />
 </QuickGrid>
-<Paginator Value="@pages" />
-@code { PaginationState pages = new PaginationState { ItemsPerPage = 10 }; }
 ```
 
-`Sortable="true"` makes a header click sort the column. `ResizableColumns="true"` lets users drag column widths. A `<ColumnOptions>` search box filters rows, and `Pagination` with `<Paginator>` shows 10 rows a page: 57 students become 6 pages.
+`Sortable="true"` makes a header click sort that column. The QuickGrid documentation (linked from the notes) adds more. Paging uses `Pagination="@pages"` on the grid, `<Paginator State="@pages" />` and `PaginationState pages = new PaginationState { ItemsPerPage = 10 };`: 57 students become 6 pages. `ResizableColumns="true"` lets users drag column widths. Week 10's Blazor Server lesson uses paging and template columns.
 
 ```quiz
 [

@@ -3,7 +3,7 @@ title: "Mock final A: 60 multiple choice, 10 matching rows and a coding question
 minutes: 60
 ---
 
-A full-length practice final in the posted mix. Counting the matching rows, it has SignalR 11, Blazor 9, AI 7, Cache 6, gRPC 6, Aspire 6, TDD 5, ML.NET 5, file-based apps 5, Tag Helpers 4, localization 3 and static web apps 3. Every question is new: none repeats the midterm, a lesson or a weekly mock. Set a 60-minute timer and answer from memory or your cheat sheet only. Do parts 1 to 3 first, then the code. Missed questions go to the review queue, and each explanation names the lesson to reread.
+A full-length practice final in the posted mix. Counting the matching rows, it has SignalR 11, Blazor 9, AI 7, Cache 6, gRPC 6, Aspire 6, TDD 5, ML.NET 5, file-based apps 5, Tag Helpers 4, localization 3 and static web apps 3. The questions are written for this paper. Some test facts the lesson quizzes also test, because the final will too. Set a 60-minute timer and answer from memory or your cheat sheet only. Do parts 1 to 3 first, then the code. Missed questions go to the review queue, and each explanation names the lesson to reread.
 
 ## Part 1: 30 multiple choice
 
