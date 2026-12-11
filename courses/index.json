@@ -301,6 +301,12 @@
           "title": "Week 7: SignalR, Blazor WASM, static web apps",
           "subtitle": "23 of the final's 70 questions",
           "description": "SignalR transports and Clients targets, the chat and sketchpad lab, Blazor WebAssembly and its CRUD pages, Azure Static Web Apps, the 13 Blazor midterm practice questions, and a mock quiz."
+        },
+        {
+          "id": "comp4976-w13",
+          "title": "Week 13: output caching, Redis, cache Tag Helper",
+          "subtitle": "10 of the final's 70 questions",
+          "description": "Output caching with named policies and vary-by, Redis concepts and the IDistributedCache lab, the <cache> Tag Helper's expiry and vary-by attributes, and a mock quiz with two coding questions."
         }
       ]
     }

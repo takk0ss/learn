@@ -1,0 +1,31 @@
+{
+  "lang": "js",
+  "title": "COMP 4976 · Week 13",
+  "subtitle": "Output caching, Redis and the cache Tag Helper: 10 of the final's 70 questions",
+  "description": "Week 13 of Medhat Elmasry's COMP 4976: three server-side caches. Output caching: AddOutputCache and UseOutputCache, [OutputCache(Duration)] and .CacheOutput(), named policies, SetVaryByQuery, RouteValue and Header, GET and HEAD only, NoStore, versus response caching and the Tag Helper. Redis: an in-memory key-value store, single-threaded, data structures, cache-aside, RDB and AOF persistence, replication, Sentinel and Cluster, security; then the lab (redis-cli SET, GET, DEL, SETEX, TTL; AddStackExchangeRedisCache; IDistributedCache with GetOrSetAsync; the GameService keys and invalidation). The <cache> Tag Helper: expires-after, expires-on, expires-sliding, every vary-by attribute, priority, defaults and limits. A 10-question mock with two coding questions.",
+  "intro": ":::exam Final exam weight\nThe final (Friday Dec 11, 1:30 to 2:30 PM, SE12-308) gives **caching 6 and Tag Helpers 4** of its 70 questions. Expect to tell the three caches apart, recall registration lines and attribute names, and read short code. A cache setup is a plausible coding question.\n:::",
+  "plan": {
+    "title": "If you only have tonight",
+    "steps": [
+      { "lesson": "output-caching", "note": "AddOutputCache, UseOutputCache, CacheOutput, vary-by, GET only" },
+      { "lesson": "cache-tag-helper", "note": "the three expires-* and the vary-by-* attributes" },
+      { "lesson": "redis-lab", "note": "SETEX, TTL, IDistributedCache, GetOrSetAsync" },
+      { "lesson": "mock-quiz-w13", "note": "10 questions and two coding questions" }
+    ]
+  },
+  "chapters": [
+    { "title": "1. Output caching", "lessons": [
+      { "id": "output-caching", "title": "Output caching stores the whole HTTP response on the server, so a repeated GET skips the endpoint", "file": "chapters/01-output-caching.md" }
+    ] },
+    { "title": "2. Redis", "lessons": [
+      { "id": "redis", "title": "Redis is an in-memory key-value store: structures, cache-aside, persistence, scaling, security", "file": "chapters/02-redis.md" },
+      { "id": "redis-lab", "title": "The Redis lab: redis-cli, AddStackExchangeRedisCache, IDistributedCache and a cache-aside GameService", "file": "chapters/03-redis-lab.md" }
+    ] },
+    { "title": "3. The cache Tag Helper", "lessons": [
+      { "id": "cache-tag-helper", "title": "The <cache> Tag Helper keeps a rendered fragment in server memory: expires-*, vary-by-*, priority", "file": "chapters/04-cache-tag-helper.md" }
+    ] },
+    { "title": "4. Practice", "lessons": [
+      { "id": "mock-quiz-w13", "title": "Mock quiz, week 13: 10 questions and two coding questions", "file": "chapters/05-mock-quiz-w13.md" }
+    ] }
+  ]
+}
