@@ -32,7 +32,7 @@ Copy it heaviest topic first, shorten as you go, and add in pen whatever the moc
 - `GetFromJsonAsync<T[]>` GET · `PostAsJsonAsync` POST · `PutAsJsonAsync` PUT · `DeleteAsync` DELETE · `NavigationManager.NavigateTo("/x")` · **`<NavLink href="students">`** anchor.
 - **`<EditForm Model="@s" OnValidSubmit="@Save">`** + `<DataAnnotationsValidator />` + `<ValidationSummary />` + **`<InputText @bind-Value="s.Name" />`** (must be inside EditForm).
 - Render modes: Static Server (no interactivity) · **Interactive Server** (SignalR updates DOM, can use EF directly) · Interactive WebAssembly (client) · Auto. **`@rendermode InteractiveServer`**. Scaffold CRUD: `dotnet scaffold`.
-- QuickGrid: package `Microsoft.AspNetCore.Components.QuickGrid`; `Items` = **IQueryable**; `PropertyColumn Sortable="true"`; `TemplateColumn` + `@context` + `SortBy=GridSort<T>`; `PaginationState { ItemsPerPage = 10 }` + `<Paginator>`.
+- QuickGrid: package `Microsoft.AspNetCore.Components.QuickGrid`; `Items` = **IQueryable**; `PropertyColumn Sortable="true"`; `TemplateColumn` + `@context` + `SortBy=GridSort<T>`; `PaginationState { ItemsPerPage = 10 }` + `<Paginator State="@p" />`.
 
 ## AI: SLMs run locally, MCP exposes tools, the Copilot SDK runs agents
 
